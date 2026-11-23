@@ -1,0 +1,21 @@
+{
+  "created": "2026-11-18",
+  "seed": 90,
+  "seeds_tried": 200,
+  "method": "StratifiedGroupKFold(5 folds); fold 0 = test, fold 1 = validation, folds 2-4 = train; groups = family_id",
+  "imbalance_score": 0.0694,
+  "required_kinds_missing_from_a_split": 0,
+  "rows": {
+    "train": 460,
+    "validation": 152,
+    "test": 153
+  },
+  "families": {
+    "train": 187,
+    "validation": 63,
+    "test": 61
+  },
+  "questions_rows_at_split_time": 765,
+  "splits_csv_sha256": "8b694a5e7d38be1725acd55b46c40a03bbc03204c1bc7a2a9b3bac896706c54f",
+  "note": "The test set must not be used for tuning or model selection. It is used once, on Day 26."
+}

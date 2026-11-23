@@ -1,0 +1,31 @@
+@import "tailwindcss";
+
+:root {
+  --brand-bg: #f8f7f3;
+  --brand-ink: #171717;
+  --brand-accent: #ff7a2f;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  background: var(--brand-bg);
+  color: var(--brand-ink);
+}
+
+@layer base {
+  :focus-visible {
+    outline: 2px solid var(--brand-ink);
+    outline-offset: 2px;
+    box-shadow: 0 0 0 2px #ffffff;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}

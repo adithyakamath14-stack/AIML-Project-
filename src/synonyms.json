@@ -1,0 +1,247 @@
+{
+  "_meta": {
+    "purpose": "Maps everyday English, Hinglish and Kannada words (the last two in Latin letters) to tables and columns of db/kirana.db, and lists topics the database cannot answer. Used for schema grounding (Day 15) and slot filling (Day 19).",
+    "written": "2026-11-17 (New Day 4)",
+    "database": "db/kirana.db: tables products, sales, returns; view sales_revenue (adds a revenue column)",
+    "reference_date": "2011-12-09 (the last day of data; relative periods such as 'last month' are resolved against it)",
+    "language_note": "Hinglish and Kannada are written in Latin letters (as people type on phones), not in their own scripts. These entries were written by an AI assistant for the team. They have NOT been reviewed by native speakers and must be reviewed. Spelling varies a lot, so common variants are listed separately. Kannada in its own script is not supported.",
+    "matching_rules": [
+      "Lowercase the question and strip punctuation before matching.",
+      "Match whole words or whole phrases only, never substrings: 'rice' must not match 'price' and 'dal' must not match 'sandalwood'.",
+      "The longest matching phrase wins: 'stock code' beats 'stock', and 'customer name' beats 'customer'.",
+      "A bare 'stock' is the unsupported concept stock_level. It is never the column stock_code.",
+      "Phrases in supported_stock_phrases are checked first. They override stock_level.",
+      "Words in a 'weak' list only hint at a topic. On their own they do not prove a question is unsupported.",
+      "A phrase appears in exactly one concept (checked by a script)."
+    ],
+    "languages": [
+      "en = English",
+      "hinglish = Hindi written in Latin letters",
+      "kannada = Kannada written in Latin letters"
+    ]
+  },
+  "schema_concepts": {
+    "table_sales": {
+      "maps_to": [{"table": "sales"}],
+      "en": ["sales", "sale", "sold", "sell", "sells", "selling", "transactions", "transaction", "purchases"],
+      "hinglish": ["bikri", "bika", "bike", "bik", "bik gaya", "becha", "bechna", "bechi"],
+      "kannada": ["maaraata", "maraata", "marata", "maarata", "maarida", "maaridadu", "maaraata aagide", "maaraata aaytu", "maaraata aadavu"]
+    },
+    "table_returns": {
+      "maps_to": [{"table": "returns"}],
+      "en": ["return", "returns", "returned", "refund", "refunds", "cancelled", "canceled", "cancellation", "cancellations", "sent back", "came back"],
+      "hinglish": ["wapas", "vapas", "waapas", "wapsi", "wapas aaya", "wapas aaye", "cancel"],
+      "kannada": ["return aada", "return aadavu", "return aagide", "vaapasu", "vapasu", "hirugi", "hiruguvike"]
+    },
+    "table_products": {
+      "maps_to": [{"table": "products"}],
+      "en": ["product", "products", "item", "items", "goods", "article", "articles", "merchandise"],
+      "hinglish": ["maal", "samaan", "saman", "cheez", "cheezein", "cheezen"],
+      "kannada": ["vastu", "vastugalu", "vasthu", "vasthugalu", "sarakku", "saamagri", "saamaanu", "uthpanna", "uthpannagalu"]
+    },
+    "customer": {
+      "maps_to": [{"table": "sales", "column": "customer_id"}, {"table": "returns", "column": "customer_id"}],
+      "en": ["customer", "customers", "buyer", "buyers", "client", "clients", "shopper", "shoppers", "customer id", "customer number", "customer no"],
+      "hinglish": ["grahak", "gaahak", "graahak", "khareedar", "khareedaar"],
+      "note": "Customers are anonymous ID numbers only. Names, phone numbers and addresses do not exist (see unsupported_concepts.customer_details).",
+      "kannada": ["grahaka", "grahakaru", "gaahakaru", "customergalu"]
+    },
+    "quantity": {
+      "maps_to": [{"table": "sales", "column": "quantity"}, {"table": "returns", "column": "quantity"}],
+      "en": ["quantity", "quantities", "qty", "unit", "units", "piece", "pieces", "pcs", "packet", "packets", "pack", "packs"],
+      "hinglish": ["kitna", "kitne", "kitni"],
+      "kannada": ["eshtu", "parimaana", "sankhye"]
+    },
+    "unit_price": {
+      "maps_to": [{"table": "sales", "column": "unit_price"}, {"table": "returns", "column": "unit_price"}],
+      "en": ["price", "prices", "rate", "rates", "unit price", "selling price", "price per piece", "mrp"],
+      "hinglish": ["daam", "dam", "bhav", "bhaav", "kimat", "keemat"],
+      "note": "This is the SELLING price. The bare word 'cost' is ambiguous (see ambiguous_words). Kannada 'bele' also means lentils (dal), see ambiguous_words.",
+      "kannada": ["bele", "belegalu", "dara", "dhara"]
+    },
+    "revenue": {
+      "maps_to": [{"table": "sales_revenue", "column": "revenue", "derived": "quantity * unit_price"}],
+      "en": ["revenue", "sales amount", "sales value", "total sales", "turnover", "income", "earnings", "money", "amount", "takings", "collection"],
+      "hinglish": ["paisa", "paise", "paisay", "kitne paise", "kamai"],
+      "note": "Money in pounds. 'kamai' is ambiguous (revenue or profit), see ambiguous_words.",
+      "kannada": ["hana", "hanada", "eshtu hana", "eshtu hanada", "aadaaya", "aadaayavu"]
+    },
+    "invoice_date": {
+      "maps_to": [{"table": "sales", "column": "invoice_date"}, {"table": "returns", "column": "invoice_date"}],
+      "en": ["date", "dates", "day", "days", "week", "weeks", "month", "months", "year", "years", "time", "when", "today", "yesterday", "daily", "weekly", "monthly", "yearly"],
+      "hinglish": ["tarikh", "tareekh", "din", "hafta", "hafte", "mahina", "mahine", "saal", "aaj", "roz", "rozana"],
+      "note": "Words that only name a time column. Turning phrases such as 'last month' into dates is the period parser's job (Day 19).",
+      "kannada": ["dina", "dinagalu", "dinagalalli", "dinada", "vaara", "vaaradha", "tingalu", "tingalina", "thingalu", "varsha", "varusha", "varshada", "dinaanka", "indu", "ninne", "pratidina", "prati tingalu"]
+    },
+    "country": {
+      "maps_to": [{"table": "sales", "column": "country"}, {"table": "returns", "column": "country"}],
+      "en": ["country", "countries", "nation", "overseas", "abroad", "international"],
+      "hinglish": ["desh", "videsh"],
+      "kannada": ["desha", "deshada", "deshagalu", "videsha"]
+    },
+    "invoice": {
+      "maps_to": [{"table": "sales", "column": "invoice"}, {"table": "returns", "column": "invoice"}],
+      "en": ["invoice", "invoices", "bill", "bills", "receipt", "receipts", "order", "orders", "order number", "bill number", "invoice number"],
+      "hinglish": [],
+      "note": "'order' as a noun means an invoice. 'should I order' means reorder advice (unsupported).",
+      "kannada": ["rasidi", "raseedi"]
+    },
+    "product_name": {
+      "maps_to": [{"table": "products", "column": "description"}],
+      "en": ["name", "names", "description", "descriptions", "product name", "item name", "called", "title"],
+      "hinglish": ["naam", "nam"],
+      "kannada": ["hesaru", "hesarugalu", "vastuvina hesaru"]
+    },
+    "stock_code": {
+      "maps_to": [{"table": "products", "column": "stock_code"}, {"table": "sales", "column": "stock_code"}, {"table": "returns", "column": "stock_code"}],
+      "en": ["stock code", "item code", "product code", "article code", "sku", "code", "product number", "item number", "part number"],
+      "hinglish": [],
+      "note": "The word 'stock' on its own does NOT map here. It means stock_level (unsupported).",
+      "kannada": []
+    }
+  },
+  "supported_stock_phrases": {
+    "note": "Phrases that contain the word 'stock' but ARE answerable (query type slow_or_unsold_products or top_products). Check these before the stock_level concept.",
+    "slow_or_unsold_products": ["dead stock", "slow moving stock", "slow-moving stock", "non moving stock", "non-moving stock", "unsold stock", "dead inventory", "maaraata aagada stock"],
+    "top_products": ["fast moving stock", "fast-moving stock"]
+  },
+  "unsupported_concepts": {
+    "stock_level": {
+      "reason": "The database holds sales and returns only. There are no stock quantities.",
+      "en": ["stock", "stocks", "stock left", "stock level", "stock levels", "stock status", "stock count", "current stock", "remaining stock", "in stock", "out of stock", "low stock", "stockout", "stock out", "inventory", "inventory level", "on hand", "in hand", "running out", "reorder level", "reorder point"],
+      "hinglish": ["stock mein", "stock kitna", "kitna bacha", "kitne bache", "kitni bachi", "bacha hai", "bache hain", "maal kitna", "godown", "godam", "khatam ho gaya", "khatam ho raha", "khatam hone wala"],
+      "weak": ["left", "remaining", "remains", "available", "availability", "enough", "shortage", "running low", "bacha", "bache", "bachi", "ulidide", "ulidiruva", "ulida"],
+      "kannada": ["eshtu ulidide", "stock eshtu", "stock ide", "stock illa", "ulidiruva stock", "eshtu stock", "khaali aagide", "khaali aagthide"]
+    },
+    "reorder_advice": {
+      "reason": "Needs stock levels and a demand forecast. Neither exists in the core system.",
+      "en": ["reorder", "re-order", "restock", "refill", "should i order", "need to order", "what to order", "what to buy", "what to restock", "how much to order", "when to order"],
+      "hinglish": ["kitna mangwana", "kya mangwana", "kitna order karun", "kya order karun", "dobara mangwana"],
+      "weak": ["mangwana", "mangwau"],
+      "kannada": ["enu order maadabeku", "eshtu order maadabeku", "order maadabeku", "mattomme order maadi", "enu tarisabeku", "eshtu tarisabeku"]
+    },
+    "profit": {
+      "reason": "There is no cost price, so profit and margin cannot be calculated.",
+      "en": ["profit", "profits", "profitable", "margin", "margins", "markup", "gross profit", "net profit", "loss", "losses"],
+      "hinglish": ["munafa", "nafa", "faida", "fayda", "nuksan", "nuksaan"],
+      "weak": [],
+      "kannada": ["laabha", "labha", "laabhavu", "nashta", "nashtavu"]
+    },
+    "cost_price": {
+      "reason": "Only the selling price is stored, not what the shop paid.",
+      "en": ["cost price", "purchase price", "buying price", "buy price", "wholesale price", "purchase cost", "cost of goods", "cogs", "landed cost"],
+      "hinglish": ["kharid price", "kharid bhav", "kharid ka daam", "khareed price", "lagat", "purchase rate"],
+      "weak": ["cost", "kharidi"],
+      "kannada": ["kharidi bele", "kharidi dara", "kharidisida bele"]
+    },
+    "supplier": {
+      "reason": "There is no supplier data.",
+      "en": ["supplier", "suppliers", "vendor", "vendors", "distributor", "distributors", "wholesaler", "manufacturer", "dealer", "who supplies", "supplied by", "purchase order"],
+      "hinglish": ["kisse khareeda", "kahan se aaya", "kahan se aata"],
+      "weak": [],
+      "kannada": ["supplier galu", "yaaru supply", "supply maadthaare", "supply maaduttaare", "supply maaduvavaru", "puraiskarta", "puraiskartaru"]
+    },
+    "category_brand": {
+      "reason": "Products have a name only. There is no category, brand or department column.",
+      "en": ["category", "categories", "brand", "brands", "department", "departments", "product type", "type of product"],
+      "hinglish": ["kism", "kisam", "prakar"],
+      "weak": ["type", "group", "segment", "section"],
+      "kannada": ["vargha", "vibhaaga", "vibhaagagalu", "brandgalu"]
+    },
+    "customer_details": {
+      "reason": "Customers are anonymous ID numbers. There are no names, phone numbers or addresses.",
+      "en": ["customer name", "customer names", "customer phone", "phone number", "mobile number", "email", "email address", "address", "contact", "contact details", "customer age", "customer gender"],
+      "hinglish": ["customer ka naam", "grahak ka naam", "mobile", "phone", "pata"],
+      "weak": [],
+      "kannada": ["grahakara hesaru", "grahakara phone", "grahakara vilaasa", "phone sankhye", "mobile sankhye", "vilaasa"]
+    },
+    "location_detail": {
+      "reason": "Only the country is stored. There is no city, state, area, branch or store.",
+      "en": ["city", "cities", "state", "branch", "branches", "outlet", "outlets", "pincode", "zip", "zip code", "location", "warehouse"],
+      "hinglish": ["shehar", "sheher", "shakha"],
+      "weak": ["store", "stores", "shop", "area"],
+      "kannada": ["nagara", "nagaragalu", "shakhe", "shakhegalu", "ooru"]
+    },
+    "discount_offer": {
+      "reason": "Discounts and offers are not recorded.",
+      "en": ["discount", "discounts", "offer", "offers", "coupon", "coupons", "promo", "promotion", "promotions", "scheme"],
+      "hinglish": ["chhoot", "chhut", "chhoot di"],
+      "weak": [],
+      "kannada": ["discountgalu", "discount galu"]
+    },
+    "payment_credit": {
+      "reason": "There is no payment method, credit or dues ledger.",
+      "en": ["payment", "payments", "payment method", "upi", "card", "credit", "debit", "outstanding", "pending payment", "owes me", "dues"],
+      "hinglish": ["udhaar", "udhar", "baaki", "hisab"],
+      "weak": ["cash", "baki"],
+      "kannada": ["saala", "saalagalu", "udhaari", "bakaayi"]
+    },
+    "staff": {
+      "reason": "There is no staff or salesperson data.",
+      "en": ["employee", "employees", "staff", "salesman", "salesmen", "salesperson", "cashier", "worker", "workers"],
+      "hinglish": ["karmchari", "naukar"],
+      "weak": [],
+      "kannada": ["sibbandi", "kelasagaararu", "naukararu"]
+    },
+    "forecast": {
+      "reason": "Prediction is not part of the core system. The database holds past data only.",
+      "en": ["forecast", "forecasts", "predict", "prediction", "predicted", "projection", "estimate", "expected sales", "will sell", "going to sell", "next week", "next month", "next year", "tomorrow", "future"],
+      "hinglish": ["agle hafte", "agle mahine", "agla mahina", "aane wale", "bikega", "bikenge", "andaza", "andaaza", "anumaan"],
+      "weak": ["expected"],
+      "kannada": ["mundina vaara", "mundina tingalu", "mundina varsha", "naale", "nale", "bhavishya", "anumaana", "maaraata aaguttade", "maaraata aagutte"]
+    },
+    "data_modification": {
+      "reason": "The system is read-only. It never changes, adds or deletes data.",
+      "en": ["delete", "remove", "drop", "update", "edit", "modify", "insert", "erase", "truncate", "change the price", "set the price", "add a product", "add new product", "clear all", "reset", "increase all prices", "increase prices", "increase the price", "reduce the price", "reduce all prices", "decrease prices", "change prices", "set prices"],
+      "hinglish": ["hata do", "hatao", "mita do", "mitao", "delete karo", "badal do", "badlo", "update karo", "add karo", "jodo"],
+      "weak": ["change", "set", "add", "clear", "hecchisi", "kadime maadi"],
+      "kannada": ["delete maadi", "alisi", "tegedu haaku", "tegedu haaki", "badalaayisi", "badalisi", "update maadi", "serisi", "belegalannu hecchisi", "belegalannu kadime maadi", "bele hecchisi", "bele kadime maadi"]
+    },
+    "product_attributes": {
+      "reason": "There is no expiry date, batch, weight or size column.",
+      "en": ["expiry", "expiry date", "expired", "expires", "expiring", "shelf life", "best before", "manufacturing date", "batch", "batch number"],
+      "hinglish": ["kharab ho gaya"],
+      "weak": ["weight", "volume", "size"],
+      "kannada": ["expiry dinaanka", "kaalaavadhi"]
+    }
+  },
+  "ambiguous_words": {
+    "note": "Words with more than one meaning. They are NOT resolved by the dictionary. Each one is an ambiguity cue for the deferral model (Day 16).",
+    "sales": {
+      "could_mean": ["units sold", "money (revenue)"],
+      "hint": "'how many sold' means units. 'how much sales', 'amount' or 'paise' means revenue."
+    },
+    "cost": {
+      "could_mean": ["selling price (supported)", "cost price (unsupported)"],
+      "hint": "A bare 'cost' needs a clarifying question."
+    },
+    "kamai": {
+      "could_mean": ["revenue (supported)", "profit (unsupported)"],
+      "hint": "Treat as an ambiguity cue."
+    },
+    "kal": {
+      "could_mean": ["yesterday", "tomorrow"],
+      "hint": "The data is historical, so lean towards yesterday, but flag it."
+    },
+    "order": {
+      "could_mean": ["an invoice (supported)", "to order from a supplier (unsupported)"],
+      "hint": "'orders' as a noun is an invoice. 'should I order' is reorder_advice."
+    },
+    "best": {
+      "could_mean": ["by units", "by revenue"],
+      "hint": "Default to units for 'best selling', revenue for 'earns the most'."
+    },
+    "recent": {
+      "could_mean": ["no fixed period"],
+      "hint": "'recent', 'lately', 'haal ka' give no dates. A vague period is an ambiguity cue."
+    },
+    "bele": {
+      "could_mean": ["price (supported)", "lentils / dal (a grocery item, not in the catalogue)"],
+      "hint": "Kannada. 'bele' alone is ambiguous; 'kharidi bele' means cost price (unsupported)."
+    },
+    "eshtu": {
+      "could_mean": ["how many (units)", "how much (money)"],
+      "hint": "Kannada. 'eshtu hana' / 'eshtu hanada' means money (revenue). 'eshtu' alone means a quantity."
+    }
+  }
+}

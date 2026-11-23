@@ -1,0 +1,45 @@
+{
+  "frozen_at": "2026-11-23T00:03:18",
+  "router": "B2",
+  "deferral": "D",
+  "main_setting": "90% coverage on development questions",
+  "thresholds": {
+    "D_90": 0.51,
+    "baseline_90": 0.43,
+    "D_80": 0.342,
+    "baseline_80": 0.353
+  },
+  "development_questions_answered_of_612": {
+    "D_90": 551,
+    "baseline_90": 551,
+    "D_80": 490,
+    "baseline_80": 490
+  },
+  "rules": [
+    "least_sold_direction",
+    "we_do_not_have_that_gate"
+  ],
+  "embedding_model": "sentence-transformers/all-MiniLM-L6-v2",
+  "files": {
+    "src/pipeline.py": "3d96ae13300f8d0a1d5cb15cc875ab213fcf91458bd576d9b864a778459137fe",
+    "src/scope_rules.py": "aa5e6721b64987920c7b76e506b197fab255bcd5aa9bdb756ea2c2c39e97ef12",
+    "src/query_templates.py": "901d1f5e56b939d1efba8e9d2abe1707b542e1ab945256fa5e2825b00f8bdc71",
+    "src/sql_validator.py": "5f85e669ed9b7cad74fd4772cd69c4091c9c678eb8f715d224db93bffb4914e8",
+    "src/slots.py": "5df7dbd41caff5127a4efd50caeaf62565fb64fc24c5682c9334c46c96189184",
+    "src/period_parser.py": "0fd2a242209486172096797161847c211f43a418b0d034ac4030beb3d146fc29",
+    "src/product_matcher.py": "914b6d355ad5d4cc3e72dc2d51bc7434638f596163de17de99dcb5727c104e4b",
+    "src/schema_grounding.py": "b352e65d6dc20ed157f613a62b3b2c70f4e8291bc8f6920f2a153f34d3702bee",
+    "src/ambiguity_cues.py": "71967f5235b0317831af2eac08df05858b4731cc207c34ef58ec2f720aca2ac2",
+    "src/keyword_router.py": "d71a1f9801ba841467ae84a0bbe3f936898927b5092f2e8e164055aa2809996d",
+    "src/probability_passthrough.py": "958b57655d39a722328b45a14c065b4029b1334f2257435ea83680d17e979d6c",
+    "src/answers.py": "75853c7ec4d78f1a1d0691ae855a204c29b385917353f9c42d3a0db82a89835f",
+    "src/synonyms.json": "5071a7c76a2b9d0d04f372c79f9ede04b418aa48413ffe18fddae6b06358e7e1",
+    "src/final_test.py": "03a7aa2b1886e7cc145854f007c5153d847f78a5d3c434e517c401f58e911495",
+    "models/router_final.joblib": "1c9992cb49f024b36ae60a13ca9e0d078a8bc1521240c0f6fa9f85a8de23eb52",
+    "models/deferral_D.joblib": "0a3e69ac8b8120ca46d9c8f423b845ed60399972c7f0c6ecaa812b0fa30814f6",
+    "models/query_type_B2.joblib": "52239a3df82057ec62b72cac29d8d1a470d43ae18f6747797333e12c920197c4",
+    "data/questions.csv": "921e26f44b9876b98d5ae7f43f2b832503551b149b9887df3264f6ac35c3e791",
+    "data/splits/splits.csv": "8b694a5e7d38be1725acd55b46c40a03bbc03204c1bc7a2a9b3bac896706c54f",
+    "db/kirana.db": "3914cd25f0d84dc34c82d4e4c96bcb9df315151a131056c7e71627d4af2e902b"
+  }
+}

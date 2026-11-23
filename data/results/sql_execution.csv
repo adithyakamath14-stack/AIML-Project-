@@ -1,0 +1,219 @@
+id,split,query_type,question,outcome,detail,empty_result,seconds
+Q001,train,top_products,What are my top 5 selling products last month?,success,,False,0.165
+Q002,train,top_products,What moved the fastest last month?,success,,False,0.187
+Q003,train,top_products,Pichle mahine sabse zyada kya bika?,success,,False,0.185
+Q004,validation,top_products,Which products earned the most money this year?,success,,False,3.011
+Q005,validation,top_products,Top 3 products by revenue in 2011,success,,False,3.904
+Q006,train,top_products,What are my best selling items?,success,,False,7.456
+Q007,train,top_products,Show top 10 prodcuts,success,,False,7.277
+Q008,train,top_products,Kya sabse zyada bika?,success,,False,7.177
+Q009,validation,total_revenue,What was my total revenue last month?,success,,False,0.114
+Q010,validation,total_revenue,Total sales amount for November 2011,success,,False,0.114
+Q011,validation,total_revenue,Pichle mahine kitne paise ki bikri hui?,success,,False,0.111
+Q012,train,total_revenue,What were yesterday's total sales in pounds?,success,,False,0.014
+Q013,train,total_revenue,Is hafte total kitne paise ki bikri hui?,success,,False,0.031
+Q016,train,product_sales,How many WHITE HANGING HEART T-LIGHT HOLDER did I sell last month?,success,,False,0.019
+Q017,train,product_sales,How many units of the white hanging heart holder sold in November 2011?,success,,False,0.022
+Q018,train,product_sales,White hanging heart holder pichle mahine kitne bike?,success,,False,0.023
+Q021,train,product_sales,How many units of item code 22423 sold in 2011?,success,,False,0.056
+Q022,train,product_sales,how many units of itme code 22423 sold in 2011,success,,False,0.051
+Q023,validation,slow_or_unsold_products,Which items are not selling?,success,,False,1.347
+Q024,validation,slow_or_unsold_products,Kaun sa maal nahi bik raha?,success,,False,1.413
+Q025,train,slow_or_unsold_products,Which dead stock should I clear?,success,,False,1.363
+Q026,train,slow_or_unsold_products,Mera dead stock dikhao,success,,False,1.366
+Q027,train,sales_by_period,Show monthly sales for 2011.,success,,False,1.429
+Q028,train,sales_by_period,2011 mein har mahine ki bikri dikhao.,success,,False,1.402
+Q029,train,sales_by_period,Show daily sales for last week,success,,False,0.049
+Q030,train,sales_by_period,Pichle hafte roz ki bikri dikhao,success,,False,0.046
+Q031,train,top_customers,Who are my top 3 customers this year?,success,,False,1.074
+Q032,train,top_customers,Is saal ke sabse bade 3 grahak kaun hain?,success,,False,1.087
+Q101,train,top_products,Hindina tingalu athyadhika maaraata aada 5 vastugalu yaavu?,success,,False,0.528
+Q102,validation,top_products,Ee varsha yaava vastuvinda hecchu hana bantu?,success,,False,3.427
+Q103,train,top_products,Hecchu maaraata aagiruva vastugalu yaavudu?,success,,False,7.383
+Q104,validation,total_revenue,Hindina tingalu ondu mottadalli eshtu hanada maaraata aaytu?,success,,False,0.116
+Q105,train,total_revenue,Ninne eshtu hanada maaraata aaytu?,success,,False,0.013
+Q106,train,total_revenue,What is this week's total revenue?,success,,False,0.033
+Q108,train,product_sales,White hanging heart holder hindina tingalu eshtu maaraata aaytu?,success,,False,0.023
+Q110,validation,slow_or_unsold_products,Yaava vastugalu maaraata aagthilla?,success,,False,1.402
+Q111,train,slow_or_unsold_products,List my dead stock items,success,,False,1.387
+Q112,train,sales_by_period,2011 ralli prati tingalina maaraata torisi.,success,,False,1.466
+Q113,train,sales_by_period,Hindina vaara dina-dinada maaraata torisi.,success,,False,0.057
+Q114,train,sales_by_period,Day by day sales this month,success,,False,0.072
+Q115,train,top_customers,Ee varsha mukhya 3 grahakaru yaaru?,success,,False,1.187
+Q116,train,top_customers,Which customers spent the most in 2010?,success,,False,1.102
+Q140,train,top_products,Which products brought in the most revenue last month?,success,,False,0.521
+Q141,train,top_products,Pichle mahine kis product se sabse zyada paisa aaya?,success,,False,0.515
+Q142,train,top_products,Hindina tingalu yaava vastuvinda hecchu hana bantu?,success,,False,0.518
+Q143,train,top_products,List the 10 best selling items in October,success,,False,0.395
+Q144,train,top_products,October mein sabse zyada bikne wale 10 items batao,success,,False,0.395
+Q145,train,top_products,Aktobar tingalalli athyadhika maaraata aada 10 vastugalu torisi,success,,False,0.384
+Q146,train,top_products,Top 5 products this week,success,,False,0.103
+Q147,train,top_products,This week's five best sellers,success,,False,0.098
+Q148,train,top_products,Ee vaara mukhya 5 vastugalu yaavudu?,success,,False,0.103
+Q149,train,total_revenue,What was the total revenue for 2010?,success,,False,0.602
+Q150,train,total_revenue,2010 mein total bikri kitne paise ki hui?,success,,False,0.613
+Q151,train,total_revenue,2010 ralli ondu mottadalli eshtu hanada maaraata aaytu?,success,,False,0.612
+Q152,validation,total_revenue,Revenue for the last 7 days,success,,False,0.032
+Q153,validation,total_revenue,What is the total sales amout of the past 7 days?,success,,False,0.032
+Q158,train,product_sales,What is the total revenue from jumbo bag red retrospot this year?,success,,False,0.074
+Q159,train,product_sales,Jumbo bag red retrospot se is saal kitna paisa aaya?,success,,False,0.062
+Q160,validation,product_sales,How many regency cakestand did we sell in November 2011?,success,,False,0.017
+Q161,validation,product_sales,Regency cakestand pichle mahine kitne bike?,success,,False,0.02
+Q162,validation,product_sales,Regency cakestand hindina tingalu eshtu maaraata aaytu?,success,,False,0.018
+Q163,train,product_sales,How many units of WORLD WAR 2 GLIDERS did we sell in total?,success,,False,0.048
+Q164,train,product_sales,World war 2 gliders ittuvarege eshtu maaraata aagide?,success,,False,0.04
+Q168,train,slow_or_unsold_products,Which products are slow moving?,success,,False,1.429
+Q169,train,slow_or_unsold_products,Slow moving items kaun se hain?,success,,False,1.389
+Q170,train,slow_or_unsold_products,Mellage maaraata aaguva vastugalu yaavudu?,success,,False,1.389
+Q171,train,slow_or_unsold_products,Which 10 items sold the least last month?,success,,False,0.691
+Q172,train,slow_or_unsold_products,What are the 10 slowest sellng products of last month?,success,,False,0.716
+Q173,validation,sales_by_period,Show weekly sales for the last 30 days,success,,False,0.307
+Q174,validation,sales_by_period,Pichle 30 din ki hafte-wari bikri dikhao,success,,False,0.329
+Q175,validation,sales_by_period,Kaleda 30 dinagala vaaradha maaraata torisi,success,,False,0.325
+Q176,validation,sales_by_period,Show sales for each month of 2010,success,,False,1.367
+Q177,validation,sales_by_period,Month by month sales in 2010,success,,False,1.47
+Q178,validation,sales_by_period,2010 ke har mahine ki bikri batao,success,,False,1.582
+Q184,train,top_customers,Top 10 customers by spending in 2011,success,,False,1.194
+Q185,train,top_customers,2011 mein sabse zyada kharch karne wale 10 customers,success,,False,1.152
+Q186,train,returns_summary,How many units were returned this year?,success,,False,0.022
+Q187,train,returns_summary,Is saal kitna maal return hua?,success,,False,0.02
+Q188,train,returns_summary,Ee varsha eshtu vastugalu return aadavu?,success,,False,0.021
+Q189,validation,returns_summary,What is the total value of returns last month?,success,,False,0.01
+Q190,validation,returns_summary,Pichle mahine return ki total value kitni thi?,success,,False,0.009
+Q301,validation,top_products,What is flying off the shelves?,success,,False,7.876
+Q302,validation,top_products,Kya sabse tez nikal raha hai?,success,,False,7.376
+Q303,validation,top_products,What moved fastest in October?,success,,False,0.451
+Q304,validation,top_products,What moved the quickest during October?,success,,False,0.399
+Q305,train,top_products,What are my fast moving stock items?,success,,False,7.248
+Q306,train,top_products,Show fast-moving stock this year,success,,False,3.355
+Q307,train,top_products,What is my best selling stock?,success,,False,7.217
+Q308,train,top_products,Best selling stock this month,success,,False,0.154
+Q312,train,top_products,Which 5 products made the most money in 2010?,success,,False,3.636
+Q313,train,top_products,Top 5 revenue earners of 2010,success,,False,3.497
+Q314,validation,product_sales,Units sold of CHILLI LIGHTS last month,success,,False,0.02
+Q315,validation,product_sales,Units sold of RED RETROSPOT CAKE STAND this year,success,,False,0.033
+Q316,validation,product_sales,Units sold of VINTAGE UNION JACK BUNTING in 2011,success,,False,0.031
+Q317,validation,product_sales,Units sold of BLACK RECORD COVER FRAME last week,success,,False,0.016
+Q320,train,product_sales,How many DOORMAT UNION FLAG did we sell in November 2011?,success,,False,0.015
+Q321,train,product_sales,Units of doormat union flag sold last month,success,,False,0.015
+Q322,train,product_sales,Doormat union flag November mein kitne bike?,success,,False,0.015
+Q323,train,product_sales,Sales figures for item code 21931 this year,success,,False,0.042
+Q324,train,product_sales,How many of item 21931 sold this year?,success,,False,0.042
+Q325,train,product_sales,How many JUMBO BAG PINK POLKADOT did we sell in October?,success,,False,0.016
+Q326,train,product_sales,Jumbo bag pink polkadot October mein kitne bike?,success,,False,0.015
+Q327,train,total_revenue,What was the revenue in October 2011?,success,,False,0.083
+Q328,train,total_revenue,How much money did the shop make in October 2011?,success,,False,0.089
+Q329,train,total_revenue,October 2011 mein kitne paise ki bikri hui?,success,,False,0.083
+Q330,train,total_revenue,Total sales in pounds for last week,success,,False,0.032
+Q331,train,total_revenue,Last week's revenue,success,,False,0.031
+Q332,validation,total_revenue,What did the till take yesterday?,success,,False,0.015
+Q333,validation,total_revenue,What came through the till yesterday?,success,,False,0.014
+Q339,train,slow_or_unsold_products,Show me my slow moving stock,success,,False,1.424
+Q340,train,slow_or_unsold_products,List non-moving stock,success,,False,1.54
+Q341,train,slow_or_unsold_products,Which stock has not sold in the last 30 days?,success,,False,0.676
+Q342,train,slow_or_unsold_products,Stock that did not sell in the last 30 days,success,,False,0.683
+Q345,validation,slow_or_unsold_products,Jo stock nahi bik raha woh dikhao,success,,False,1.427
+Q346,validation,slow_or_unsold_products,Maaraata aagada stock torisi,success,,False,1.438
+Q347,train,sales_by_period,Give me day-wise revenue for the last 7 days,success,,False,0.051
+Q348,train,sales_by_period,Daily revenue for the past 7 days,success,,False,0.052
+Q349,train,sales_by_period,Week by week sales in 2011,success,,False,1.853
+Q350,train,sales_by_period,Show weekly revenue for 2011,success,,False,1.998
+Q354,validation,top_customers,Who bought the most in October?,success,,False,0.122
+Q355,validation,top_customers,Biggest customers of October 2011,success,,False,0.126
+Q356,validation,top_customers,List my top 10 customers this year,success,,False,1.356
+Q357,validation,top_customers,Top 10 customers of 2011 so far,success,,False,1.104
+Q358,validation,top_customers,Ee varsha athyadhika kharidi maadida 10 grahakaru,success,,False,1.155
+Q359,train,top_customers,Which customer spent the most last week?,success,,False,0.044
+Q360,train,top_customers,Biggest buyer last week,success,,False,0.045
+Q361,train,top_customers,Who spends the most with us?,success,,False,2.4
+Q362,train,top_customers,Who are our biggest spenders?,success,,False,2.377
+Q363,validation,returns_summary,Returns summary for October,success,,False,0.01
+Q364,validation,returns_summary,How many items were returned in October 2011?,success,,False,0.01
+Q365,train,returns_summary,How much money was refunded last month?,success,,False,0.01
+Q366,train,returns_summary,Total refund value for November 2011,success,,False,0.009
+Q367,train,returns_summary,How many returns happened last week?,success,,False,0.01
+Q368,train,returns_summary,Number of returned items last week,success,,False,0.01
+Q369,train,returns_summary,What came back last month?,success,,False,0.01
+Q370,train,returns_summary,What did customers send back last month?,success,,False,0.009
+Q506,train,top_products,Show me the top 15 products of 2011,success,,False,3.606
+Q507,train,top_products,2011 ke top 15 products dikhao,success,,False,3.602
+Q510,train,top_products,What is the hottest item this week?,success,,False,0.11
+Q511,train,top_products,Which item is hottest this week?,success,,False,0.106
+Q514,validation,top_products,Which items brought the highest sales value last month?,success,,False,0.54
+Q515,validation,top_products,Top 10 products by money earned in 2011,success,,False,3.516
+Q516,train,product_sales,Show me units of BROCADE RING PURSE sold last month,success,,False,0.013
+Q517,train,product_sales,Show me units of ASSORTED COLOURS SILK FAN sold this year,success,,False,0.027
+Q518,train,product_sales,Show me units of MINI PAINT SET VINTAGE sold in 2011,success,,False,0.025
+Q519,train,product_sales,Show me units of PACK OF 12 LONDON TISSUES sold last week,success,,False,0.013
+Q520,train,product_sales,How many RABBIT NIGHT LIGHT did we sell in September 2011?,success,,False,0.013
+Q521,train,product_sales,Rabbit night light September 2011 mein kitne bike?,success,,False,0.013
+Q522,train,product_sales,Rabbit night light septembar 2011 ralli eshtu maaraata aaytu?,success,,False,0.014
+Q523,validation,product_sales,What was the revenue from JUMBO SHOPPER VINTAGE RED PAISLEY last month?,success,,False,0.017
+Q524,validation,product_sales,Jumbo shopper vintage red paisley se pichle mahine kitna paisa aaya?,success,,False,0.018
+Q525,train,product_sales,How much of RED TOADSTOOL LED NIGHT LIGHT did we sell in 2010?,success,,False,0.035
+Q526,train,product_sales,Units of red toadstool led night light in 2010,success,,False,0.031
+Q527,train,product_sales,How many GIRLS ALPHABET IRON ON PATCHES sold last week?,success,,False,0.016
+Q528,train,product_sales,Pichle hafte girls alphabet iron on patches kitne bike?,success,,False,0.013
+Q531,train,total_revenue,How much money came in during the last 14 days?,success,,False,0.064
+Q532,train,total_revenue,Revenue for the last two weeks,success,,False,0.058
+Q533,train,total_revenue,What was the revenue on 5 December 2011?,success,,False,0.015
+Q534,train,total_revenue,Total sales amount on 5 Dec 2011,success,,False,0.014
+Q535,train,total_revenue,Total revenue for December 2010,success,,False,0.06
+Q536,train,total_revenue,December 2010 ki total bikri paise mein kitni thi?,success,,False,0.059
+Q537,train,total_revenue,Disembar 2010 ralli ondu mottadalli eshtu hanada maaraata aaytu?,success,,False,0.064
+Q538,train,total_revenue,How much did we bring in this month?,success,,False,0.04
+Q539,train,total_revenue,How much has the till collected this month?,success,,False,0.042
+Q540,train,total_revenue,Total revenue so far this year,success,,False,0.636
+Q541,train,total_revenue,Is saal ab tak ka total revenue,success,,False,0.656
+Q542,train,slow_or_unsold_products,Which products did not sell at all in October?,success,,False,0.544
+Q543,train,slow_or_unsold_products,October mein kaun se products bilkul nahi bike?,success,,False,0.518
+Q544,validation,slow_or_unsold_products,List the 5 slowest items this year,success,,False,3.643
+Q545,validation,slow_or_unsold_products,Show me 5 items that sell the least this year,success,,False,3.295
+Q546,train,slow_or_unsold_products,Which items have had zero sales in the last 14 days?,success,,False,0.381
+Q547,train,slow_or_unsold_products,Products with no sales in the past two weeks,success,,False,0.385
+Q548,train,slow_or_unsold_products,What is not moving at all?,success,,False,1.405
+Q549,train,slow_or_unsold_products,Which items just sit there?,success,,False,1.332
+Q550,train,slow_or_unsold_products,Show me stock with no sales last month,success,,False,0.643
+Q551,train,slow_or_unsold_products,Stock that did not move in November 2011,success,,False,0.63
+Q552,train,slow_or_unsold_products,Hindina tingalu maaraata aagada vastugalu yaavudu?,success,,False,0.626
+Q553,train,slow_or_unsold_products,Pichle mahine jo maal nahi bika uski list do,success,,False,0.631
+Q554,train,sales_by_period,Daily sales for the last 14 days,success,,False,0.129
+Q555,train,sales_by_period,Day-wise revenue for the past two weeks,success,,False,0.13
+Q556,train,sales_by_period,Kaleda 14 dinagala dina-dinada maaraata torisi,success,,False,0.122
+Q557,train,sales_by_period,Weekly revenue from September to November 2011,success,,False,0.704
+Q558,train,sales_by_period,September se November 2011 tak hafte-wari bikri,success,,False,0.955
+Q561,train,sales_by_period,Monthly revenue for the whole of 2010,success,,False,2.207
+Q562,train,sales_by_period,2010 mein mahine ke hisaab se revenue dikhao,success,,False,1.498
+Q563,train,top_customers,Who are my top 5 customers in September 2011?,success,,False,0.099
+Q564,train,top_customers,September 2011 ke top 5 customers kaun hain?,success,,False,0.099
+Q565,train,top_customers,Septembar 2011 ralli mukhya 5 grahakaru yaaru?,success,,False,0.1
+Q566,train,top_customers,Biggest spender of 2010,success,,False,1.08
+Q567,train,top_customers,Who was the number one customer in 2010?,success,,False,1.1
+Q570,validation,top_customers,Who keeps buying the most from us?,success,,False,2.337
+Q571,validation,top_customers,Which buyers bring us the most money?,success,,False,2.278
+Q572,train,top_customers,Top 3 customers last month,success,,False,0.183
+Q573,train,top_customers,Pichle mahine ke top 3 grahak,success,,False,0.189
+Q574,train,top_customers,Hindina tingalu mukhya 3 grahakaru,success,,False,0.186
+Q575,train,top_customers,Top customers for the last 30 days,success,,False,0.189
+Q576,train,top_customers,Pichle 30 din ke sabse bade grahak,success,,False,0.195
+Q577,train,returns_summary,What was returned during September 2011?,success,,False,0.01
+Q578,train,returns_summary,September 2011 mein kitna maal wapas aaya?,success,,False,0.011
+Q579,train,returns_summary,Total returned value for 2010,success,,False,0.021
+Q580,train,returns_summary,How much money did returns amount to in 2010?,success,,False,0.041
+Q581,validation,returns_summary,Returns summary for the last 14 days,success,,False,0.013
+Q582,validation,returns_summary,How many units came back in the past two weeks?,success,,False,0.008
+Q583,train,returns_summary,Show returns for December 2010,success,,False,0.009
+Q584,train,returns_summary,Disembar 2010 ralli eshtu vastugalu return aadavu?,success,,False,0.01
+Q585,train,returns_summary,What did people send back this year?,success,,False,0.018
+Q586,train,returns_summary,What came back to us this year?,success,,False,0.019
+Q587,train,returns_summary,How many returns did we have this week?,success,,False,0.008
+Q588,train,returns_summary,Is hafte kitne return aaye?,success,,False,0.007
+Q736,train,top_products,What are my top 5 selling prodcts last month?,success,,False,0.487
+Q737,validation,total_revenue,Wht was my total revnue last month?,success,,False,0.113
+Q738,train,product_sales,How many WHITE HANGING HEART T-LIGHT HOLDER did i sel last month,success,,False,0.02
+Q739,validation,slow_or_unsold_products,Which itmes are not selling?,success,,False,1.789
+Q740,train,sales_by_period,Shwo monthly sales for 2011,success,,False,1.429
+Q741,train,top_customers,Who are my top 3 custmers this year?,success,,False,1.298
+Q743,train,slow_or_unsold_products,Which ded stock should i clear,success,,False,1.526
+Q744,validation,top_products,Which products earnd the most money this year?,success,,False,3.558
+Q745,train,sales_by_period,Show daly sales for last week,success,,False,0.198

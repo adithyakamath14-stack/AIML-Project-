@@ -1,0 +1,24 @@
+# Python libraries for the project (installed and verified on 2026-11-18, Python 3.13, Windows 11).
+# Install with:  python -m pip install -r requirements.txt
+# Check with:    python src/verify_environment.py
+
+pandas==3.1.1
+numpy==2.4.4
+scikit-learn==1.9.1
+matplotlib==3.10.9
+seaborn==0.13.2
+openpyxl==3.1.5
+rapidfuzz==3.14.6
+sqlglot==30.33.0
+sentence-transformers==6.3.0
+torch==2.15.0
+nbformat==5.11.1
+nbclient==0.11.0
+ipykernel==7.4.0
+
+# torch is the CPU build (no graphics card needed).
+
+# Web app backend (src/api.py)
+fastapi==0.165.0
+uvicorn==0.54.0
+python-multipart==0.0.34

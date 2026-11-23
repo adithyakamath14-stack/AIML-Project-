@@ -218,3 +218,24 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# ---------------- StockQL project rules ----------------
+# Private app data: accounts, sessions and uploaded shop files
+data/app/
+
+# The hidden answer key for the second annotator
+data/annotation/private/
+
+# Too large for GitHub. The README explains how to rebuild them.
+dataset/
+db/*.db
+archive/duplicates/combined_raw.csv
+archive/superseded/cleaned_data.csv
+
+# Recreated by installs and builds
+frontend/node_modules/
+frontend/dist/
+frontend/*.tsbuildinfo
+
+# The starter rules ignore every lib/ folder, but this one is website source code
+!frontend/src/lib/

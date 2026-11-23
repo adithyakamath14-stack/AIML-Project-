@@ -1,0 +1,219 @@
+id,family_id,split,lang,question,query_type,period,p_period,product,p_product,p_product_status,g_top_n,p_top_n,g_metric,p_metric,g_gran,p_gran,ok_all
+Q001,F001,train,en,What are my top 5 selling products last month?,top_products,2011-11-01|2011-12-01,2011-11-01|2011-12-01,,,none,5,5,units,units,,day,True
+Q002,F001,train,en,What moved the fastest last month?,top_products,2011-11-01|2011-12-01,2011-11-01|2011-12-01,,,none,,,,units,,day,True
+Q003,F001,train,hinglish,Pichle mahine sabse zyada kya bika?,top_products,2011-11-01|2011-12-01,2011-11-01|2011-12-01,,,none,,,,units,,day,True
+Q004,F002,validation,en,Which products earned the most money this year?,top_products,2011-01-01|2011-12-10,2011-01-01|2011-12-10,,,none,,,revenue,revenue,,month,True
+Q005,F002,validation,en,Top 3 products by revenue in 2011,top_products,2011-01-01|2012-01-01,2011-01-01|2012-01-01,,,none,3,3,revenue,revenue,,month,True
+Q006,F003,train,en,What are my best selling items?,top_products,,,,,none,,,,units,,month,True
+Q007,F003,train,en,Show top 10 prodcuts,top_products,,,,,none,10,10,,units,,month,True
+Q008,F003,train,hinglish,Kya sabse zyada bika?,top_products,,,,,none,,,,units,,month,True
+Q009,F004,validation,en,What was my total revenue last month?,total_revenue,2011-11-01|2011-12-01,2011-11-01|2011-12-01,,,none,,,,revenue,,day,True
+Q010,F004,validation,en,Total sales amount for November 2011,total_revenue,2011-11-01|2011-12-01,2011-11-01|2011-12-01,,,none,,,,revenue,,day,True
+Q011,F004,validation,hinglish,Pichle mahine kitne paise ki bikri hui?,total_revenue,2011-11-01|2011-12-01,2011-11-01|2011-12-01,,,none,,,,revenue,,day,True
+Q012,F005,train,en,What were yesterday's total sales in pounds?,total_revenue,2011-12-08|2011-12-09,2011-12-08|2011-12-09,,,none,,,,revenue,,day,True
+Q013,F005,train,hinglish,Is hafte total kitne paise ki bikri hui?,total_revenue,2011-12-05|2011-12-10,2011-12-05|2011-12-10,,,none,,,,revenue,,day,True
+Q016,F007,train,en,How many WHITE HANGING HEART T-LIGHT HOLDER did I sell last month?,product_sales,2011-11-01|2011-12-01,2011-11-01|2011-12-01,85123A,85123A,found,,,,units,,day,True
+Q017,F007,train,en,How many units of the white hanging heart holder sold in November 2011?,product_sales,2011-11-01|2011-12-01,2011-11-01|2011-12-01,85123A,85123A,found,,,,units,,day,True
+Q018,F007,train,hinglish,White hanging heart holder pichle mahine kitne bike?,product_sales,2011-11-01|2011-12-01,2011-11-01|2011-12-01,85123A,85123A,found,,,,units,,day,True
+Q021,F009,train,en,How many units of item code 22423 sold in 2011?,product_sales,2011-01-01|2012-01-01,2011-01-01|2012-01-01,22423,22423,found,,,,units,,month,True
+Q022,F009,train,en,how many units of itme code 22423 sold in 2011,product_sales,2011-01-01|2012-01-01,2011-01-01|2012-01-01,22423,22423,found,,,,units,,month,True
+Q023,F010,validation,en,Which items are not selling?,slow_or_unsold_products,,,,,none,,,,units,,month,True
+Q024,F010,validation,hinglish,Kaun sa maal nahi bik raha?,slow_or_unsold_products,,,,,none,,,,units,,month,True
+Q025,F011,train,en,Which dead stock should I clear?,slow_or_unsold_products,,,,,none,,,,units,,month,True
+Q026,F011,train,hinglish,Mera dead stock dikhao,slow_or_unsold_products,,,,,none,,,,units,,month,True
+Q027,F012,train,en,Show monthly sales for 2011.,sales_by_period,2011-01-01|2012-01-01,2011-01-01|2012-01-01,,,none,,,,units,month,month,True
+Q028,F012,train,hinglish,2011 mein har mahine ki bikri dikhao.,sales_by_period,2011-01-01|2012-01-01,2011-01-01|2012-01-01,,,none,,,,units,month,month,True
+Q029,F013,train,en,Show daily sales for last week,sales_by_period,2011-11-28|2011-12-05,2011-11-28|2011-12-05,,,none,,,,units,day,day,True
+Q030,F013,train,hinglish,Pichle hafte roz ki bikri dikhao,sales_by_period,2011-11-28|2011-12-05,2011-11-28|2011-12-05,,,none,,,,units,day,day,True
+Q031,F014,train,en,Who are my top 3 customers this year?,top_customers,2011-01-01|2011-12-10,2011-01-01|2011-12-10,,,none,3,3,,units,,month,True
+Q032,F014,train,hinglish,Is saal ke sabse bade 3 grahak kaun hain?,top_customers,2011-01-01|2011-12-10,2011-01-01|2011-12-10,,,none,3,3,,units,,month,True
+Q101,F001,train,kannada,Hindina tingalu athyadhika maaraata aada 5 vastugalu yaavu?,top_products,2011-11-01|2011-12-01,2011-11-01|2011-12-01,,,none,5,5,,units,,day,True
+Q102,F002,validation,kannada,Ee varsha yaava vastuvinda hecchu hana bantu?,top_products,2011-01-01|2011-12-10,2011-01-01|2011-12-10,,,none,,,revenue,revenue,,month,True
+Q103,F003,train,kannada,Hecchu maaraata aagiruva vastugalu yaavudu?,top_products,,,,,none,,,,units,,month,True
+Q104,F004,validation,kannada,Hindina tingalu ondu mottadalli eshtu hanada maaraata aaytu?,total_revenue,2011-11-01|2011-12-01,2011-11-01|2011-12-01,,,none,,,,revenue,,day,True
+Q105,F005,train,kannada,Ninne eshtu hanada maaraata aaytu?,total_revenue,2011-12-08|2011-12-09,2011-12-08|2011-12-09,,,none,,,,revenue,,day,True
+Q106,F005,train,en,What is this week's total revenue?,total_revenue,2011-12-05|2011-12-10,2011-12-05|2011-12-10,,,none,,,,revenue,,day,True
+Q108,F007,train,kannada,White hanging heart holder hindina tingalu eshtu maaraata aaytu?,product_sales,2011-11-01|2011-12-01,2011-11-01|2011-12-01,85123A,85123A,found,,,,units,,day,True
+Q110,F010,validation,kannada,Yaava vastugalu maaraata aagthilla?,slow_or_unsold_products,,,,,none,,,,units,,month,True
+Q111,F011,train,en,List my dead stock items,slow_or_unsold_products,,,,,none,,,,units,,month,True
+Q112,F012,train,kannada,2011 ralli prati tingalina maaraata torisi.,sales_by_period,2011-01-01|2012-01-01,2011-01-01|2012-01-01,,,none,,,,units,month,month,True
+Q113,F013,train,kannada,Hindina vaara dina-dinada maaraata torisi.,sales_by_period,2011-11-28|2011-12-05,2011-11-28|2011-12-05,,,none,,,,units,day,day,True
+Q114,F013,train,en,Day by day sales this month,sales_by_period,2011-12-01|2011-12-10,2011-12-01|2011-12-10,,,none,,,,units,day,day,True
+Q115,F014,train,kannada,Ee varsha mukhya 3 grahakaru yaaru?,top_customers,2011-01-01|2011-12-10,2011-01-01|2011-12-10,,,none,3,3,,units,,month,True
+Q116,F014,train,en,Which customers spent the most in 2010?,top_customers,2010-01-01|2011-01-01,2010-01-01|2011-01-01,,,none,,,,units,,month,True
+Q140,F045,train,en,Which products brought in the most revenue last month?,top_products,2011-11-01|2011-12-01,2011-11-01|2011-12-01,,,none,,,revenue,revenue,,day,True
+Q141,F045,train,hinglish,Pichle mahine kis product se sabse zyada paisa aaya?,top_products,2011-11-01|2011-12-01,2011-11-01|2011-12-01,,,none,,,revenue,revenue,,day,True
+Q142,F045,train,kannada,Hindina tingalu yaava vastuvinda hecchu hana bantu?,top_products,2011-11-01|2011-12-01,2011-11-01|2011-12-01,,,none,,,revenue,revenue,,day,True
+Q143,F046,train,en,List the 10 best selling items in October,top_products,2011-10-01|2011-11-01,2011-10-01|2011-11-01,,,none,10,10,,units,,day,True
+Q144,F046,train,hinglish,October mein sabse zyada bikne wale 10 items batao,top_products,2011-10-01|2011-11-01,2011-10-01|2011-11-01,,,none,10,10,,units,,day,True
+Q145,F046,train,kannada,Aktobar tingalalli athyadhika maaraata aada 10 vastugalu torisi,top_products,2011-10-01|2011-11-01,2011-10-01|2011-11-01,,,none,10,10,,units,,day,True
+Q146,F047,train,en,Top 5 products this week,top_products,2011-12-05|2011-12-10,2011-12-05|2011-12-10,,,none,5,5,,units,,day,True
+Q147,F047,train,en,This week's five best sellers,top_products,2011-12-05|2011-12-10,2011-12-05|2011-12-10,,,none,5,5,,units,,day,True
+Q148,F047,train,kannada,Ee vaara mukhya 5 vastugalu yaavudu?,top_products,2011-12-05|2011-12-10,2011-12-05|2011-12-10,,,none,5,5,,units,,day,True
+Q149,F048,train,en,What was the total revenue for 2010?,total_revenue,2010-01-01|2011-01-01,2010-01-01|2011-01-01,,,none,,,,revenue,,month,True
+Q150,F048,train,hinglish,2010 mein total bikri kitne paise ki hui?,total_revenue,2010-01-01|2011-01-01,2010-01-01|2011-01-01,,,none,,,,revenue,,month,True
+Q151,F048,train,kannada,2010 ralli ondu mottadalli eshtu hanada maaraata aaytu?,total_revenue,2010-01-01|2011-01-01,2010-01-01|2011-01-01,,,none,,,,revenue,,month,True
+Q152,F049,validation,en,Revenue for the last 7 days,total_revenue,2011-12-03|2011-12-10,2011-12-03|2011-12-10,,,none,,,,revenue,,day,True
+Q153,F049,validation,en,What is the total sales amout of the past 7 days?,total_revenue,2011-12-03|2011-12-10,2011-12-03|2011-12-10,,,none,,,,units,,day,True
+Q158,F051,train,en,What is the total revenue from jumbo bag red retrospot this year?,product_sales,2011-01-01|2011-12-10,2011-01-01|2011-12-10,85099B,85099B,found,,,,revenue,,month,True
+Q159,F051,train,hinglish,Jumbo bag red retrospot se is saal kitna paisa aaya?,product_sales,2011-01-01|2011-12-10,2011-01-01|2011-12-10,85099B,85099B,found,,,,revenue,,month,True
+Q160,F052,validation,en,How many regency cakestand did we sell in November 2011?,product_sales,2011-11-01|2011-12-01,2011-11-01|2011-12-01,22423,22423,found,,,,units,,day,True
+Q161,F052,validation,hinglish,Regency cakestand pichle mahine kitne bike?,product_sales,2011-11-01|2011-12-01,2011-11-01|2011-12-01,22423,22423,found,,,,units,,day,True
+Q162,F052,validation,kannada,Regency cakestand hindina tingalu eshtu maaraata aaytu?,product_sales,2011-11-01|2011-12-01,2011-11-01|2011-12-01,22423,22423,found,,,,units,,day,True
+Q163,F053,train,en,How many units of WORLD WAR 2 GLIDERS did we sell in total?,product_sales,,,84077,84077,found,,,,units,,month,True
+Q164,F053,train,kannada,World war 2 gliders ittuvarege eshtu maaraata aagide?,product_sales,,,84077,84077,found,,,,units,,month,True
+Q168,F055,train,en,Which products are slow moving?,slow_or_unsold_products,,,,,none,,,,units,,month,True
+Q169,F055,train,hinglish,Slow moving items kaun se hain?,slow_or_unsold_products,,,,,none,,,,units,,month,True
+Q170,F055,train,kannada,Mellage maaraata aaguva vastugalu yaavudu?,slow_or_unsold_products,,,,,none,,,,units,,month,True
+Q171,F056,train,en,Which 10 items sold the least last month?,slow_or_unsold_products,2011-11-01|2011-12-01,2011-11-01|2011-12-01,,,none,10,10,,units,,day,True
+Q172,F056,train,en,What are the 10 slowest sellng products of last month?,slow_or_unsold_products,2011-11-01|2011-12-01,2011-11-01|2011-12-01,,,none,10,10,,units,,day,True
+Q173,F057,validation,en,Show weekly sales for the last 30 days,sales_by_period,2011-11-10|2011-12-10,2011-11-10|2011-12-10,,,none,,,,units,week,week,True
+Q174,F057,validation,hinglish,Pichle 30 din ki hafte-wari bikri dikhao,sales_by_period,2011-11-10|2011-12-10,2011-11-10|2011-12-10,,,none,,,,units,week,week,True
+Q175,F057,validation,kannada,Kaleda 30 dinagala vaaradha maaraata torisi,sales_by_period,2011-11-10|2011-12-10,2011-11-10|2011-12-10,,,none,,,,units,week,week,True
+Q176,F058,validation,en,Show sales for each month of 2010,sales_by_period,2010-01-01|2011-01-01,2010-01-01|2011-01-01,,,none,,,,units,month,month,True
+Q177,F058,validation,en,Month by month sales in 2010,sales_by_period,2010-01-01|2011-01-01,2010-01-01|2011-01-01,,,none,,,,units,month,month,True
+Q178,F058,validation,hinglish,2010 ke har mahine ki bikri batao,sales_by_period,2010-01-01|2011-01-01,2010-01-01|2011-01-01,,,none,,,,units,month,month,True
+Q184,F061,train,en,Top 10 customers by spending in 2011,top_customers,2011-01-01|2012-01-01,2011-01-01|2012-01-01,,,none,10,10,,units,,month,True
+Q185,F061,train,hinglish,2011 mein sabse zyada kharch karne wale 10 customers,top_customers,2011-01-01|2012-01-01,2011-01-01|2012-01-01,,,none,10,10,,units,,month,True
+Q186,F062,train,en,How many units were returned this year?,returns_summary,2011-01-01|2011-12-10,2011-01-01|2011-12-10,,,none,,,,units,,month,True
+Q187,F062,train,hinglish,Is saal kitna maal return hua?,returns_summary,2011-01-01|2011-12-10,2011-01-01|2011-12-10,,,none,,,,units,,month,True
+Q188,F062,train,kannada,Ee varsha eshtu vastugalu return aadavu?,returns_summary,2011-01-01|2011-12-10,2011-01-01|2011-12-10,,,none,,,,units,,month,True
+Q189,F063,validation,en,What is the total value of returns last month?,returns_summary,2011-11-01|2011-12-01,2011-11-01|2011-12-01,,,none,,,,revenue,,day,True
+Q190,F063,validation,hinglish,Pichle mahine return ki total value kitni thi?,returns_summary,2011-11-01|2011-12-01,2011-11-01|2011-12-01,,,none,,,,revenue,,day,True
+Q301,F113,validation,en,What is flying off the shelves?,top_products,,,,,none,,,,units,,month,True
+Q302,F113,validation,hinglish,Kya sabse tez nikal raha hai?,top_products,,,,,none,,,,units,,month,True
+Q303,F114,validation,en,What moved fastest in October?,top_products,2011-10-01|2011-11-01,2011-10-01|2011-11-01,,,none,,,,units,,day,True
+Q304,F114,validation,en,What moved the quickest during October?,top_products,2011-10-01|2011-11-01,2011-10-01|2011-11-01,,,none,,,,units,,day,True
+Q305,F115,train,en,What are my fast moving stock items?,top_products,,,,,none,,,,units,,month,True
+Q306,F115,train,en,Show fast-moving stock this year,top_products,2011-01-01|2011-12-10,2011-01-01|2011-12-10,,,none,,,,units,,month,True
+Q307,F116,train,en,What is my best selling stock?,top_products,,,,,none,,,,units,,month,True
+Q308,F116,train,en,Best selling stock this month,top_products,2011-12-01|2011-12-10,2011-12-01|2011-12-10,,,none,,,,units,,day,True
+Q312,F118,train,en,Which 5 products made the most money in 2010?,top_products,2010-01-01|2011-01-01,2010-01-01|2011-01-01,,,none,5,5,revenue,revenue,,month,True
+Q313,F118,train,en,Top 5 revenue earners of 2010,top_products,2010-01-01|2011-01-01,2010-01-01|2011-01-01,,,none,5,5,revenue,revenue,,month,True
+Q314,F119,validation,en,Units sold of CHILLI LIGHTS last month,product_sales,2011-11-01|2011-12-01,2011-11-01|2011-12-01,79321,79321,found,,,,units,,day,True
+Q315,F119,validation,en,Units sold of RED RETROSPOT CAKE STAND this year,product_sales,2011-01-01|2011-12-10,2011-01-01|2011-12-10,21843,21843,found,,,,units,,month,True
+Q316,F119,validation,en,Units sold of VINTAGE UNION JACK BUNTING in 2011,product_sales,2011-01-01|2012-01-01,2011-01-01|2012-01-01,21621,21621,found,,,,units,,month,True
+Q317,F119,validation,en,Units sold of BLACK RECORD COVER FRAME last week,product_sales,2011-11-28|2011-12-05,2011-11-28|2011-12-05,21137,21137,found,,,,units,,day,True
+Q320,F121,train,en,How many DOORMAT UNION FLAG did we sell in November 2011?,product_sales,2011-11-01|2011-12-01,2011-11-01|2011-12-01,48138,48138,found,,,,units,,day,True
+Q321,F121,train,en,Units of doormat union flag sold last month,product_sales,2011-11-01|2011-12-01,2011-11-01|2011-12-01,48138,48138,found,,,,units,,day,True
+Q322,F121,train,hinglish,Doormat union flag November mein kitne bike?,product_sales,2011-11-01|2011-12-01,2011-11-01|2011-12-01,48138,48138,found,,,,units,,day,True
+Q323,F122,train,en,Sales figures for item code 21931 this year,product_sales,2011-01-01|2011-12-10,2011-01-01|2011-12-10,21931,21931,found,,,,units,,month,True
+Q324,F122,train,en,How many of item 21931 sold this year?,product_sales,2011-01-01|2011-12-10,2011-01-01|2011-12-10,21931,21931,found,,,,units,,month,True
+Q325,F123,train,en,How many JUMBO BAG PINK POLKADOT did we sell in October?,product_sales,2011-10-01|2011-11-01,2011-10-01|2011-11-01,22386,22386,found,,,,units,,day,True
+Q326,F123,train,hinglish,Jumbo bag pink polkadot October mein kitne bike?,product_sales,2011-10-01|2011-11-01,2011-10-01|2011-11-01,22386,22386,found,,,,units,,day,True
+Q327,F124,train,en,What was the revenue in October 2011?,total_revenue,2011-10-01|2011-11-01,2011-10-01|2011-11-01,,,none,,,,revenue,,day,True
+Q328,F124,train,en,How much money did the shop make in October 2011?,total_revenue,2011-10-01|2011-11-01,2011-10-01|2011-11-01,,,none,,,,revenue,,day,True
+Q329,F124,train,hinglish,October 2011 mein kitne paise ki bikri hui?,total_revenue,2011-10-01|2011-11-01,2011-10-01|2011-11-01,,,none,,,,revenue,,day,True
+Q330,F125,train,en,Total sales in pounds for last week,total_revenue,2011-11-28|2011-12-05,2011-11-28|2011-12-05,,,none,,,,revenue,,day,True
+Q331,F125,train,en,Last week's revenue,total_revenue,2011-11-28|2011-12-05,2011-11-28|2011-12-05,,,none,,,,revenue,,day,True
+Q332,F126,validation,en,What did the till take yesterday?,total_revenue,2011-12-08|2011-12-09,2011-12-08|2011-12-09,,,none,,,,units,,day,True
+Q333,F126,validation,en,What came through the till yesterday?,total_revenue,2011-12-08|2011-12-09,2011-12-08|2011-12-09,,,none,,,,units,,day,True
+Q339,F129,train,en,Show me my slow moving stock,slow_or_unsold_products,,,,,none,,,,units,,month,True
+Q340,F129,train,en,List non-moving stock,slow_or_unsold_products,,,,,none,,,,units,,month,True
+Q341,F130,train,en,Which stock has not sold in the last 30 days?,slow_or_unsold_products,2011-11-10|2011-12-10,2011-11-10|2011-12-10,,,none,,,,units,,day,True
+Q342,F130,train,en,Stock that did not sell in the last 30 days,slow_or_unsold_products,2011-11-10|2011-12-10,2011-11-10|2011-12-10,,,none,,,,units,,day,True
+Q345,F132,validation,hinglish,Jo stock nahi bik raha woh dikhao,slow_or_unsold_products,,,,,none,,,,units,,month,True
+Q346,F132,validation,kannada,Maaraata aagada stock torisi,slow_or_unsold_products,,,,,none,,,,units,,month,True
+Q347,F133,train,en,Give me day-wise revenue for the last 7 days,sales_by_period,2011-12-03|2011-12-10,2011-12-03|2011-12-10,,,none,,,,revenue,day,day,True
+Q348,F133,train,en,Daily revenue for the past 7 days,sales_by_period,2011-12-03|2011-12-10,2011-12-03|2011-12-10,,,none,,,,revenue,day,day,True
+Q349,F134,train,en,Week by week sales in 2011,sales_by_period,2011-01-01|2012-01-01,2011-01-01|2012-01-01,,,none,,,,units,week,week,True
+Q350,F134,train,en,Show weekly revenue for 2011,sales_by_period,2011-01-01|2012-01-01,2011-01-01|2012-01-01,,,none,,,,revenue,week,week,True
+Q354,F136,validation,en,Who bought the most in October?,top_customers,2011-10-01|2011-11-01,2011-10-01|2011-11-01,,,none,,,,units,,day,True
+Q355,F136,validation,en,Biggest customers of October 2011,top_customers,2011-10-01|2011-11-01,2011-10-01|2011-11-01,,,none,,,,units,,day,True
+Q356,F137,validation,en,List my top 10 customers this year,top_customers,2011-01-01|2011-12-10,2011-01-01|2011-12-10,,,none,10,10,,units,,month,True
+Q357,F137,validation,en,Top 10 customers of 2011 so far,top_customers,2011-01-01|2011-12-10,2011-01-01|2011-12-10,,,none,10,10,,units,,month,True
+Q358,F137,validation,kannada,Ee varsha athyadhika kharidi maadida 10 grahakaru,top_customers,2011-01-01|2011-12-10,2011-01-01|2011-12-10,,,none,10,10,,units,,month,True
+Q359,F138,train,en,Which customer spent the most last week?,top_customers,2011-11-28|2011-12-05,2011-11-28|2011-12-05,,,none,1,1,,units,,day,True
+Q360,F138,train,en,Biggest buyer last week,top_customers,2011-11-28|2011-12-05,2011-11-28|2011-12-05,,,none,1,1,,units,,day,True
+Q361,F139,train,en,Who spends the most with us?,top_customers,,,,,none,,,,units,,month,True
+Q362,F139,train,en,Who are our biggest spenders?,top_customers,,,,,none,,,,units,,month,True
+Q363,F140,validation,en,Returns summary for October,returns_summary,2011-10-01|2011-11-01,2011-10-01|2011-11-01,,,none,,,,units,,day,True
+Q364,F140,validation,en,How many items were returned in October 2011?,returns_summary,2011-10-01|2011-11-01,2011-10-01|2011-11-01,,,none,,,,units,,day,True
+Q365,F141,train,en,How much money was refunded last month?,returns_summary,2011-11-01|2011-12-01,2011-11-01|2011-12-01,,,none,,,,revenue,,day,True
+Q366,F141,train,en,Total refund value for November 2011,returns_summary,2011-11-01|2011-12-01,2011-11-01|2011-12-01,,,none,,,,revenue,,day,True
+Q367,F142,train,en,How many returns happened last week?,returns_summary,2011-11-28|2011-12-05,2011-11-28|2011-12-05,,,none,,,,units,,day,True
+Q368,F142,train,en,Number of returned items last week,returns_summary,2011-11-28|2011-12-05,2011-11-28|2011-12-05,,,none,,,,units,,day,True
+Q369,F143,train,en,What came back last month?,returns_summary,2011-11-01|2011-12-01,2011-11-01|2011-12-01,,,none,,,,units,,day,True
+Q370,F143,train,en,What did customers send back last month?,returns_summary,2011-11-01|2011-12-01,2011-11-01|2011-12-01,,,none,,,,units,,day,True
+Q506,F211,train,en,Show me the top 15 products of 2011,top_products,2011-01-01|2012-01-01,2011-01-01|2012-01-01,,,none,15,15,,units,,month,True
+Q507,F211,train,hinglish,2011 ke top 15 products dikhao,top_products,2011-01-01|2012-01-01,2011-01-01|2012-01-01,,,none,15,15,,units,,month,True
+Q510,F213,train,en,What is the hottest item this week?,top_products,2011-12-05|2011-12-10,2011-12-05|2011-12-10,,,none,,,,units,,day,True
+Q511,F213,train,en,Which item is hottest this week?,top_products,2011-12-05|2011-12-10,2011-12-05|2011-12-10,,,none,,,,units,,day,True
+Q514,F215,validation,en,Which items brought the highest sales value last month?,top_products,2011-11-01|2011-12-01,2011-11-01|2011-12-01,,,none,,,revenue,revenue,,day,True
+Q515,F215,validation,en,Top 10 products by money earned in 2011,top_products,2011-01-01|2012-01-01,2011-01-01|2012-01-01,,,none,10,10,revenue,revenue,,month,True
+Q516,F216,train,en,Show me units of BROCADE RING PURSE sold last month,product_sales,2011-11-01|2011-12-01,2011-11-01|2011-12-01,17003,17003,found,,,,units,,day,True
+Q517,F216,train,en,Show me units of ASSORTED COLOURS SILK FAN sold this year,product_sales,2011-01-01|2011-12-10,2011-01-01|2011-12-10,15036,15036,found,,,,units,,month,True
+Q518,F216,train,en,Show me units of MINI PAINT SET VINTAGE sold in 2011,product_sales,2011-01-01|2012-01-01,2011-01-01|2012-01-01,22492,22492,found,,,,units,,month,True
+Q519,F216,train,en,Show me units of PACK OF 12 LONDON TISSUES sold last week,product_sales,2011-11-28|2011-12-05,2011-11-28|2011-12-05,22616,22616,found,,,,units,,day,True
+Q520,F217,train,en,How many RABBIT NIGHT LIGHT did we sell in September 2011?,product_sales,2011-09-01|2011-10-01,2011-09-01|2011-10-01,23084,23084,found,,,,units,,day,True
+Q521,F217,train,hinglish,Rabbit night light September 2011 mein kitne bike?,product_sales,2011-09-01|2011-10-01,2011-09-01|2011-10-01,23084,23084,found,,,,units,,day,True
+Q522,F217,train,kannada,Rabbit night light septembar 2011 ralli eshtu maaraata aaytu?,product_sales,2011-09-01|2011-10-01,2011-09-01|2011-10-01,23084,23084,found,,,,units,,day,True
+Q523,F218,validation,en,What was the revenue from JUMBO SHOPPER VINTAGE RED PAISLEY last month?,product_sales,2011-11-01|2011-12-01,2011-11-01|2011-12-01,22411,22411,found,,,,revenue,,day,True
+Q524,F218,validation,hinglish,Jumbo shopper vintage red paisley se pichle mahine kitna paisa aaya?,product_sales,2011-11-01|2011-12-01,2011-11-01|2011-12-01,22411,22411,found,,,,revenue,,day,True
+Q525,F219,train,en,How much of RED TOADSTOOL LED NIGHT LIGHT did we sell in 2010?,product_sales,2010-01-01|2011-01-01,2010-01-01|2011-01-01,21731,21731,found,,,,units,,month,True
+Q526,F219,train,en,Units of red toadstool led night light in 2010,product_sales,2010-01-01|2011-01-01,2010-01-01|2011-01-01,21731,21731,found,,,,units,,month,True
+Q527,F220,train,en,How many GIRLS ALPHABET IRON ON PATCHES sold last week?,product_sales,2011-11-28|2011-12-05,2011-11-28|2011-12-05,84568,84568,found,,,,units,,day,True
+Q528,F220,train,hinglish,Pichle hafte girls alphabet iron on patches kitne bike?,product_sales,2011-11-28|2011-12-05,2011-11-28|2011-12-05,84568,84568,found,,,,units,,day,True
+Q531,F222,train,en,How much money came in during the last 14 days?,total_revenue,2011-11-26|2011-12-10,2011-11-26|2011-12-10,,,none,,,,revenue,,day,True
+Q532,F222,train,en,Revenue for the last two weeks,total_revenue,2011-11-26|2011-12-10,2011-11-26|2011-12-10,,,none,,,,revenue,,day,True
+Q533,F124,train,en,What was the revenue on 5 December 2011?,total_revenue,2011-12-05|2011-12-06,2011-12-05|2011-12-06,,,none,,,,revenue,,day,True
+Q534,F124,train,en,Total sales amount on 5 Dec 2011,total_revenue,2011-12-05|2011-12-06,2011-12-05|2011-12-06,,,none,,,,revenue,,day,True
+Q535,F048,train,en,Total revenue for December 2010,total_revenue,2010-12-01|2011-01-01,2010-12-01|2011-01-01,,,none,,,,revenue,,day,True
+Q536,F048,train,hinglish,December 2010 ki total bikri paise mein kitni thi?,total_revenue,2010-12-01|2011-01-01,2010-12-01|2011-01-01,,,none,,,,revenue,,day,True
+Q537,F048,train,kannada,Disembar 2010 ralli ondu mottadalli eshtu hanada maaraata aaytu?,total_revenue,2010-12-01|2011-01-01,2010-12-01|2011-01-01,,,none,,,,revenue,,day,True
+Q538,F225,train,en,How much did we bring in this month?,total_revenue,2011-12-01|2011-12-10,2011-12-01|2011-12-10,,,none,,,,units,,day,True
+Q539,F225,train,en,How much has the till collected this month?,total_revenue,2011-12-01|2011-12-10,2011-12-01|2011-12-10,,,none,,,,units,,day,True
+Q540,F226,train,en,Total revenue so far this year,total_revenue,2011-01-01|2011-12-10,2011-01-01|2011-12-10,,,none,,,,revenue,,month,True
+Q541,F226,train,hinglish,Is saal ab tak ka total revenue,total_revenue,2011-01-01|2011-12-10,2011-01-01|2011-12-10,,,none,,,,revenue,,month,True
+Q542,F227,train,en,Which products did not sell at all in October?,slow_or_unsold_products,2011-10-01|2011-11-01,2011-10-01|2011-11-01,,,none,,,,units,,day,True
+Q543,F227,train,hinglish,October mein kaun se products bilkul nahi bike?,slow_or_unsold_products,2011-10-01|2011-11-01,2011-10-01|2011-11-01,,,none,,,,units,,day,True
+Q544,F228,validation,en,List the 5 slowest items this year,slow_or_unsold_products,2011-01-01|2011-12-10,2011-01-01|2011-12-10,,,none,5,5,,units,,month,True
+Q545,F228,validation,en,Show me 5 items that sell the least this year,slow_or_unsold_products,2011-01-01|2011-12-10,2011-01-01|2011-12-10,,,none,5,5,,units,,month,True
+Q546,F229,train,en,Which items have had zero sales in the last 14 days?,slow_or_unsold_products,2011-11-26|2011-12-10,2011-11-26|2011-12-10,,,none,,,,units,,day,True
+Q547,F229,train,en,Products with no sales in the past two weeks,slow_or_unsold_products,2011-11-26|2011-12-10,2011-11-26|2011-12-10,,,none,,,,units,,day,True
+Q548,F230,train,en,What is not moving at all?,slow_or_unsold_products,,,,,none,,,,units,,month,True
+Q549,F230,train,en,Which items just sit there?,slow_or_unsold_products,,,,,none,,,,units,,month,True
+Q550,F231,train,en,Show me stock with no sales last month,slow_or_unsold_products,2011-11-01|2011-12-01,2011-11-01|2011-12-01,,,none,,,,units,,day,True
+Q551,F231,train,en,Stock that did not move in November 2011,slow_or_unsold_products,2011-11-01|2011-12-01,2011-11-01|2011-12-01,,,none,,,,units,,day,True
+Q552,F232,train,kannada,Hindina tingalu maaraata aagada vastugalu yaavudu?,slow_or_unsold_products,2011-11-01|2011-12-01,2011-11-01|2011-12-01,,,none,,,,units,,day,True
+Q553,F232,train,hinglish,Pichle mahine jo maal nahi bika uski list do,slow_or_unsold_products,2011-11-01|2011-12-01,2011-11-01|2011-12-01,,,none,,,,units,,day,True
+Q554,F233,train,en,Daily sales for the last 14 days,sales_by_period,2011-11-26|2011-12-10,2011-11-26|2011-12-10,,,none,,,,units,day,day,True
+Q555,F233,train,en,Day-wise revenue for the past two weeks,sales_by_period,2011-11-26|2011-12-10,2011-11-26|2011-12-10,,,none,,,,revenue,day,day,True
+Q556,F233,train,kannada,Kaleda 14 dinagala dina-dinada maaraata torisi,sales_by_period,2011-11-26|2011-12-10,2011-11-26|2011-12-10,,,none,,,,units,day,day,True
+Q557,F234,train,en,Weekly revenue from September to November 2011,sales_by_period,2011-09-01|2011-12-01,2011-09-01|2011-12-01,,,none,,,,revenue,week,week,True
+Q558,F234,train,hinglish,September se November 2011 tak hafte-wari bikri,sales_by_period,2011-09-01|2011-12-01,2011-09-01|2011-12-01,,,none,,,,units,week,week,True
+Q561,F236,train,en,Monthly revenue for the whole of 2010,sales_by_period,2010-01-01|2011-01-01,2010-01-01|2011-01-01,,,none,,,,revenue,month,month,True
+Q562,F236,train,hinglish,2010 mein mahine ke hisaab se revenue dikhao,sales_by_period,2010-01-01|2011-01-01,2010-01-01|2011-01-01,,,none,,,,revenue,month,month,True
+Q563,F237,train,en,Who are my top 5 customers in September 2011?,top_customers,2011-09-01|2011-10-01,2011-09-01|2011-10-01,,,none,5,5,,units,,day,True
+Q564,F237,train,hinglish,September 2011 ke top 5 customers kaun hain?,top_customers,2011-09-01|2011-10-01,2011-09-01|2011-10-01,,,none,5,5,,units,,day,True
+Q565,F237,train,kannada,Septembar 2011 ralli mukhya 5 grahakaru yaaru?,top_customers,2011-09-01|2011-10-01,2011-09-01|2011-10-01,,,none,5,5,,units,,day,True
+Q566,F238,train,en,Biggest spender of 2010,top_customers,2010-01-01|2011-01-01,2010-01-01|2011-01-01,,,none,1,1,,units,,month,True
+Q567,F238,train,en,Who was the number one customer in 2010?,top_customers,2010-01-01|2011-01-01,2010-01-01|2011-01-01,,,none,1,1,,units,,month,True
+Q570,F240,validation,en,Who keeps buying the most from us?,top_customers,,,,,none,,,,units,,month,True
+Q571,F240,validation,en,Which buyers bring us the most money?,top_customers,,,,,none,,,,revenue,,month,True
+Q572,F241,train,en,Top 3 customers last month,top_customers,2011-11-01|2011-12-01,2011-11-01|2011-12-01,,,none,3,3,,units,,day,True
+Q573,F241,train,hinglish,Pichle mahine ke top 3 grahak,top_customers,2011-11-01|2011-12-01,2011-11-01|2011-12-01,,,none,3,3,,units,,day,True
+Q574,F241,train,kannada,Hindina tingalu mukhya 3 grahakaru,top_customers,2011-11-01|2011-12-01,2011-11-01|2011-12-01,,,none,3,3,,units,,day,True
+Q575,F242,train,en,Top customers for the last 30 days,top_customers,2011-11-10|2011-12-10,2011-11-10|2011-12-10,,,none,,,,units,,day,True
+Q576,F242,train,hinglish,Pichle 30 din ke sabse bade grahak,top_customers,2011-11-10|2011-12-10,2011-11-10|2011-12-10,,,none,,,,units,,day,True
+Q577,F243,train,en,What was returned during September 2011?,returns_summary,2011-09-01|2011-10-01,2011-09-01|2011-10-01,,,none,,,,units,,day,True
+Q578,F243,train,hinglish,September 2011 mein kitna maal wapas aaya?,returns_summary,2011-09-01|2011-10-01,2011-09-01|2011-10-01,,,none,,,,units,,day,True
+Q579,F244,train,en,Total returned value for 2010,returns_summary,2010-01-01|2011-01-01,2010-01-01|2011-01-01,,,none,,,,revenue,,month,True
+Q580,F244,train,en,How much money did returns amount to in 2010?,returns_summary,2010-01-01|2011-01-01,2010-01-01|2011-01-01,,,none,,,,revenue,,month,True
+Q581,F245,validation,en,Returns summary for the last 14 days,returns_summary,2011-11-26|2011-12-10,2011-11-26|2011-12-10,,,none,,,,units,,day,True
+Q582,F245,validation,en,How many units came back in the past two weeks?,returns_summary,2011-11-26|2011-12-10,2011-11-26|2011-12-10,,,none,,,,units,,day,True
+Q583,F246,train,en,Show returns for December 2010,returns_summary,2010-12-01|2011-01-01,2010-12-01|2011-01-01,,,none,,,,units,,day,True
+Q584,F246,train,kannada,Disembar 2010 ralli eshtu vastugalu return aadavu?,returns_summary,2010-12-01|2011-01-01,2010-12-01|2011-01-01,,,none,,,,units,,day,True
+Q585,F247,train,en,What did people send back this year?,returns_summary,2011-01-01|2011-12-10,2011-01-01|2011-12-10,,,none,,,,units,,month,True
+Q586,F247,train,en,What came back to us this year?,returns_summary,2011-01-01|2011-12-10,2011-01-01|2011-12-10,,,none,,,,units,,month,True
+Q587,F248,train,en,How many returns did we have this week?,returns_summary,2011-12-05|2011-12-10,2011-12-05|2011-12-10,,,none,,,,units,,day,True
+Q588,F248,train,hinglish,Is hafte kitne return aaye?,returns_summary,2011-12-05|2011-12-10,2011-12-05|2011-12-10,,,none,,,,units,,day,True
+Q736,F001,train,en,What are my top 5 selling prodcts last month?,top_products,2011-11-01|2011-12-01,2011-11-01|2011-12-01,,,none,5,5,units,units,,day,True
+Q737,F004,validation,en,Wht was my total revnue last month?,total_revenue,2011-11-01|2011-12-01,2011-11-01|2011-12-01,,,none,,,,units,,day,True
+Q738,F007,train,en,How many WHITE HANGING HEART T-LIGHT HOLDER did i sel last month,product_sales,2011-11-01|2011-12-01,2011-11-01|2011-12-01,85123A,85123A,found,,,,units,,day,True
+Q739,F010,validation,en,Which itmes are not selling?,slow_or_unsold_products,,,,,none,,,,units,,month,True
+Q740,F012,train,en,Shwo monthly sales for 2011,sales_by_period,2011-01-01|2012-01-01,2011-01-01|2012-01-01,,,none,,,,units,month,month,True
+Q741,F014,train,en,Who are my top 3 custmers this year?,top_customers,2011-01-01|2011-12-10,2011-01-01|2011-12-10,,,none,3,3,,units,,month,True
+Q743,F011,train,en,Which ded stock should i clear,slow_or_unsold_products,,,,,none,,,,units,,month,True
+Q744,F002,validation,en,Which products earnd the most money this year?,top_products,2011-01-01|2011-12-10,2011-01-01|2011-12-10,,,none,,,revenue,revenue,,month,True
+Q745,F013,train,en,Show daly sales for last week,sales_by_period,2011-11-28|2011-12-05,2011-11-28|2011-12-05,,,none,,,,units,day,day,True

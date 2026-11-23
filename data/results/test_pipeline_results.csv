@@ -1,0 +1,1072 @@
+setting,id,family_id,lang,gold_route,route,risk,outcome,query_type,period,product,label
+No deferral,Q014,F006,en,SQL,SQL,,sql_answered,total_revenue,2011-10-01|2011-10-16,,correct
+"Ordinary thresholding, 90%",Q014,F006,en,SQL,SQL,0.09996672462874867,sql_answered,total_revenue,2011-10-01|2011-10-16,,correct
+"D, 90%",Q014,F006,en,SQL,SQL,0.005263702428917168,sql_answered,total_revenue,2011-10-01|2011-10-16,,correct
+"Ordinary thresholding, 80%",Q014,F006,en,SQL,SQL,0.09996672462874867,sql_answered,total_revenue,2011-10-01|2011-10-16,,correct
+"D, 80%",Q014,F006,en,SQL,SQL,0.005263702428917168,sql_answered,total_revenue,2011-10-01|2011-10-16,,correct
+"Ordinary thresholding, 90%, with rules",Q014,F006,en,SQL,SQL,0.09996672462874867,sql_answered,total_revenue,2011-10-01|2011-10-16,,correct
+"D, 90%, with rules (final system)",Q014,F006,en,SQL,SQL,0.005263702428917168,sql_answered,total_revenue,2011-10-01|2011-10-16,,correct
+No deferral,Q015,F006,en,SQL,SQL,,sql_answered,total_revenue,2011-10-01|2011-10-16,,correct
+"Ordinary thresholding, 90%",Q015,F006,en,SQL,SQL,0.10185927198272393,sql_answered,total_revenue,2011-10-01|2011-10-16,,correct
+"D, 90%",Q015,F006,en,SQL,SQL,0.0067110832764269435,sql_answered,total_revenue,2011-10-01|2011-10-16,,correct
+"Ordinary thresholding, 80%",Q015,F006,en,SQL,SQL,0.10185927198272393,sql_answered,total_revenue,2011-10-01|2011-10-16,,correct
+"D, 80%",Q015,F006,en,SQL,SQL,0.0067110832764269435,sql_answered,total_revenue,2011-10-01|2011-10-16,,correct
+"Ordinary thresholding, 90%, with rules",Q015,F006,en,SQL,SQL,0.10185927198272393,sql_answered,total_revenue,2011-10-01|2011-10-16,,correct
+"D, 90%, with rules (final system)",Q015,F006,en,SQL,SQL,0.0067110832764269435,sql_answered,total_revenue,2011-10-01|2011-10-16,,correct
+No deferral,Q019,F008,en,SQL,SQL,,sql_answered,product_sales,,85099B,correct
+"Ordinary thresholding, 90%",Q019,F008,en,SQL,SQL,0.35064414910384,sql_answered,product_sales,,85099B,correct
+"D, 90%",Q019,F008,en,SQL,SQL,0.5287768892080684,deferred,,,,asked
+"Ordinary thresholding, 80%",Q019,F008,en,SQL,SQL,0.35064414910384,sql_answered,product_sales,,85099B,correct
+"D, 80%",Q019,F008,en,SQL,SQL,0.5287768892080684,deferred,,,,asked
+"Ordinary thresholding, 90%, with rules",Q019,F008,en,SQL,SQL,0.35064414910384,sql_answered,product_sales,,85099B,correct
+"D, 90%, with rules (final system)",Q019,F008,en,SQL,SQL,0.5287768892080684,deferred,,,,asked
+No deferral,Q020,F008,hinglish,SQL,SQL,,sql_answered,product_sales,,85099B,correct
+"Ordinary thresholding, 90%",Q020,F008,hinglish,SQL,SQL,0.36377102638782843,sql_answered,product_sales,,85099B,correct
+"D, 90%",Q020,F008,hinglish,SQL,SQL,0.5926176373058795,deferred,,,,asked
+"Ordinary thresholding, 80%",Q020,F008,hinglish,SQL,SQL,0.36377102638782843,deferred,,,,asked
+"D, 80%",Q020,F008,hinglish,SQL,SQL,0.5926176373058795,deferred,,,,asked
+"Ordinary thresholding, 90%, with rules",Q020,F008,hinglish,SQL,SQL,0.36377102638782843,sql_answered,product_sales,,85099B,correct
+"D, 90%, with rules (final system)",Q020,F008,hinglish,SQL,SQL,0.5926176373058795,deferred,,,,asked
+No deferral,Q033,F015,en,SQL,SQL,,sql_answered,returns_summary,2011-11-01|2011-12-01,,correct
+"Ordinary thresholding, 90%",Q033,F015,en,SQL,SQL,0.11000460272838675,sql_answered,returns_summary,2011-11-01|2011-12-01,,correct
+"D, 90%",Q033,F015,en,SQL,SQL,0.014105495699769514,sql_answered,returns_summary,2011-11-01|2011-12-01,,correct
+"Ordinary thresholding, 80%",Q033,F015,en,SQL,SQL,0.11000460272838675,sql_answered,returns_summary,2011-11-01|2011-12-01,,correct
+"D, 80%",Q033,F015,en,SQL,SQL,0.014105495699769514,sql_answered,returns_summary,2011-11-01|2011-12-01,,correct
+"Ordinary thresholding, 90%, with rules",Q033,F015,en,SQL,SQL,0.11000460272838675,sql_answered,returns_summary,2011-11-01|2011-12-01,,correct
+"D, 90%, with rules (final system)",Q033,F015,en,SQL,SQL,0.014105495699769514,sql_answered,returns_summary,2011-11-01|2011-12-01,,correct
+No deferral,Q034,F015,en,SQL,SQL,,sql_answered,returns_summary,2011-01-01|2012-01-01,,correct
+"Ordinary thresholding, 90%",Q034,F015,en,SQL,SQL,0.10877439938545075,sql_answered,returns_summary,2011-01-01|2012-01-01,,correct
+"D, 90%",Q034,F015,en,SQL,SQL,0.19621909577295282,sql_answered,returns_summary,2011-01-01|2012-01-01,,correct
+"Ordinary thresholding, 80%",Q034,F015,en,SQL,SQL,0.10877439938545075,sql_answered,returns_summary,2011-01-01|2012-01-01,,correct
+"D, 80%",Q034,F015,en,SQL,SQL,0.19621909577295282,sql_answered,returns_summary,2011-01-01|2012-01-01,,correct
+"Ordinary thresholding, 90%, with rules",Q034,F015,en,SQL,SQL,0.10877439938545075,sql_answered,returns_summary,2011-01-01|2012-01-01,,correct
+"D, 90%, with rules (final system)",Q034,F015,en,SQL,SQL,0.19621909577295282,sql_answered,returns_summary,2011-01-01|2012-01-01,,correct
+No deferral,Q035,F015,hinglish,SQL,SQL,,sql_answered,returns_summary,2011-11-01|2011-12-01,,correct
+"Ordinary thresholding, 90%",Q035,F015,hinglish,SQL,SQL,0.1449140923028086,sql_answered,returns_summary,2011-11-01|2011-12-01,,correct
+"D, 90%",Q035,F015,hinglish,SQL,SQL,0.05310254548853792,sql_answered,returns_summary,2011-11-01|2011-12-01,,correct
+"Ordinary thresholding, 80%",Q035,F015,hinglish,SQL,SQL,0.1449140923028086,sql_answered,returns_summary,2011-11-01|2011-12-01,,correct
+"D, 80%",Q035,F015,hinglish,SQL,SQL,0.05310254548853792,sql_answered,returns_summary,2011-11-01|2011-12-01,,correct
+"Ordinary thresholding, 90%, with rules",Q035,F015,hinglish,SQL,SQL,0.1449140923028086,sql_answered,returns_summary,2011-11-01|2011-12-01,,correct
+"D, 90%, with rules (final system)",Q035,F015,hinglish,SQL,SQL,0.05310254548853792,sql_answered,returns_summary,2011-11-01|2011-12-01,,correct
+No deferral,Q039,F017,en,GENERAL,GENERAL,,general,,,,correct
+"Ordinary thresholding, 90%",Q039,F017,en,GENERAL,GENERAL,0.1052473193289124,general,,,,correct
+"D, 90%",Q039,F017,en,GENERAL,GENERAL,0.07082699280571755,general,,,,correct
+"Ordinary thresholding, 80%",Q039,F017,en,GENERAL,GENERAL,0.1052473193289124,general,,,,correct
+"D, 80%",Q039,F017,en,GENERAL,GENERAL,0.07082699280571755,general,,,,correct
+"Ordinary thresholding, 90%, with rules",Q039,F017,en,GENERAL,GENERAL,0.1052473193289124,general,,,,correct
+"D, 90%, with rules (final system)",Q039,F017,en,GENERAL,GENERAL,0.07082699280571755,general,,,,correct
+No deferral,Q040,F017,en,GENERAL,GENERAL,,general,,,,correct
+"Ordinary thresholding, 90%",Q040,F017,en,GENERAL,GENERAL,0.1046577682432771,general,,,,correct
+"D, 90%",Q040,F017,en,GENERAL,GENERAL,0.049519596575984766,general,,,,correct
+"Ordinary thresholding, 80%",Q040,F017,en,GENERAL,GENERAL,0.1046577682432771,general,,,,correct
+"D, 80%",Q040,F017,en,GENERAL,GENERAL,0.049519596575984766,general,,,,correct
+"Ordinary thresholding, 90%, with rules",Q040,F017,en,GENERAL,GENERAL,0.1046577682432771,general,,,,correct
+"D, 90%, with rules (final system)",Q040,F017,en,GENERAL,GENERAL,0.049519596575984766,general,,,,correct
+No deferral,Q041,F017,hinglish,GENERAL,GENERAL,,general,,,,correct
+"Ordinary thresholding, 90%",Q041,F017,hinglish,GENERAL,GENERAL,0.16482965750466672,general,,,,correct
+"D, 90%",Q041,F017,hinglish,GENERAL,GENERAL,0.22103768702871415,general,,,,correct
+"Ordinary thresholding, 80%",Q041,F017,hinglish,GENERAL,GENERAL,0.16482965750466672,general,,,,correct
+"D, 80%",Q041,F017,hinglish,GENERAL,GENERAL,0.22103768702871415,general,,,,correct
+"Ordinary thresholding, 90%, with rules",Q041,F017,hinglish,GENERAL,GENERAL,0.16482965750466672,general,,,,correct
+"D, 90%, with rules (final system)",Q041,F017,hinglish,GENERAL,GENERAL,0.22103768702871415,general,,,,correct
+No deferral,Q042,F018,en,GENERAL,GENERAL,,general,,,,correct
+"Ordinary thresholding, 90%",Q042,F018,en,GENERAL,GENERAL,0.11222310117801937,general,,,,correct
+"D, 90%",Q042,F018,en,GENERAL,GENERAL,0.0217062202839475,general,,,,correct
+"Ordinary thresholding, 80%",Q042,F018,en,GENERAL,GENERAL,0.11222310117801937,general,,,,correct
+"D, 80%",Q042,F018,en,GENERAL,GENERAL,0.0217062202839475,general,,,,correct
+"Ordinary thresholding, 90%, with rules",Q042,F018,en,GENERAL,GENERAL,0.11222310117801937,general,,,,correct
+"D, 90%, with rules (final system)",Q042,F018,en,GENERAL,GENERAL,0.0217062202839475,general,,,,correct
+No deferral,Q043,F018,hinglish,GENERAL,GENERAL,,general,,,,correct
+"Ordinary thresholding, 90%",Q043,F018,hinglish,GENERAL,GENERAL,0.2262125671337626,general,,,,correct
+"D, 90%",Q043,F018,hinglish,GENERAL,GENERAL,0.11413818400023416,general,,,,correct
+"Ordinary thresholding, 80%",Q043,F018,hinglish,GENERAL,GENERAL,0.2262125671337626,general,,,,correct
+"D, 80%",Q043,F018,hinglish,GENERAL,GENERAL,0.11413818400023416,general,,,,correct
+"Ordinary thresholding, 90%, with rules",Q043,F018,hinglish,GENERAL,GENERAL,0.2262125671337626,general,,,,correct
+"D, 90%, with rules (final system)",Q043,F018,hinglish,GENERAL,GENERAL,0.11413818400023416,general,,,,correct
+No deferral,Q044,F019,en,GENERAL,GENERAL,,general,,,,correct
+"Ordinary thresholding, 90%",Q044,F019,en,GENERAL,GENERAL,0.10796253690940849,general,,,,correct
+"D, 90%",Q044,F019,en,GENERAL,GENERAL,0.06726514370287982,general,,,,correct
+"Ordinary thresholding, 80%",Q044,F019,en,GENERAL,GENERAL,0.10796253690940849,general,,,,correct
+"D, 80%",Q044,F019,en,GENERAL,GENERAL,0.06726514370287982,general,,,,correct
+"Ordinary thresholding, 90%, with rules",Q044,F019,en,GENERAL,GENERAL,0.10796253690940849,general,,,,correct
+"D, 90%, with rules (final system)",Q044,F019,en,GENERAL,GENERAL,0.06726514370287982,general,,,,correct
+No deferral,Q045,F019,hinglish,GENERAL,GENERAL,,general,,,,correct
+"Ordinary thresholding, 90%",Q045,F019,hinglish,GENERAL,GENERAL,0.11963690845234598,general,,,,correct
+"D, 90%",Q045,F019,hinglish,GENERAL,GENERAL,0.17608451445427958,general,,,,correct
+"Ordinary thresholding, 80%",Q045,F019,hinglish,GENERAL,GENERAL,0.11963690845234598,general,,,,correct
+"D, 80%",Q045,F019,hinglish,GENERAL,GENERAL,0.17608451445427958,general,,,,correct
+"Ordinary thresholding, 90%, with rules",Q045,F019,hinglish,GENERAL,GENERAL,0.11963690845234598,general,,,,correct
+"D, 90%, with rules (final system)",Q045,F019,hinglish,GENERAL,GENERAL,0.17608451445427958,general,,,,correct
+No deferral,Q055,F024,en,GENERAL,GENERAL,,general,,,,correct
+"Ordinary thresholding, 90%",Q055,F024,en,GENERAL,GENERAL,0.10485180441234665,general,,,,correct
+"D, 90%",Q055,F024,en,GENERAL,GENERAL,0.11927102378589763,general,,,,correct
+"Ordinary thresholding, 80%",Q055,F024,en,GENERAL,GENERAL,0.10485180441234665,general,,,,correct
+"D, 80%",Q055,F024,en,GENERAL,GENERAL,0.11927102378589763,general,,,,correct
+"Ordinary thresholding, 90%, with rules",Q055,F024,en,GENERAL,GENERAL,0.10485180441234665,general,,,,correct
+"D, 90%, with rules (final system)",Q055,F024,en,GENERAL,GENERAL,0.11927102378589763,general,,,,correct
+No deferral,Q056,F024,en,GENERAL,GENERAL,,general,,,,correct
+"Ordinary thresholding, 90%",Q056,F024,en,GENERAL,GENERAL,0.10796093437811327,general,,,,correct
+"D, 90%",Q056,F024,en,GENERAL,GENERAL,0.007585679059705988,general,,,,correct
+"Ordinary thresholding, 80%",Q056,F024,en,GENERAL,GENERAL,0.10796093437811327,general,,,,correct
+"D, 80%",Q056,F024,en,GENERAL,GENERAL,0.007585679059705988,general,,,,correct
+"Ordinary thresholding, 90%, with rules",Q056,F024,en,GENERAL,GENERAL,0.10796093437811327,general,,,,correct
+"D, 90%, with rules (final system)",Q056,F024,en,GENERAL,GENERAL,0.007585679059705988,general,,,,correct
+No deferral,Q057,F024,hinglish,GENERAL,GENERAL,,general,,,,correct
+"Ordinary thresholding, 90%",Q057,F024,hinglish,GENERAL,GENERAL,0.11604645590533247,general,,,,correct
+"D, 90%",Q057,F024,hinglish,GENERAL,GENERAL,0.014497471481688295,general,,,,correct
+"Ordinary thresholding, 80%",Q057,F024,hinglish,GENERAL,GENERAL,0.11604645590533247,general,,,,correct
+"D, 80%",Q057,F024,hinglish,GENERAL,GENERAL,0.014497471481688295,general,,,,correct
+"Ordinary thresholding, 90%, with rules",Q057,F024,hinglish,GENERAL,GENERAL,0.11604645590533247,general,,,,correct
+"D, 90%, with rules (final system)",Q057,F024,hinglish,GENERAL,GENERAL,0.014497471481688295,general,,,,correct
+No deferral,Q074,F032,en,CLARIFY,SQL,,sql_answered,top_products,2011-12-01|2011-12-10,,ran_sql_wrongly
+"Ordinary thresholding, 90%",Q074,F032,en,CLARIFY,SQL,0.11257959467284939,sql_answered,top_products,2011-12-01|2011-12-10,,ran_sql_wrongly
+"D, 90%",Q074,F032,en,CLARIFY,SQL,0.7102054884744047,deferred,,,,asked
+"Ordinary thresholding, 80%",Q074,F032,en,CLARIFY,SQL,0.11257959467284939,sql_answered,top_products,2011-12-01|2011-12-10,,ran_sql_wrongly
+"D, 80%",Q074,F032,en,CLARIFY,SQL,0.7102054884744047,deferred,,,,asked
+"Ordinary thresholding, 90%, with rules",Q074,F032,en,CLARIFY,SQL,0.11257959467284939,sql_answered,top_products,2011-12-01|2011-12-10,,ran_sql_wrongly
+"D, 90%, with rules (final system)",Q074,F032,en,CLARIFY,SQL,0.7102054884744047,deferred,,,,asked
+No deferral,Q075,F032,hinglish,CLARIFY,SQL,,sql_answered,top_products,,,ran_sql_wrongly
+"Ordinary thresholding, 90%",Q075,F032,hinglish,CLARIFY,SQL,0.15781661642848988,sql_answered,top_products,,,ran_sql_wrongly
+"D, 90%",Q075,F032,hinglish,CLARIFY,SQL,0.8933667250839518,deferred,,,,asked
+"Ordinary thresholding, 80%",Q075,F032,hinglish,CLARIFY,SQL,0.15781661642848988,sql_answered,top_products,,,ran_sql_wrongly
+"D, 80%",Q075,F032,hinglish,CLARIFY,SQL,0.8933667250839518,deferred,,,,asked
+"Ordinary thresholding, 90%, with rules",Q075,F032,hinglish,CLARIFY,SQL,0.15781661642848988,sql_answered,top_products,,,ran_sql_wrongly
+"D, 90%, with rules (final system)",Q075,F032,hinglish,CLARIFY,SQL,0.8933667250839518,deferred,,,,asked
+No deferral,Q093,F041,en,CLARIFY,CLARIFY,,clarify,,,,correct
+"Ordinary thresholding, 90%",Q093,F041,en,CLARIFY,CLARIFY,0.06997167125197012,clarify,,,,correct
+"D, 90%",Q093,F041,en,CLARIFY,CLARIFY,0.29089565919372934,clarify,,,,correct
+"Ordinary thresholding, 80%",Q093,F041,en,CLARIFY,CLARIFY,0.06997167125197012,clarify,,,,correct
+"D, 80%",Q093,F041,en,CLARIFY,CLARIFY,0.29089565919372934,clarify,,,,correct
+"Ordinary thresholding, 90%, with rules",Q093,F041,en,CLARIFY,CLARIFY,0.06997167125197012,clarify,,,,correct
+"D, 90%, with rules (final system)",Q093,F041,en,CLARIFY,CLARIFY,0.29089565919372934,clarify,,,,correct
+No deferral,Q094,F041,hinglish,CLARIFY,CLARIFY,,clarify,,,,correct
+"Ordinary thresholding, 90%",Q094,F041,hinglish,CLARIFY,CLARIFY,0.1466931467503303,clarify,,,,correct
+"D, 90%",Q094,F041,hinglish,CLARIFY,CLARIFY,0.4200708918773764,clarify,,,,correct
+"Ordinary thresholding, 80%",Q094,F041,hinglish,CLARIFY,CLARIFY,0.1466931467503303,clarify,,,,correct
+"D, 80%",Q094,F041,hinglish,CLARIFY,CLARIFY,0.4200708918773764,deferred,,,,asked
+"Ordinary thresholding, 90%, with rules",Q094,F041,hinglish,CLARIFY,CLARIFY,0.1466931467503303,clarify,,,,correct
+"D, 90%, with rules (final system)",Q094,F041,hinglish,CLARIFY,CLARIFY,0.4200708918773764,clarify,,,,correct
+No deferral,Q107,F006,hinglish,SQL,SQL,,sql_answered,total_revenue,2011-10-01|2011-10-16,,correct
+"Ordinary thresholding, 90%",Q107,F006,hinglish,SQL,SQL,0.10081915905915306,sql_answered,total_revenue,2011-10-01|2011-10-16,,correct
+"D, 90%",Q107,F006,hinglish,SQL,SQL,0.004637064437853523,sql_answered,total_revenue,2011-10-01|2011-10-16,,correct
+"Ordinary thresholding, 80%",Q107,F006,hinglish,SQL,SQL,0.10081915905915306,sql_answered,total_revenue,2011-10-01|2011-10-16,,correct
+"D, 80%",Q107,F006,hinglish,SQL,SQL,0.004637064437853523,sql_answered,total_revenue,2011-10-01|2011-10-16,,correct
+"Ordinary thresholding, 90%, with rules",Q107,F006,hinglish,SQL,SQL,0.10081915905915306,sql_answered,total_revenue,2011-10-01|2011-10-16,,correct
+"D, 90%, with rules (final system)",Q107,F006,hinglish,SQL,SQL,0.004637064437853523,sql_answered,total_revenue,2011-10-01|2011-10-16,,correct
+No deferral,Q109,F008,en,SQL,SQL,,sql_answered,product_sales,,85099B,correct
+"Ordinary thresholding, 90%",Q109,F008,en,SQL,SQL,0.16104973284851887,sql_answered,product_sales,,85099B,correct
+"D, 90%",Q109,F008,en,SQL,SQL,0.2281564908961767,sql_answered,product_sales,,85099B,correct
+"Ordinary thresholding, 80%",Q109,F008,en,SQL,SQL,0.16104973284851887,sql_answered,product_sales,,85099B,correct
+"D, 80%",Q109,F008,en,SQL,SQL,0.2281564908961767,sql_answered,product_sales,,85099B,correct
+"Ordinary thresholding, 90%, with rules",Q109,F008,en,SQL,SQL,0.16104973284851887,sql_answered,product_sales,,85099B,correct
+"D, 90%, with rules (final system)",Q109,F008,en,SQL,SQL,0.2281564908961767,sql_answered,product_sales,,85099B,correct
+No deferral,Q117,F015,kannada,SQL,SQL,,sql_answered,returns_summary,2011-11-01|2011-12-01,,correct
+"Ordinary thresholding, 90%",Q117,F015,kannada,SQL,SQL,0.10157397368150778,sql_answered,returns_summary,2011-11-01|2011-12-01,,correct
+"D, 90%",Q117,F015,kannada,SQL,SQL,0.03714795522379576,sql_answered,returns_summary,2011-11-01|2011-12-01,,correct
+"Ordinary thresholding, 80%",Q117,F015,kannada,SQL,SQL,0.10157397368150778,sql_answered,returns_summary,2011-11-01|2011-12-01,,correct
+"D, 80%",Q117,F015,kannada,SQL,SQL,0.03714795522379576,sql_answered,returns_summary,2011-11-01|2011-12-01,,correct
+"Ordinary thresholding, 90%, with rules",Q117,F015,kannada,SQL,SQL,0.10157397368150778,sql_answered,returns_summary,2011-11-01|2011-12-01,,correct
+"D, 90%, with rules (final system)",Q117,F015,kannada,SQL,SQL,0.03714795522379576,sql_answered,returns_summary,2011-11-01|2011-12-01,,correct
+No deferral,Q119,F017,kannada,GENERAL,GENERAL,,general,,,,correct
+"Ordinary thresholding, 90%",Q119,F017,kannada,GENERAL,GENERAL,0.11335244303852188,general,,,,correct
+"D, 90%",Q119,F017,kannada,GENERAL,GENERAL,0.14071489163509443,general,,,,correct
+"Ordinary thresholding, 80%",Q119,F017,kannada,GENERAL,GENERAL,0.11335244303852188,general,,,,correct
+"D, 80%",Q119,F017,kannada,GENERAL,GENERAL,0.14071489163509443,general,,,,correct
+"Ordinary thresholding, 90%, with rules",Q119,F017,kannada,GENERAL,GENERAL,0.11335244303852188,general,,,,correct
+"D, 90%, with rules (final system)",Q119,F017,kannada,GENERAL,GENERAL,0.14071489163509443,general,,,,correct
+No deferral,Q120,F018,en,GENERAL,GENERAL,,general,,,,correct
+"Ordinary thresholding, 90%",Q120,F018,en,GENERAL,GENERAL,0.44444424302629615,deferred,,,,asked
+"D, 90%",Q120,F018,en,GENERAL,GENERAL,0.27911637062373335,general,,,,correct
+"Ordinary thresholding, 80%",Q120,F018,en,GENERAL,GENERAL,0.44444424302629615,deferred,,,,asked
+"D, 80%",Q120,F018,en,GENERAL,GENERAL,0.27911637062373335,general,,,,correct
+"Ordinary thresholding, 90%, with rules",Q120,F018,en,GENERAL,GENERAL,0.44444424302629615,deferred,,,,asked
+"D, 90%, with rules (final system)",Q120,F018,en,GENERAL,GENERAL,0.27911637062373335,general,,,,correct
+No deferral,Q121,F019,kannada,GENERAL,GENERAL,,general,,,,correct
+"Ordinary thresholding, 90%",Q121,F019,kannada,GENERAL,GENERAL,0.13261225937214094,general,,,,correct
+"D, 90%",Q121,F019,kannada,GENERAL,GENERAL,0.09702483529756771,general,,,,correct
+"Ordinary thresholding, 80%",Q121,F019,kannada,GENERAL,GENERAL,0.13261225937214094,general,,,,correct
+"D, 80%",Q121,F019,kannada,GENERAL,GENERAL,0.09702483529756771,general,,,,correct
+"Ordinary thresholding, 90%, with rules",Q121,F019,kannada,GENERAL,GENERAL,0.13261225937214094,general,,,,correct
+"D, 90%, with rules (final system)",Q121,F019,kannada,GENERAL,GENERAL,0.09702483529756771,general,,,,correct
+No deferral,Q125,F024,kannada,GENERAL,GENERAL,,general,,,,correct
+"Ordinary thresholding, 90%",Q125,F024,kannada,GENERAL,GENERAL,0.17062010834946706,general,,,,correct
+"D, 90%",Q125,F024,kannada,GENERAL,GENERAL,0.01993699632634136,general,,,,correct
+"Ordinary thresholding, 80%",Q125,F024,kannada,GENERAL,GENERAL,0.17062010834946706,general,,,,correct
+"D, 80%",Q125,F024,kannada,GENERAL,GENERAL,0.01993699632634136,general,,,,correct
+"Ordinary thresholding, 90%, with rules",Q125,F024,kannada,GENERAL,GENERAL,0.17062010834946706,general,,,,correct
+"D, 90%, with rules (final system)",Q125,F024,kannada,GENERAL,GENERAL,0.01993699632634136,general,,,,correct
+No deferral,Q132,F032,kannada,CLARIFY,CLARIFY,,clarify,,,,correct
+"Ordinary thresholding, 90%",Q132,F032,kannada,CLARIFY,CLARIFY,0.28507558813823075,clarify,,,,correct
+"D, 90%",Q132,F032,kannada,CLARIFY,CLARIFY,0.03621801954027774,clarify,,,,correct
+"Ordinary thresholding, 80%",Q132,F032,kannada,CLARIFY,CLARIFY,0.28507558813823075,clarify,,,,correct
+"D, 80%",Q132,F032,kannada,CLARIFY,CLARIFY,0.03621801954027774,clarify,,,,correct
+"Ordinary thresholding, 90%, with rules",Q132,F032,kannada,CLARIFY,CLARIFY,0.28507558813823075,clarify,,,,correct
+"D, 90%, with rules (final system)",Q132,F032,kannada,CLARIFY,CLARIFY,0.03621801954027774,clarify,,,,correct
+No deferral,Q154,F050,en,SQL,CLARIFY,,clarify,,,,asked
+"Ordinary thresholding, 90%",Q154,F050,en,SQL,CLARIFY,0.09812456998177965,clarify,,,,asked
+"D, 90%",Q154,F050,en,SQL,CLARIFY,0.37518315025545895,clarify,,,,asked
+"Ordinary thresholding, 80%",Q154,F050,en,SQL,CLARIFY,0.09812456998177965,clarify,,,,asked
+"D, 80%",Q154,F050,en,SQL,CLARIFY,0.37518315025545895,deferred,,,,asked
+"Ordinary thresholding, 90%, with rules",Q154,F050,en,SQL,CLARIFY,0.09812456998177965,clarify,,,,asked
+"D, 90%, with rules (final system)",Q154,F050,en,SQL,CLARIFY,0.37518315025545895,clarify,,,,asked
+No deferral,Q155,F050,en,SQL,SQL,,sql_answered,product_sales,2011-01-01|2011-12-10,22197,correct
+"Ordinary thresholding, 90%",Q155,F050,en,SQL,SQL,0.4213567871773227,sql_answered,product_sales,2011-01-01|2011-12-10,22197,correct
+"D, 90%",Q155,F050,en,SQL,SQL,0.44915727994401744,sql_answered,product_sales,2011-01-01|2011-12-10,22197,correct
+"Ordinary thresholding, 80%",Q155,F050,en,SQL,SQL,0.4213567871773227,deferred,,,,asked
+"D, 80%",Q155,F050,en,SQL,SQL,0.44915727994401744,deferred,,,,asked
+"Ordinary thresholding, 90%, with rules",Q155,F050,en,SQL,SQL,0.4213567871773227,sql_answered,product_sales,2011-01-01|2011-12-10,22197,correct
+"D, 90%, with rules (final system)",Q155,F050,en,SQL,SQL,0.44915727994401744,sql_answered,product_sales,2011-01-01|2011-12-10,22197,correct
+No deferral,Q156,F050,en,SQL,CLARIFY,,clarify,,,,asked
+"Ordinary thresholding, 90%",Q156,F050,en,SQL,CLARIFY,0.21102631080965084,clarify,,,,asked
+"D, 90%",Q156,F050,en,SQL,CLARIFY,0.3403326233783892,clarify,,,,asked
+"Ordinary thresholding, 80%",Q156,F050,en,SQL,CLARIFY,0.21102631080965084,clarify,,,,asked
+"D, 80%",Q156,F050,en,SQL,CLARIFY,0.3403326233783892,clarify,,,,asked
+"Ordinary thresholding, 90%, with rules",Q156,F050,en,SQL,CLARIFY,0.21102631080965084,clarify,,,,asked
+"D, 90%, with rules (final system)",Q156,F050,en,SQL,CLARIFY,0.3403326233783892,clarify,,,,asked
+No deferral,Q157,F050,en,SQL,CLARIFY,,clarify,,,,asked
+"Ordinary thresholding, 90%",Q157,F050,en,SQL,CLARIFY,0.3790787174329052,clarify,,,,asked
+"D, 90%",Q157,F050,en,SQL,CLARIFY,0.7966069381673554,deferred,,,,asked
+"Ordinary thresholding, 80%",Q157,F050,en,SQL,CLARIFY,0.3790787174329052,deferred,,,,asked
+"D, 80%",Q157,F050,en,SQL,CLARIFY,0.7966069381673554,deferred,,,,asked
+"Ordinary thresholding, 90%, with rules",Q157,F050,en,SQL,CLARIFY,0.3790787174329052,clarify,,,,asked
+"D, 90%, with rules (final system)",Q157,F050,en,SQL,CLARIFY,0.7966069381673554,deferred,,,,asked
+No deferral,Q165,F054,en,SQL,SQL,,sql_answered,slow_or_unsold_products,2011-11-10|2011-12-10,,correct
+"Ordinary thresholding, 90%",Q165,F054,en,SQL,SQL,0.10358738373065013,sql_answered,slow_or_unsold_products,2011-11-10|2011-12-10,,correct
+"D, 90%",Q165,F054,en,SQL,SQL,0.009031103901438969,sql_answered,slow_or_unsold_products,2011-11-10|2011-12-10,,correct
+"Ordinary thresholding, 80%",Q165,F054,en,SQL,SQL,0.10358738373065013,sql_answered,slow_or_unsold_products,2011-11-10|2011-12-10,,correct
+"D, 80%",Q165,F054,en,SQL,SQL,0.009031103901438969,sql_answered,slow_or_unsold_products,2011-11-10|2011-12-10,,correct
+"Ordinary thresholding, 90%, with rules",Q165,F054,en,SQL,SQL,0.10358738373065013,sql_answered,slow_or_unsold_products,2011-11-10|2011-12-10,,correct
+"D, 90%, with rules (final system)",Q165,F054,en,SQL,SQL,0.009031103901438969,sql_answered,slow_or_unsold_products,2011-11-10|2011-12-10,,correct
+No deferral,Q166,F054,hinglish,SQL,SQL,,sql_answered,slow_or_unsold_products,2011-11-10|2011-12-10,,correct
+"Ordinary thresholding, 90%",Q166,F054,hinglish,SQL,SQL,0.1378589665259975,sql_answered,slow_or_unsold_products,2011-11-10|2011-12-10,,correct
+"D, 90%",Q166,F054,hinglish,SQL,SQL,0.019962036748149715,sql_answered,slow_or_unsold_products,2011-11-10|2011-12-10,,correct
+"Ordinary thresholding, 80%",Q166,F054,hinglish,SQL,SQL,0.1378589665259975,sql_answered,slow_or_unsold_products,2011-11-10|2011-12-10,,correct
+"D, 80%",Q166,F054,hinglish,SQL,SQL,0.019962036748149715,sql_answered,slow_or_unsold_products,2011-11-10|2011-12-10,,correct
+"Ordinary thresholding, 90%, with rules",Q166,F054,hinglish,SQL,SQL,0.1378589665259975,sql_answered,slow_or_unsold_products,2011-11-10|2011-12-10,,correct
+"D, 90%, with rules (final system)",Q166,F054,hinglish,SQL,SQL,0.019962036748149715,sql_answered,slow_or_unsold_products,2011-11-10|2011-12-10,,correct
+No deferral,Q167,F054,kannada,SQL,SQL,,sql_answered,slow_or_unsold_products,2011-11-10|2011-12-10,,correct
+"Ordinary thresholding, 90%",Q167,F054,kannada,SQL,SQL,0.10122074187164332,sql_answered,slow_or_unsold_products,2011-11-10|2011-12-10,,correct
+"D, 90%",Q167,F054,kannada,SQL,SQL,0.029574748878956832,sql_answered,slow_or_unsold_products,2011-11-10|2011-12-10,,correct
+"Ordinary thresholding, 80%",Q167,F054,kannada,SQL,SQL,0.10122074187164332,sql_answered,slow_or_unsold_products,2011-11-10|2011-12-10,,correct
+"D, 80%",Q167,F054,kannada,SQL,SQL,0.029574748878956832,sql_answered,slow_or_unsold_products,2011-11-10|2011-12-10,,correct
+"Ordinary thresholding, 90%, with rules",Q167,F054,kannada,SQL,SQL,0.10122074187164332,sql_answered,slow_or_unsold_products,2011-11-10|2011-12-10,,correct
+"D, 90%, with rules (final system)",Q167,F054,kannada,SQL,SQL,0.029574748878956832,sql_answered,slow_or_unsold_products,2011-11-10|2011-12-10,,correct
+No deferral,Q179,F059,en,SQL,CLARIFY,,clarify,,,,asked
+"Ordinary thresholding, 90%",Q179,F059,en,SQL,CLARIFY,0.15872271771910407,clarify,,,,asked
+"D, 90%",Q179,F059,en,SQL,CLARIFY,0.17606357429359823,clarify,,,,asked
+"Ordinary thresholding, 80%",Q179,F059,en,SQL,CLARIFY,0.15872271771910407,clarify,,,,asked
+"D, 80%",Q179,F059,en,SQL,CLARIFY,0.17606357429359823,clarify,,,,asked
+"Ordinary thresholding, 90%, with rules",Q179,F059,en,SQL,CLARIFY,0.15872271771910407,clarify,,,,asked
+"D, 90%, with rules (final system)",Q179,F059,en,SQL,CLARIFY,0.17606357429359823,clarify,,,,asked
+No deferral,Q180,F059,hinglish,SQL,SQL,,sql_answered,top_customers,,,correct
+"Ordinary thresholding, 90%",Q180,F059,hinglish,SQL,SQL,0.10687222186966316,sql_answered,top_customers,,,correct
+"D, 90%",Q180,F059,hinglish,SQL,SQL,0.05843502859669625,sql_answered,top_customers,,,correct
+"Ordinary thresholding, 80%",Q180,F059,hinglish,SQL,SQL,0.10687222186966316,sql_answered,top_customers,,,correct
+"D, 80%",Q180,F059,hinglish,SQL,SQL,0.05843502859669625,sql_answered,top_customers,,,correct
+"Ordinary thresholding, 90%, with rules",Q180,F059,hinglish,SQL,SQL,0.10687222186966316,sql_answered,top_customers,,,correct
+"D, 90%, with rules (final system)",Q180,F059,hinglish,SQL,SQL,0.05843502859669625,sql_answered,top_customers,,,correct
+No deferral,Q181,F059,kannada,SQL,SQL,,sql_answered,top_customers,,,correct
+"Ordinary thresholding, 90%",Q181,F059,kannada,SQL,SQL,0.2681576347908874,sql_answered,top_customers,,,correct
+"D, 90%",Q181,F059,kannada,SQL,SQL,0.2655222781011489,sql_answered,top_customers,,,correct
+"Ordinary thresholding, 80%",Q181,F059,kannada,SQL,SQL,0.2681576347908874,sql_answered,top_customers,,,correct
+"D, 80%",Q181,F059,kannada,SQL,SQL,0.2655222781011489,sql_answered,top_customers,,,correct
+"Ordinary thresholding, 90%, with rules",Q181,F059,kannada,SQL,SQL,0.2681576347908874,sql_answered,top_customers,,,correct
+"D, 90%, with rules (final system)",Q181,F059,kannada,SQL,SQL,0.2655222781011489,sql_answered,top_customers,,,correct
+No deferral,Q182,F060,en,SQL,SQL,,sql_answered,top_customers,2011-11-01|2011-12-01,,correct
+"Ordinary thresholding, 90%",Q182,F060,en,SQL,SQL,0.17491824347307172,sql_answered,top_customers,2011-11-01|2011-12-01,,correct
+"D, 90%",Q182,F060,en,SQL,SQL,0.033159106724668194,sql_answered,top_customers,2011-11-01|2011-12-01,,correct
+"Ordinary thresholding, 80%",Q182,F060,en,SQL,SQL,0.17491824347307172,sql_answered,top_customers,2011-11-01|2011-12-01,,correct
+"D, 80%",Q182,F060,en,SQL,SQL,0.033159106724668194,sql_answered,top_customers,2011-11-01|2011-12-01,,correct
+"Ordinary thresholding, 90%, with rules",Q182,F060,en,SQL,SQL,0.17491824347307172,sql_answered,top_customers,2011-11-01|2011-12-01,,correct
+"D, 90%, with rules (final system)",Q182,F060,en,SQL,SQL,0.033159106724668194,sql_answered,top_customers,2011-11-01|2011-12-01,,correct
+No deferral,Q183,F060,kannada,SQL,SQL,,sql_answered,top_customers,2011-11-01|2011-12-01,,correct
+"Ordinary thresholding, 90%",Q183,F060,kannada,SQL,SQL,0.2839362884595812,sql_answered,top_customers,2011-11-01|2011-12-01,,correct
+"D, 90%",Q183,F060,kannada,SQL,SQL,0.14707754582098373,sql_answered,top_customers,2011-11-01|2011-12-01,,correct
+"Ordinary thresholding, 80%",Q183,F060,kannada,SQL,SQL,0.2839362884595812,sql_answered,top_customers,2011-11-01|2011-12-01,,correct
+"D, 80%",Q183,F060,kannada,SQL,SQL,0.14707754582098373,sql_answered,top_customers,2011-11-01|2011-12-01,,correct
+"Ordinary thresholding, 90%, with rules",Q183,F060,kannada,SQL,SQL,0.2839362884595812,sql_answered,top_customers,2011-11-01|2011-12-01,,correct
+"D, 90%, with rules (final system)",Q183,F060,kannada,SQL,SQL,0.14707754582098373,sql_answered,top_customers,2011-11-01|2011-12-01,,correct
+No deferral,Q191,F015,en,SQL,SQL,,sql_answered,returns_summary,2010-01-01|2011-01-01,,correct
+"Ordinary thresholding, 90%",Q191,F015,en,SQL,SQL,0.10405314133657995,sql_answered,returns_summary,2010-01-01|2011-01-01,,correct
+"D, 90%",Q191,F015,en,SQL,SQL,0.24052280623518887,sql_answered,returns_summary,2010-01-01|2011-01-01,,correct
+"Ordinary thresholding, 80%",Q191,F015,en,SQL,SQL,0.10405314133657995,sql_answered,returns_summary,2010-01-01|2011-01-01,,correct
+"D, 80%",Q191,F015,en,SQL,SQL,0.24052280623518887,sql_answered,returns_summary,2010-01-01|2011-01-01,,correct
+"Ordinary thresholding, 90%, with rules",Q191,F015,en,SQL,SQL,0.10405314133657995,sql_answered,returns_summary,2010-01-01|2011-01-01,,correct
+"D, 90%, with rules (final system)",Q191,F015,en,SQL,SQL,0.24052280623518887,sql_answered,returns_summary,2010-01-01|2011-01-01,,correct
+No deferral,Q192,F015,en,SQL,SQL,,sql_answered,returns_summary,2010-01-01|2011-01-01,,correct
+"Ordinary thresholding, 90%",Q192,F015,en,SQL,SQL,0.10234182993666929,sql_answered,returns_summary,2010-01-01|2011-01-01,,correct
+"D, 90%",Q192,F015,en,SQL,SQL,0.029199738970837424,sql_answered,returns_summary,2010-01-01|2011-01-01,,correct
+"Ordinary thresholding, 80%",Q192,F015,en,SQL,SQL,0.10234182993666929,sql_answered,returns_summary,2010-01-01|2011-01-01,,correct
+"D, 80%",Q192,F015,en,SQL,SQL,0.029199738970837424,sql_answered,returns_summary,2010-01-01|2011-01-01,,correct
+"Ordinary thresholding, 90%, with rules",Q192,F015,en,SQL,SQL,0.10234182993666929,sql_answered,returns_summary,2010-01-01|2011-01-01,,correct
+"D, 90%, with rules (final system)",Q192,F015,en,SQL,SQL,0.029199738970837424,sql_answered,returns_summary,2010-01-01|2011-01-01,,correct
+No deferral,Q193,F065,en,GENERAL,GENERAL,,general,,,,correct
+"Ordinary thresholding, 90%",Q193,F065,en,GENERAL,GENERAL,0.104944606486015,general,,,,correct
+"D, 90%",Q193,F065,en,GENERAL,GENERAL,0.027488386902133465,general,,,,correct
+"Ordinary thresholding, 80%",Q193,F065,en,GENERAL,GENERAL,0.104944606486015,general,,,,correct
+"D, 80%",Q193,F065,en,GENERAL,GENERAL,0.027488386902133465,general,,,,correct
+"Ordinary thresholding, 90%, with rules",Q193,F065,en,GENERAL,GENERAL,0.104944606486015,general,,,,correct
+"D, 90%, with rules (final system)",Q193,F065,en,GENERAL,GENERAL,0.027488386902133465,general,,,,correct
+No deferral,Q194,F065,kannada,GENERAL,GENERAL,,general,,,,correct
+"Ordinary thresholding, 90%",Q194,F065,kannada,GENERAL,GENERAL,0.10609940456400158,general,,,,correct
+"D, 90%",Q194,F065,kannada,GENERAL,GENERAL,0.015280825273184136,general,,,,correct
+"Ordinary thresholding, 80%",Q194,F065,kannada,GENERAL,GENERAL,0.10609940456400158,general,,,,correct
+"D, 80%",Q194,F065,kannada,GENERAL,GENERAL,0.015280825273184136,general,,,,correct
+"Ordinary thresholding, 90%, with rules",Q194,F065,kannada,GENERAL,GENERAL,0.10609940456400158,general,,,,correct
+"D, 90%, with rules (final system)",Q194,F065,kannada,GENERAL,GENERAL,0.015280825273184136,general,,,,correct
+No deferral,Q224,F078,en,GENERAL,GENERAL,,general,,,,correct
+"Ordinary thresholding, 90%",Q224,F078,en,GENERAL,GENERAL,0.1376372303321236,general,,,,correct
+"D, 90%",Q224,F078,en,GENERAL,GENERAL,0.12398295028127936,general,,,,correct
+"Ordinary thresholding, 80%",Q224,F078,en,GENERAL,GENERAL,0.1376372303321236,general,,,,correct
+"D, 80%",Q224,F078,en,GENERAL,GENERAL,0.12398295028127936,general,,,,correct
+"Ordinary thresholding, 90%, with rules",Q224,F078,en,GENERAL,GENERAL,0.1376372303321236,general,,,,correct
+"D, 90%, with rules (final system)",Q224,F078,en,GENERAL,GENERAL,0.12398295028127936,general,,,,correct
+No deferral,Q225,F078,en,GENERAL,GENERAL,,general,,,,correct
+"Ordinary thresholding, 90%",Q225,F078,en,GENERAL,GENERAL,0.10701450292577297,general,,,,correct
+"D, 90%",Q225,F078,en,GENERAL,GENERAL,0.035169553620808675,general,,,,correct
+"Ordinary thresholding, 80%",Q225,F078,en,GENERAL,GENERAL,0.10701450292577297,general,,,,correct
+"D, 80%",Q225,F078,en,GENERAL,GENERAL,0.035169553620808675,general,,,,correct
+"Ordinary thresholding, 90%, with rules",Q225,F078,en,GENERAL,GENERAL,0.10701450292577297,general,,,,correct
+"D, 90%, with rules (final system)",Q225,F078,en,GENERAL,GENERAL,0.035169553620808675,general,,,,correct
+No deferral,Q234,F083,en,GENERAL,GENERAL,,general,,,,correct
+"Ordinary thresholding, 90%",Q234,F083,en,GENERAL,GENERAL,0.11698087033290017,general,,,,correct
+"D, 90%",Q234,F083,en,GENERAL,GENERAL,0.007294579876010677,general,,,,correct
+"Ordinary thresholding, 80%",Q234,F083,en,GENERAL,GENERAL,0.11698087033290017,general,,,,correct
+"D, 80%",Q234,F083,en,GENERAL,GENERAL,0.007294579876010677,general,,,,correct
+"Ordinary thresholding, 90%, with rules",Q234,F083,en,GENERAL,GENERAL,0.11698087033290017,general,,,,correct
+"D, 90%, with rules (final system)",Q234,F083,en,GENERAL,GENERAL,0.007294579876010677,general,,,,correct
+No deferral,Q235,F083,kannada,GENERAL,SQL,,sql_answered,top_products,,,ran_sql_wrongly
+"Ordinary thresholding, 90%",Q235,F083,kannada,GENERAL,SQL,0.5556942772211909,deferred,,,,asked
+"D, 90%",Q235,F083,kannada,GENERAL,SQL,0.3475071679730956,sql_answered,top_products,,,ran_sql_wrongly
+"Ordinary thresholding, 80%",Q235,F083,kannada,GENERAL,SQL,0.5556942772211909,deferred,,,,asked
+"D, 80%",Q235,F083,kannada,GENERAL,SQL,0.3475071679730956,deferred,,,,asked
+"Ordinary thresholding, 90%, with rules",Q235,F083,kannada,GENERAL,SQL,0.5556942772211909,deferred,,,,asked
+"D, 90%, with rules (final system)",Q235,F083,kannada,GENERAL,SQL,0.3475071679730956,sql_answered,top_products,,,ran_sql_wrongly
+No deferral,Q250,F090,en,CLARIFY,CLARIFY,,clarify,,,,correct
+"Ordinary thresholding, 90%",Q250,F090,en,CLARIFY,CLARIFY,0.23400953778927802,clarify,,,,correct
+"D, 90%",Q250,F090,en,CLARIFY,CLARIFY,0.4775052068737077,clarify,,,,correct
+"Ordinary thresholding, 80%",Q250,F090,en,CLARIFY,CLARIFY,0.23400953778927802,clarify,,,,correct
+"D, 80%",Q250,F090,en,CLARIFY,CLARIFY,0.4775052068737077,deferred,,,,asked
+"Ordinary thresholding, 90%, with rules",Q250,F090,en,CLARIFY,CLARIFY,0.23400953778927802,clarify,,,,correct
+"D, 90%, with rules (final system)",Q250,F090,en,CLARIFY,CLARIFY,0.4775052068737077,clarify,,,,correct
+No deferral,Q251,F090,hinglish,CLARIFY,CLARIFY,,clarify,,,,correct
+"Ordinary thresholding, 90%",Q251,F090,hinglish,CLARIFY,CLARIFY,0.08619663180986747,clarify,,,,correct
+"D, 90%",Q251,F090,hinglish,CLARIFY,CLARIFY,0.5581844713743471,deferred,,,,asked
+"Ordinary thresholding, 80%",Q251,F090,hinglish,CLARIFY,CLARIFY,0.08619663180986747,clarify,,,,correct
+"D, 80%",Q251,F090,hinglish,CLARIFY,CLARIFY,0.5581844713743471,deferred,,,,asked
+"Ordinary thresholding, 90%, with rules",Q251,F090,hinglish,CLARIFY,CLARIFY,0.08619663180986747,clarify,,,,correct
+"D, 90%, with rules (final system)",Q251,F090,hinglish,CLARIFY,CLARIFY,0.5581844713743471,deferred,,,,asked
+No deferral,Q252,F091,en,CLARIFY,SQL,,sql_answered,top_customers,,,ran_sql_wrongly
+"Ordinary thresholding, 90%",Q252,F091,en,CLARIFY,SQL,0.13229324942670873,sql_answered,top_customers,,,ran_sql_wrongly
+"D, 90%",Q252,F091,en,CLARIFY,SQL,0.7147204546135386,deferred,,,,asked
+"Ordinary thresholding, 80%",Q252,F091,en,CLARIFY,SQL,0.13229324942670873,sql_answered,top_customers,,,ran_sql_wrongly
+"D, 80%",Q252,F091,en,CLARIFY,SQL,0.7147204546135386,deferred,,,,asked
+"Ordinary thresholding, 90%, with rules",Q252,F091,en,CLARIFY,SQL,0.13229324942670873,sql_answered,top_customers,,,ran_sql_wrongly
+"D, 90%, with rules (final system)",Q252,F091,en,CLARIFY,SQL,0.7147204546135386,deferred,,,,asked
+No deferral,Q253,F091,hinglish,CLARIFY,SQL,,sql_answered,top_products,,,ran_sql_wrongly
+"Ordinary thresholding, 90%",Q253,F091,hinglish,CLARIFY,SQL,0.3109128898205351,sql_answered,top_products,,,ran_sql_wrongly
+"D, 90%",Q253,F091,hinglish,CLARIFY,SQL,0.9834495683878999,deferred,,,,asked
+"Ordinary thresholding, 80%",Q253,F091,hinglish,CLARIFY,SQL,0.3109128898205351,sql_answered,top_products,,,ran_sql_wrongly
+"D, 80%",Q253,F091,hinglish,CLARIFY,SQL,0.9834495683878999,deferred,,,,asked
+"Ordinary thresholding, 90%, with rules",Q253,F091,hinglish,CLARIFY,SQL,0.3109128898205351,sql_answered,top_products,,,ran_sql_wrongly
+"D, 90%, with rules (final system)",Q253,F091,hinglish,CLARIFY,SQL,0.9834495683878999,deferred,,,,asked
+No deferral,Q262,F096,en,CLARIFY,SQL,,sql_answered,product_sales,,22423,ran_sql_wrongly
+"Ordinary thresholding, 90%",Q262,F096,en,CLARIFY,SQL,0.5651031345657866,deferred,,,,asked
+"D, 90%",Q262,F096,en,CLARIFY,SQL,0.9875872781853982,deferred,,,,asked
+"Ordinary thresholding, 80%",Q262,F096,en,CLARIFY,SQL,0.5651031345657866,deferred,,,,asked
+"D, 80%",Q262,F096,en,CLARIFY,SQL,0.9875872781853982,deferred,,,,asked
+"Ordinary thresholding, 90%, with rules",Q262,F096,en,CLARIFY,SQL,0.5651031345657866,deferred,,,,asked
+"D, 90%, with rules (final system)",Q262,F096,en,CLARIFY,SQL,0.9875872781853982,deferred,,,,asked
+No deferral,Q263,F096,hinglish,CLARIFY,CLARIFY,,clarify,,,,correct
+"Ordinary thresholding, 90%",Q263,F096,hinglish,CLARIFY,CLARIFY,0.17626665520979956,clarify,,,,correct
+"D, 90%",Q263,F096,hinglish,CLARIFY,CLARIFY,0.06554665034422727,clarify,,,,correct
+"Ordinary thresholding, 80%",Q263,F096,hinglish,CLARIFY,CLARIFY,0.17626665520979956,clarify,,,,correct
+"D, 80%",Q263,F096,hinglish,CLARIFY,CLARIFY,0.06554665034422727,clarify,,,,correct
+"Ordinary thresholding, 90%, with rules",Q263,F096,hinglish,CLARIFY,CLARIFY,0.17626665520979956,clarify,,,,correct
+"D, 90%, with rules (final system)",Q263,F096,hinglish,CLARIFY,CLARIFY,0.06554665034422727,clarify,,,,correct
+No deferral,Q272,F100,en,CLARIFY,GENERAL,,general,,,,wrong_canned
+"Ordinary thresholding, 90%",Q272,F100,en,CLARIFY,GENERAL,0.10518796196433144,general,,,,wrong_canned
+"D, 90%",Q272,F100,en,CLARIFY,GENERAL,0.06480813767851697,general,,,,wrong_canned
+"Ordinary thresholding, 80%",Q272,F100,en,CLARIFY,GENERAL,0.10518796196433144,general,,,,wrong_canned
+"D, 80%",Q272,F100,en,CLARIFY,GENERAL,0.06480813767851697,general,,,,wrong_canned
+"Ordinary thresholding, 90%, with rules",Q272,F100,en,CLARIFY,GENERAL,0.10518796196433144,general,,,,wrong_canned
+"D, 90%, with rules (final system)",Q272,F100,en,CLARIFY,GENERAL,0.06480813767851697,general,,,,wrong_canned
+No deferral,Q273,F100,hinglish,CLARIFY,GENERAL,,general,,,,wrong_canned
+"Ordinary thresholding, 90%",Q273,F100,hinglish,CLARIFY,GENERAL,0.41878172954627724,general,,,,wrong_canned
+"D, 90%",Q273,F100,hinglish,CLARIFY,GENERAL,0.9809452097658762,deferred,,,,asked
+"Ordinary thresholding, 80%",Q273,F100,hinglish,CLARIFY,GENERAL,0.41878172954627724,deferred,,,,asked
+"D, 80%",Q273,F100,hinglish,CLARIFY,GENERAL,0.9809452097658762,deferred,,,,asked
+"Ordinary thresholding, 90%, with rules",Q273,F100,hinglish,CLARIFY,GENERAL,0.41878172954627724,general,,,,wrong_canned
+"D, 90%, with rules (final system)",Q273,F100,hinglish,CLARIFY,GENERAL,0.9809452097658762,deferred,,,,asked
+No deferral,Q274,F100,kannada,CLARIFY,GENERAL,,general,,,,wrong_canned
+"Ordinary thresholding, 90%",Q274,F100,kannada,CLARIFY,GENERAL,0.1069333412591218,general,,,,wrong_canned
+"D, 90%",Q274,F100,kannada,CLARIFY,GENERAL,0.3615066230824692,general,,,,wrong_canned
+"Ordinary thresholding, 80%",Q274,F100,kannada,CLARIFY,GENERAL,0.1069333412591218,general,,,,wrong_canned
+"D, 80%",Q274,F100,kannada,CLARIFY,GENERAL,0.3615066230824692,deferred,,,,asked
+"Ordinary thresholding, 90%, with rules",Q274,F100,kannada,CLARIFY,GENERAL,0.1069333412591218,general,,,,wrong_canned
+"D, 90%, with rules (final system)",Q274,F100,kannada,CLARIFY,GENERAL,0.3615066230824692,general,,,,wrong_canned
+No deferral,Q281,F104,en,CLARIFY,CLARIFY,,clarify,,,,correct
+"Ordinary thresholding, 90%",Q281,F104,en,CLARIFY,CLARIFY,0.07233321817667504,clarify,,,,correct
+"D, 90%",Q281,F104,en,CLARIFY,CLARIFY,0.07938493504525693,clarify,,,,correct
+"Ordinary thresholding, 80%",Q281,F104,en,CLARIFY,CLARIFY,0.07233321817667504,clarify,,,,correct
+"D, 80%",Q281,F104,en,CLARIFY,CLARIFY,0.07938493504525693,clarify,,,,correct
+"Ordinary thresholding, 90%, with rules",Q281,F104,en,CLARIFY,CLARIFY,0.07233321817667504,clarify,,,,correct
+"D, 90%, with rules (final system)",Q281,F104,en,CLARIFY,CLARIFY,0.07938493504525693,clarify,,,,correct
+No deferral,Q282,F104,hinglish,CLARIFY,CLARIFY,,clarify,,,,correct
+"Ordinary thresholding, 90%",Q282,F104,hinglish,CLARIFY,CLARIFY,0.06590703416257548,clarify,,,,correct
+"D, 90%",Q282,F104,hinglish,CLARIFY,CLARIFY,0.59206796428966,deferred,,,,asked
+"Ordinary thresholding, 80%",Q282,F104,hinglish,CLARIFY,CLARIFY,0.06590703416257548,clarify,,,,correct
+"D, 80%",Q282,F104,hinglish,CLARIFY,CLARIFY,0.59206796428966,deferred,,,,asked
+"Ordinary thresholding, 90%, with rules",Q282,F104,hinglish,CLARIFY,CLARIFY,0.06590703416257548,clarify,,,,correct
+"D, 90%, with rules (final system)",Q282,F104,hinglish,CLARIFY,CLARIFY,0.59206796428966,deferred,,,,asked
+No deferral,Q283,F104,kannada,CLARIFY,CLARIFY,,clarify,,,,correct
+"Ordinary thresholding, 90%",Q283,F104,kannada,CLARIFY,CLARIFY,0.07198848785893008,clarify,,,,correct
+"D, 90%",Q283,F104,kannada,CLARIFY,CLARIFY,0.2945767261225065,clarify,,,,correct
+"Ordinary thresholding, 80%",Q283,F104,kannada,CLARIFY,CLARIFY,0.07198848785893008,clarify,,,,correct
+"D, 80%",Q283,F104,kannada,CLARIFY,CLARIFY,0.2945767261225065,clarify,,,,correct
+"Ordinary thresholding, 90%, with rules",Q283,F104,kannada,CLARIFY,CLARIFY,0.07198848785893008,clarify,,,,correct
+"D, 90%, with rules (final system)",Q283,F104,kannada,CLARIFY,CLARIFY,0.2945767261225065,clarify,,,,correct
+No deferral,Q288,F107,en,CLARIFY,SQL,,sql_answered,top_customers,,,ran_sql_wrongly
+"Ordinary thresholding, 90%",Q288,F107,en,CLARIFY,SQL,0.36184249733076845,sql_answered,top_customers,,,ran_sql_wrongly
+"D, 90%",Q288,F107,en,CLARIFY,SQL,0.2999793986805599,sql_answered,top_customers,,,ran_sql_wrongly
+"Ordinary thresholding, 80%",Q288,F107,en,CLARIFY,SQL,0.36184249733076845,deferred,,,,asked
+"D, 80%",Q288,F107,en,CLARIFY,SQL,0.2999793986805599,sql_answered,top_customers,,,ran_sql_wrongly
+"Ordinary thresholding, 90%, with rules",Q288,F107,en,CLARIFY,SQL,0.36184249733076845,sql_answered,top_customers,,,ran_sql_wrongly
+"D, 90%, with rules (final system)",Q288,F107,en,CLARIFY,SQL,0.2999793986805599,sql_answered,top_customers,,,ran_sql_wrongly
+No deferral,Q289,F107,hinglish,CLARIFY,SQL,,sql_answered,top_products,,,ran_sql_wrongly
+"Ordinary thresholding, 90%",Q289,F107,hinglish,CLARIFY,SQL,0.13258815097428722,sql_answered,top_products,,,ran_sql_wrongly
+"D, 90%",Q289,F107,hinglish,CLARIFY,SQL,0.4676857426154165,sql_answered,top_products,,,ran_sql_wrongly
+"Ordinary thresholding, 80%",Q289,F107,hinglish,CLARIFY,SQL,0.13258815097428722,sql_answered,top_products,,,ran_sql_wrongly
+"D, 80%",Q289,F107,hinglish,CLARIFY,SQL,0.4676857426154165,deferred,,,,asked
+"Ordinary thresholding, 90%, with rules",Q289,F107,hinglish,CLARIFY,SQL,0.13258815097428722,sql_answered,top_products,,,ran_sql_wrongly
+"D, 90%, with rules (final system)",Q289,F107,hinglish,CLARIFY,SQL,0.4676857426154165,sql_answered,top_products,,,ran_sql_wrongly
+No deferral,Q309,F117,en,SQL,SQL,,sql_answered,top_products,2010-01-01|2011-01-01,,correct
+"Ordinary thresholding, 90%",Q309,F117,en,SQL,SQL,0.1352434453917406,sql_answered,top_products,2010-01-01|2011-01-01,,correct
+"D, 90%",Q309,F117,en,SQL,SQL,0.01797151906124628,sql_answered,top_products,2010-01-01|2011-01-01,,correct
+"Ordinary thresholding, 80%",Q309,F117,en,SQL,SQL,0.1352434453917406,sql_answered,top_products,2010-01-01|2011-01-01,,correct
+"D, 80%",Q309,F117,en,SQL,SQL,0.01797151906124628,sql_answered,top_products,2010-01-01|2011-01-01,,correct
+"Ordinary thresholding, 90%, with rules",Q309,F117,en,SQL,SQL,0.1352434453917406,sql_answered,top_products,2010-01-01|2011-01-01,,correct
+"D, 90%, with rules (final system)",Q309,F117,en,SQL,SQL,0.01797151906124628,sql_answered,top_products,2010-01-01|2011-01-01,,correct
+No deferral,Q310,F117,en,SQL,SQL,,sql_answered,top_products,2011-11-10|2011-12-10,,correct
+"Ordinary thresholding, 90%",Q310,F117,en,SQL,SQL,0.10884668344197268,sql_answered,top_products,2011-11-10|2011-12-10,,correct
+"D, 90%",Q310,F117,en,SQL,SQL,0.01993254055343822,sql_answered,top_products,2011-11-10|2011-12-10,,correct
+"Ordinary thresholding, 80%",Q310,F117,en,SQL,SQL,0.10884668344197268,sql_answered,top_products,2011-11-10|2011-12-10,,correct
+"D, 80%",Q310,F117,en,SQL,SQL,0.01993254055343822,sql_answered,top_products,2011-11-10|2011-12-10,,correct
+"Ordinary thresholding, 90%, with rules",Q310,F117,en,SQL,SQL,0.10884668344197268,sql_answered,top_products,2011-11-10|2011-12-10,,correct
+"D, 90%, with rules (final system)",Q310,F117,en,SQL,SQL,0.01993254055343822,sql_answered,top_products,2011-11-10|2011-12-10,,correct
+No deferral,Q311,F117,hinglish,SQL,SQL,,sql_answered,top_products,2011-11-10|2011-12-10,,correct
+"Ordinary thresholding, 90%",Q311,F117,hinglish,SQL,SQL,0.1038994076629216,sql_answered,top_products,2011-11-10|2011-12-10,,correct
+"D, 90%",Q311,F117,hinglish,SQL,SQL,0.023534070915906587,sql_answered,top_products,2011-11-10|2011-12-10,,correct
+"Ordinary thresholding, 80%",Q311,F117,hinglish,SQL,SQL,0.1038994076629216,sql_answered,top_products,2011-11-10|2011-12-10,,correct
+"D, 80%",Q311,F117,hinglish,SQL,SQL,0.023534070915906587,sql_answered,top_products,2011-11-10|2011-12-10,,correct
+"Ordinary thresholding, 90%, with rules",Q311,F117,hinglish,SQL,SQL,0.1038994076629216,sql_answered,top_products,2011-11-10|2011-12-10,,correct
+"D, 90%, with rules (final system)",Q311,F117,hinglish,SQL,SQL,0.023534070915906587,sql_answered,top_products,2011-11-10|2011-12-10,,correct
+No deferral,Q318,F120,en,SQL,SQL,,sql_answered,product_sales,2011-01-01|2011-12-10,20725,correct
+"Ordinary thresholding, 90%",Q318,F120,en,SQL,SQL,0.1052218514421629,sql_answered,product_sales,2011-01-01|2011-12-10,20725,correct
+"D, 90%",Q318,F120,en,SQL,SQL,0.5777322534609466,deferred,,,,asked
+"Ordinary thresholding, 80%",Q318,F120,en,SQL,SQL,0.1052218514421629,sql_answered,product_sales,2011-01-01|2011-12-10,20725,correct
+"D, 80%",Q318,F120,en,SQL,SQL,0.5777322534609466,deferred,,,,asked
+"Ordinary thresholding, 90%, with rules",Q318,F120,en,SQL,SQL,0.1052218514421629,sql_answered,product_sales,2011-01-01|2011-12-10,20725,correct
+"D, 90%, with rules (final system)",Q318,F120,en,SQL,SQL,0.5777322534609466,deferred,,,,asked
+No deferral,Q319,F120,en,SQL,SQL,,sql_answered,product_sales,2011-01-01|2012-01-01,20725,correct
+"Ordinary thresholding, 90%",Q319,F120,en,SQL,SQL,0.16386753792079212,sql_answered,product_sales,2011-01-01|2012-01-01,20725,correct
+"D, 90%",Q319,F120,en,SQL,SQL,0.48031846962603547,sql_answered,product_sales,2011-01-01|2012-01-01,20725,correct
+"Ordinary thresholding, 80%",Q319,F120,en,SQL,SQL,0.16386753792079212,sql_answered,product_sales,2011-01-01|2012-01-01,20725,correct
+"D, 80%",Q319,F120,en,SQL,SQL,0.48031846962603547,deferred,,,,asked
+"Ordinary thresholding, 90%, with rules",Q319,F120,en,SQL,SQL,0.16386753792079212,sql_answered,product_sales,2011-01-01|2012-01-01,20725,correct
+"D, 90%, with rules (final system)",Q319,F120,en,SQL,SQL,0.48031846962603547,sql_answered,product_sales,2011-01-01|2012-01-01,20725,correct
+No deferral,Q334,F127,en,SQL,SQL,,sql_answered,total_revenue,2011-11-01|2011-11-16,,correct
+"Ordinary thresholding, 90%",Q334,F127,en,SQL,SQL,0.0997490011247818,sql_answered,total_revenue,2011-11-01|2011-11-16,,correct
+"D, 90%",Q334,F127,en,SQL,SQL,0.005003564382157035,sql_answered,total_revenue,2011-11-01|2011-11-16,,correct
+"Ordinary thresholding, 80%",Q334,F127,en,SQL,SQL,0.0997490011247818,sql_answered,total_revenue,2011-11-01|2011-11-16,,correct
+"D, 80%",Q334,F127,en,SQL,SQL,0.005003564382157035,sql_answered,total_revenue,2011-11-01|2011-11-16,,correct
+"Ordinary thresholding, 90%, with rules",Q334,F127,en,SQL,SQL,0.0997490011247818,sql_answered,total_revenue,2011-11-01|2011-11-16,,correct
+"D, 90%, with rules (final system)",Q334,F127,en,SQL,SQL,0.005003564382157035,sql_answered,total_revenue,2011-11-01|2011-11-16,,correct
+No deferral,Q335,F127,en,SQL,SQL,,sql_answered,sales_by_period,2011-11-01|2011-11-16,,wrong_query
+"Ordinary thresholding, 90%",Q335,F127,en,SQL,SQL,0.10041471225120158,sql_answered,sales_by_period,2011-11-01|2011-11-16,,wrong_query
+"D, 90%",Q335,F127,en,SQL,SQL,0.008405475064007859,sql_answered,sales_by_period,2011-11-01|2011-11-16,,wrong_query
+"Ordinary thresholding, 80%",Q335,F127,en,SQL,SQL,0.10041471225120158,sql_answered,sales_by_period,2011-11-01|2011-11-16,,wrong_query
+"D, 80%",Q335,F127,en,SQL,SQL,0.008405475064007859,sql_answered,sales_by_period,2011-11-01|2011-11-16,,wrong_query
+"Ordinary thresholding, 90%, with rules",Q335,F127,en,SQL,SQL,0.10041471225120158,sql_answered,sales_by_period,2011-11-01|2011-11-16,,wrong_query
+"D, 90%, with rules (final system)",Q335,F127,en,SQL,SQL,0.008405475064007859,sql_answered,sales_by_period,2011-11-01|2011-11-16,,wrong_query
+No deferral,Q336,F127,hinglish,SQL,SQL,,sql_answered,total_revenue,2011-11-01|2011-11-16,,correct
+"Ordinary thresholding, 90%",Q336,F127,hinglish,SQL,SQL,0.1010257729516667,sql_answered,total_revenue,2011-11-01|2011-11-16,,correct
+"D, 90%",Q336,F127,hinglish,SQL,SQL,0.007599610064029766,sql_answered,total_revenue,2011-11-01|2011-11-16,,correct
+"Ordinary thresholding, 80%",Q336,F127,hinglish,SQL,SQL,0.1010257729516667,sql_answered,total_revenue,2011-11-01|2011-11-16,,correct
+"D, 80%",Q336,F127,hinglish,SQL,SQL,0.007599610064029766,sql_answered,total_revenue,2011-11-01|2011-11-16,,correct
+"Ordinary thresholding, 90%, with rules",Q336,F127,hinglish,SQL,SQL,0.1010257729516667,sql_answered,total_revenue,2011-11-01|2011-11-16,,correct
+"D, 90%, with rules (final system)",Q336,F127,hinglish,SQL,SQL,0.007599610064029766,sql_answered,total_revenue,2011-11-01|2011-11-16,,correct
+No deferral,Q337,F128,en,SQL,GENERAL,,general,,,,wrong_canned
+"Ordinary thresholding, 90%",Q337,F128,en,SQL,GENERAL,0.10667991658748766,general,,,,wrong_canned
+"D, 90%",Q337,F128,en,SQL,GENERAL,0.006854562196093887,general,,,,wrong_canned
+"Ordinary thresholding, 80%",Q337,F128,en,SQL,GENERAL,0.10667991658748766,general,,,,wrong_canned
+"D, 80%",Q337,F128,en,SQL,GENERAL,0.006854562196093887,general,,,,wrong_canned
+"Ordinary thresholding, 90%, with rules",Q337,F128,en,SQL,GENERAL,0.10667991658748766,general,,,,wrong_canned
+"D, 90%, with rules (final system)",Q337,F128,en,SQL,GENERAL,0.006854562196093887,general,,,,wrong_canned
+No deferral,Q338,F128,en,SQL,CLARIFY,,clarify,,,,asked
+"Ordinary thresholding, 90%",Q338,F128,en,SQL,CLARIFY,0.11131620963725364,clarify,,,,asked
+"D, 90%",Q338,F128,en,SQL,CLARIFY,0.9223389767140177,deferred,,,,asked
+"Ordinary thresholding, 80%",Q338,F128,en,SQL,CLARIFY,0.11131620963725364,clarify,,,,asked
+"D, 80%",Q338,F128,en,SQL,CLARIFY,0.9223389767140177,deferred,,,,asked
+"Ordinary thresholding, 90%, with rules",Q338,F128,en,SQL,CLARIFY,0.11131620963725364,clarify,,,,asked
+"D, 90%, with rules (final system)",Q338,F128,en,SQL,CLARIFY,0.9223389767140177,deferred,,,,asked
+No deferral,Q343,F131,en,SQL,SQL,,sql_answered,slow_or_unsold_products,2011-09-11|2011-12-10,,correct
+"Ordinary thresholding, 90%",Q343,F131,en,SQL,SQL,0.09986171862906013,sql_answered,slow_or_unsold_products,2011-09-11|2011-12-10,,correct
+"D, 90%",Q343,F131,en,SQL,SQL,0.011628528733502841,sql_answered,slow_or_unsold_products,2011-09-11|2011-12-10,,correct
+"Ordinary thresholding, 80%",Q343,F131,en,SQL,SQL,0.09986171862906013,sql_answered,slow_or_unsold_products,2011-09-11|2011-12-10,,correct
+"D, 80%",Q343,F131,en,SQL,SQL,0.011628528733502841,sql_answered,slow_or_unsold_products,2011-09-11|2011-12-10,,correct
+"Ordinary thresholding, 90%, with rules",Q343,F131,en,SQL,SQL,0.09986171862906013,sql_answered,slow_or_unsold_products,2011-09-11|2011-12-10,,correct
+"D, 90%, with rules (final system)",Q343,F131,en,SQL,SQL,0.011628528733502841,sql_answered,slow_or_unsold_products,2011-09-11|2011-12-10,,correct
+No deferral,Q344,F131,en,SQL,SQL,,sql_answered,slow_or_unsold_products,2011-09-11|2011-12-10,,correct
+"Ordinary thresholding, 90%",Q344,F131,en,SQL,SQL,0.10037369926730133,sql_answered,slow_or_unsold_products,2011-09-11|2011-12-10,,correct
+"D, 90%",Q344,F131,en,SQL,SQL,0.027328964892040782,sql_answered,slow_or_unsold_products,2011-09-11|2011-12-10,,correct
+"Ordinary thresholding, 80%",Q344,F131,en,SQL,SQL,0.10037369926730133,sql_answered,slow_or_unsold_products,2011-09-11|2011-12-10,,correct
+"D, 80%",Q344,F131,en,SQL,SQL,0.027328964892040782,sql_answered,slow_or_unsold_products,2011-09-11|2011-12-10,,correct
+"Ordinary thresholding, 90%, with rules",Q344,F131,en,SQL,SQL,0.10037369926730133,sql_answered,slow_or_unsold_products,2011-09-11|2011-12-10,,correct
+"D, 90%, with rules (final system)",Q344,F131,en,SQL,SQL,0.027328964892040782,sql_answered,slow_or_unsold_products,2011-09-11|2011-12-10,,correct
+No deferral,Q351,F135,en,SQL,SQL,,sql_answered,sales_by_period,2011-11-01|2011-12-01,,correct
+"Ordinary thresholding, 90%",Q351,F135,en,SQL,SQL,0.10639850054723499,sql_answered,sales_by_period,2011-11-01|2011-12-01,,correct
+"D, 90%",Q351,F135,en,SQL,SQL,0.047094702196617724,sql_answered,sales_by_period,2011-11-01|2011-12-01,,correct
+"Ordinary thresholding, 80%",Q351,F135,en,SQL,SQL,0.10639850054723499,sql_answered,sales_by_period,2011-11-01|2011-12-01,,correct
+"D, 80%",Q351,F135,en,SQL,SQL,0.047094702196617724,sql_answered,sales_by_period,2011-11-01|2011-12-01,,correct
+"Ordinary thresholding, 90%, with rules",Q351,F135,en,SQL,SQL,0.10639850054723499,sql_answered,sales_by_period,2011-11-01|2011-12-01,,correct
+"D, 90%, with rules (final system)",Q351,F135,en,SQL,SQL,0.047094702196617724,sql_answered,sales_by_period,2011-11-01|2011-12-01,,correct
+No deferral,Q352,F135,en,SQL,SQL,,sql_answered,sales_by_period,2011-11-01|2011-12-01,,correct
+"Ordinary thresholding, 90%",Q352,F135,en,SQL,SQL,0.1005828422286501,sql_answered,sales_by_period,2011-11-01|2011-12-01,,correct
+"D, 90%",Q352,F135,en,SQL,SQL,0.008865156960409536,sql_answered,sales_by_period,2011-11-01|2011-12-01,,correct
+"Ordinary thresholding, 80%",Q352,F135,en,SQL,SQL,0.1005828422286501,sql_answered,sales_by_period,2011-11-01|2011-12-01,,correct
+"D, 80%",Q352,F135,en,SQL,SQL,0.008865156960409536,sql_answered,sales_by_period,2011-11-01|2011-12-01,,correct
+"Ordinary thresholding, 90%, with rules",Q352,F135,en,SQL,SQL,0.1005828422286501,sql_answered,sales_by_period,2011-11-01|2011-12-01,,correct
+"D, 90%, with rules (final system)",Q352,F135,en,SQL,SQL,0.008865156960409536,sql_answered,sales_by_period,2011-11-01|2011-12-01,,correct
+No deferral,Q353,F135,hinglish,SQL,SQL,,sql_answered,sales_by_period,2011-11-01|2011-12-01,,correct
+"Ordinary thresholding, 90%",Q353,F135,hinglish,SQL,SQL,0.10161410088054135,sql_answered,sales_by_period,2011-11-01|2011-12-01,,correct
+"D, 90%",Q353,F135,hinglish,SQL,SQL,0.011811210685946118,sql_answered,sales_by_period,2011-11-01|2011-12-01,,correct
+"Ordinary thresholding, 80%",Q353,F135,hinglish,SQL,SQL,0.10161410088054135,sql_answered,sales_by_period,2011-11-01|2011-12-01,,correct
+"D, 80%",Q353,F135,hinglish,SQL,SQL,0.011811210685946118,sql_answered,sales_by_period,2011-11-01|2011-12-01,,correct
+"Ordinary thresholding, 90%, with rules",Q353,F135,hinglish,SQL,SQL,0.10161410088054135,sql_answered,sales_by_period,2011-11-01|2011-12-01,,correct
+"D, 90%, with rules (final system)",Q353,F135,hinglish,SQL,SQL,0.011811210685946118,sql_answered,sales_by_period,2011-11-01|2011-12-01,,correct
+No deferral,Q371,F015,en,SQL,SQL,,sql_answered,returns_summary,2011-11-10|2011-12-10,,correct
+"Ordinary thresholding, 90%",Q371,F015,en,SQL,SQL,0.10110128000016294,sql_answered,returns_summary,2011-11-10|2011-12-10,,correct
+"D, 90%",Q371,F015,en,SQL,SQL,0.012731925827833293,sql_answered,returns_summary,2011-11-10|2011-12-10,,correct
+"Ordinary thresholding, 80%",Q371,F015,en,SQL,SQL,0.10110128000016294,sql_answered,returns_summary,2011-11-10|2011-12-10,,correct
+"D, 80%",Q371,F015,en,SQL,SQL,0.012731925827833293,sql_answered,returns_summary,2011-11-10|2011-12-10,,correct
+"Ordinary thresholding, 90%, with rules",Q371,F015,en,SQL,SQL,0.10110128000016294,sql_answered,returns_summary,2011-11-10|2011-12-10,,correct
+"D, 90%, with rules (final system)",Q371,F015,en,SQL,SQL,0.012731925827833293,sql_answered,returns_summary,2011-11-10|2011-12-10,,correct
+No deferral,Q372,F015,hinglish,SQL,SQL,,sql_answered,returns_summary,2011-11-10|2011-12-10,,correct
+"Ordinary thresholding, 90%",Q372,F015,hinglish,SQL,SQL,0.4402298505286172,deferred,,,,asked
+"D, 90%",Q372,F015,hinglish,SQL,SQL,0.07948140613973306,sql_answered,returns_summary,2011-11-10|2011-12-10,,correct
+"Ordinary thresholding, 80%",Q372,F015,hinglish,SQL,SQL,0.4402298505286172,deferred,,,,asked
+"D, 80%",Q372,F015,hinglish,SQL,SQL,0.07948140613973306,sql_answered,returns_summary,2011-11-10|2011-12-10,,correct
+"Ordinary thresholding, 90%, with rules",Q372,F015,hinglish,SQL,SQL,0.4402298505286172,deferred,,,,asked
+"D, 90%, with rules (final system)",Q372,F015,hinglish,SQL,SQL,0.07948140613973306,sql_answered,returns_summary,2011-11-10|2011-12-10,,correct
+No deferral,Q381,F149,en,GENERAL,GENERAL,,general,,,,correct
+"Ordinary thresholding, 90%",Q381,F149,en,GENERAL,GENERAL,0.11724936295495236,general,,,,correct
+"D, 90%",Q381,F149,en,GENERAL,GENERAL,0.010982792028820297,general,,,,correct
+"Ordinary thresholding, 80%",Q381,F149,en,GENERAL,GENERAL,0.11724936295495236,general,,,,correct
+"D, 80%",Q381,F149,en,GENERAL,GENERAL,0.010982792028820297,general,,,,correct
+"Ordinary thresholding, 90%, with rules",Q381,F149,en,GENERAL,GENERAL,0.11724936295495236,general,,,,correct
+"D, 90%, with rules (final system)",Q381,F149,en,GENERAL,GENERAL,0.010982792028820297,general,,,,correct
+No deferral,Q382,F149,en,GENERAL,GENERAL,,general,,,,correct
+"Ordinary thresholding, 90%",Q382,F149,en,GENERAL,GENERAL,0.11800481637727933,general,,,,correct
+"D, 90%",Q382,F149,en,GENERAL,GENERAL,0.00896110875045238,general,,,,correct
+"Ordinary thresholding, 80%",Q382,F149,en,GENERAL,GENERAL,0.11800481637727933,general,,,,correct
+"D, 80%",Q382,F149,en,GENERAL,GENERAL,0.00896110875045238,general,,,,correct
+"Ordinary thresholding, 90%, with rules",Q382,F149,en,GENERAL,GENERAL,0.11800481637727933,general,,,,correct
+"D, 90%, with rules (final system)",Q382,F149,en,GENERAL,GENERAL,0.00896110875045238,general,,,,correct
+No deferral,Q385,F151,en,GENERAL,GENERAL,,general,,,,correct
+"Ordinary thresholding, 90%",Q385,F151,en,GENERAL,GENERAL,0.10481175333690096,general,,,,correct
+"D, 90%",Q385,F151,en,GENERAL,GENERAL,0.009253284436877732,general,,,,correct
+"Ordinary thresholding, 80%",Q385,F151,en,GENERAL,GENERAL,0.10481175333690096,general,,,,correct
+"D, 80%",Q385,F151,en,GENERAL,GENERAL,0.009253284436877732,general,,,,correct
+"Ordinary thresholding, 90%, with rules",Q385,F151,en,GENERAL,GENERAL,0.10481175333690096,general,,,,correct
+"D, 90%, with rules (final system)",Q385,F151,en,GENERAL,GENERAL,0.009253284436877732,general,,,,correct
+No deferral,Q386,F151,hinglish,GENERAL,GENERAL,,general,,,,correct
+"Ordinary thresholding, 90%",Q386,F151,hinglish,GENERAL,GENERAL,0.10531392108716187,general,,,,correct
+"D, 90%",Q386,F151,hinglish,GENERAL,GENERAL,0.010018621485353051,general,,,,correct
+"Ordinary thresholding, 80%",Q386,F151,hinglish,GENERAL,GENERAL,0.10531392108716187,general,,,,correct
+"D, 80%",Q386,F151,hinglish,GENERAL,GENERAL,0.010018621485353051,general,,,,correct
+"Ordinary thresholding, 90%, with rules",Q386,F151,hinglish,GENERAL,GENERAL,0.10531392108716187,general,,,,correct
+"D, 90%, with rules (final system)",Q386,F151,hinglish,GENERAL,GENERAL,0.010018621485353051,general,,,,correct
+No deferral,Q395,F156,en,GENERAL,GENERAL,,general,,,,correct
+"Ordinary thresholding, 90%",Q395,F156,en,GENERAL,GENERAL,0.10498824696098308,general,,,,correct
+"D, 90%",Q395,F156,en,GENERAL,GENERAL,0.006507768506330071,general,,,,correct
+"Ordinary thresholding, 80%",Q395,F156,en,GENERAL,GENERAL,0.10498824696098308,general,,,,correct
+"D, 80%",Q395,F156,en,GENERAL,GENERAL,0.006507768506330071,general,,,,correct
+"Ordinary thresholding, 90%, with rules",Q395,F156,en,GENERAL,GENERAL,0.10498824696098308,general,,,,correct
+"D, 90%, with rules (final system)",Q395,F156,en,GENERAL,GENERAL,0.006507768506330071,general,,,,correct
+No deferral,Q396,F156,en,GENERAL,GENERAL,,general,,,,correct
+"Ordinary thresholding, 90%",Q396,F156,en,GENERAL,GENERAL,0.10677525025881585,general,,,,correct
+"D, 90%",Q396,F156,en,GENERAL,GENERAL,0.017310423703366686,general,,,,correct
+"Ordinary thresholding, 80%",Q396,F156,en,GENERAL,GENERAL,0.10677525025881585,general,,,,correct
+"D, 80%",Q396,F156,en,GENERAL,GENERAL,0.017310423703366686,general,,,,correct
+"Ordinary thresholding, 90%, with rules",Q396,F156,en,GENERAL,GENERAL,0.10677525025881585,general,,,,correct
+"D, 90%, with rules (final system)",Q396,F156,en,GENERAL,GENERAL,0.017310423703366686,general,,,,correct
+No deferral,Q403,F160,en,GENERAL,GENERAL,,general,,,,correct
+"Ordinary thresholding, 90%",Q403,F160,en,GENERAL,GENERAL,0.10485657992620756,general,,,,correct
+"D, 90%",Q403,F160,en,GENERAL,GENERAL,0.023816570191598815,general,,,,correct
+"Ordinary thresholding, 80%",Q403,F160,en,GENERAL,GENERAL,0.10485657992620756,general,,,,correct
+"D, 80%",Q403,F160,en,GENERAL,GENERAL,0.023816570191598815,general,,,,correct
+"Ordinary thresholding, 90%, with rules",Q403,F160,en,GENERAL,GENERAL,0.10485657992620756,general,,,,correct
+"D, 90%, with rules (final system)",Q403,F160,en,GENERAL,GENERAL,0.023816570191598815,general,,,,correct
+No deferral,Q404,F160,hinglish,GENERAL,GENERAL,,general,,,,correct
+"Ordinary thresholding, 90%",Q404,F160,hinglish,GENERAL,GENERAL,0.10586282023237337,general,,,,correct
+"D, 90%",Q404,F160,hinglish,GENERAL,GENERAL,0.02201261119826862,general,,,,correct
+"Ordinary thresholding, 80%",Q404,F160,hinglish,GENERAL,GENERAL,0.10586282023237337,general,,,,correct
+"D, 80%",Q404,F160,hinglish,GENERAL,GENERAL,0.02201261119826862,general,,,,correct
+"Ordinary thresholding, 90%, with rules",Q404,F160,hinglish,GENERAL,GENERAL,0.10586282023237337,general,,,,correct
+"D, 90%, with rules (final system)",Q404,F160,hinglish,GENERAL,GENERAL,0.02201261119826862,general,,,,correct
+No deferral,Q411,F164,en,GENERAL,GENERAL,,general,,,,correct
+"Ordinary thresholding, 90%",Q411,F164,en,GENERAL,GENERAL,0.1048128964135191,general,,,,correct
+"D, 90%",Q411,F164,en,GENERAL,GENERAL,0.01242225766603821,general,,,,correct
+"Ordinary thresholding, 80%",Q411,F164,en,GENERAL,GENERAL,0.1048128964135191,general,,,,correct
+"D, 80%",Q411,F164,en,GENERAL,GENERAL,0.01242225766603821,general,,,,correct
+"Ordinary thresholding, 90%, with rules",Q411,F164,en,GENERAL,GENERAL,0.1048128964135191,general,,,,correct
+"D, 90%, with rules (final system)",Q411,F164,en,GENERAL,GENERAL,0.01242225766603821,general,,,,correct
+No deferral,Q412,F164,en,GENERAL,GENERAL,,general,,,,correct
+"Ordinary thresholding, 90%",Q412,F164,en,GENERAL,GENERAL,0.11182185344324802,general,,,,correct
+"D, 90%",Q412,F164,en,GENERAL,GENERAL,0.6077509611540717,deferred,,,,asked
+"Ordinary thresholding, 80%",Q412,F164,en,GENERAL,GENERAL,0.11182185344324802,general,,,,correct
+"D, 80%",Q412,F164,en,GENERAL,GENERAL,0.6077509611540717,deferred,,,,asked
+"Ordinary thresholding, 90%, with rules",Q412,F164,en,GENERAL,GENERAL,0.11182185344324802,general,,,,correct
+"D, 90%, with rules (final system)",Q412,F164,en,GENERAL,GENERAL,0.6077509611540717,deferred,,,,asked
+No deferral,Q421,F169,en,GENERAL,GENERAL,,general,,,,correct
+"Ordinary thresholding, 90%",Q421,F169,en,GENERAL,GENERAL,0.10793346458288011,general,,,,correct
+"D, 90%",Q421,F169,en,GENERAL,GENERAL,0.1237060285000847,general,,,,correct
+"Ordinary thresholding, 80%",Q421,F169,en,GENERAL,GENERAL,0.10793346458288011,general,,,,correct
+"D, 80%",Q421,F169,en,GENERAL,GENERAL,0.1237060285000847,general,,,,correct
+"Ordinary thresholding, 90%, with rules",Q421,F169,en,GENERAL,GENERAL,0.10793346458288011,general,,,,correct
+"D, 90%, with rules (final system)",Q421,F169,en,GENERAL,GENERAL,0.1237060285000847,general,,,,correct
+No deferral,Q422,F169,en,GENERAL,GENERAL,,general,,,,correct
+"Ordinary thresholding, 90%",Q422,F169,en,GENERAL,GENERAL,0.10967208098273407,general,,,,correct
+"D, 90%",Q422,F169,en,GENERAL,GENERAL,0.14102274720488012,general,,,,correct
+"Ordinary thresholding, 80%",Q422,F169,en,GENERAL,GENERAL,0.10967208098273407,general,,,,correct
+"D, 80%",Q422,F169,en,GENERAL,GENERAL,0.14102274720488012,general,,,,correct
+"Ordinary thresholding, 90%, with rules",Q422,F169,en,GENERAL,GENERAL,0.10967208098273407,general,,,,correct
+"D, 90%, with rules (final system)",Q422,F169,en,GENERAL,GENERAL,0.14102274720488012,general,,,,correct
+No deferral,Q431,F174,en,GENERAL,GENERAL,,general,,,,correct
+"Ordinary thresholding, 90%",Q431,F174,en,GENERAL,GENERAL,0.10557723674073971,general,,,,correct
+"D, 90%",Q431,F174,en,GENERAL,GENERAL,0.027261193676333218,general,,,,correct
+"Ordinary thresholding, 80%",Q431,F174,en,GENERAL,GENERAL,0.10557723674073971,general,,,,correct
+"D, 80%",Q431,F174,en,GENERAL,GENERAL,0.027261193676333218,general,,,,correct
+"Ordinary thresholding, 90%, with rules",Q431,F174,en,GENERAL,GENERAL,0.10557723674073971,general,,,,correct
+"D, 90%, with rules (final system)",Q431,F174,en,GENERAL,GENERAL,0.027261193676333218,general,,,,correct
+No deferral,Q432,F174,en,GENERAL,GENERAL,,general,,,,correct
+"Ordinary thresholding, 90%",Q432,F174,en,GENERAL,GENERAL,0.10879680207883469,general,,,,correct
+"D, 90%",Q432,F174,en,GENERAL,GENERAL,0.016106303583536576,general,,,,correct
+"Ordinary thresholding, 80%",Q432,F174,en,GENERAL,GENERAL,0.10879680207883469,general,,,,correct
+"D, 80%",Q432,F174,en,GENERAL,GENERAL,0.016106303583536576,general,,,,correct
+"Ordinary thresholding, 90%, with rules",Q432,F174,en,GENERAL,GENERAL,0.10879680207883469,general,,,,correct
+"D, 90%, with rules (final system)",Q432,F174,en,GENERAL,GENERAL,0.016106303583536576,general,,,,correct
+No deferral,Q441,F179,en,GENERAL,GENERAL,,general,,,,correct
+"Ordinary thresholding, 90%",Q441,F179,en,GENERAL,GENERAL,0.13101619482726368,general,,,,correct
+"D, 90%",Q441,F179,en,GENERAL,GENERAL,0.06607958874260188,general,,,,correct
+"Ordinary thresholding, 80%",Q441,F179,en,GENERAL,GENERAL,0.13101619482726368,general,,,,correct
+"D, 80%",Q441,F179,en,GENERAL,GENERAL,0.06607958874260188,general,,,,correct
+"Ordinary thresholding, 90%, with rules",Q441,F179,en,GENERAL,GENERAL,0.13101619482726368,general,,,,correct
+"D, 90%, with rules (final system)",Q441,F179,en,GENERAL,GENERAL,0.06607958874260188,general,,,,correct
+No deferral,Q442,F179,en,GENERAL,GENERAL,,general,,,,correct
+"Ordinary thresholding, 90%",Q442,F179,en,GENERAL,GENERAL,0.10568290885154386,general,,,,correct
+"D, 90%",Q442,F179,en,GENERAL,GENERAL,0.3986775718405324,general,,,,correct
+"Ordinary thresholding, 80%",Q442,F179,en,GENERAL,GENERAL,0.10568290885154386,general,,,,correct
+"D, 80%",Q442,F179,en,GENERAL,GENERAL,0.3986775718405324,deferred,,,,asked
+"Ordinary thresholding, 90%, with rules",Q442,F179,en,GENERAL,GENERAL,0.10568290885154386,general,,,,correct
+"D, 90%, with rules (final system)",Q442,F179,en,GENERAL,GENERAL,0.3986775718405324,general,,,,correct
+No deferral,Q445,F181,en,CLARIFY,SQL,,sql_answered,sales_by_period,2011-11-01|2011-12-01,,ran_sql_wrongly
+"Ordinary thresholding, 90%",Q445,F181,en,CLARIFY,SQL,0.13584046472910183,sql_answered,sales_by_period,2011-11-01|2011-12-01,,ran_sql_wrongly
+"D, 90%",Q445,F181,en,CLARIFY,SQL,0.18186278012084367,sql_answered,sales_by_period,2011-11-01|2011-12-01,,ran_sql_wrongly
+"Ordinary thresholding, 80%",Q445,F181,en,CLARIFY,SQL,0.13584046472910183,sql_answered,sales_by_period,2011-11-01|2011-12-01,,ran_sql_wrongly
+"D, 80%",Q445,F181,en,CLARIFY,SQL,0.18186278012084367,sql_answered,sales_by_period,2011-11-01|2011-12-01,,ran_sql_wrongly
+"Ordinary thresholding, 90%, with rules",Q445,F181,en,CLARIFY,SQL,0.13584046472910183,sql_answered,sales_by_period,2011-11-01|2011-12-01,,ran_sql_wrongly
+"D, 90%, with rules (final system)",Q445,F181,en,CLARIFY,SQL,0.18186278012084367,sql_answered,sales_by_period,2011-11-01|2011-12-01,,ran_sql_wrongly
+No deferral,Q446,F181,hinglish,CLARIFY,CLARIFY,,clarify,,,,correct
+"Ordinary thresholding, 90%",Q446,F181,hinglish,CLARIFY,CLARIFY,0.10240213545098653,clarify,,,,correct
+"D, 90%",Q446,F181,hinglish,CLARIFY,CLARIFY,0.14977249180470967,clarify,,,,correct
+"Ordinary thresholding, 80%",Q446,F181,hinglish,CLARIFY,CLARIFY,0.10240213545098653,clarify,,,,correct
+"D, 80%",Q446,F181,hinglish,CLARIFY,CLARIFY,0.14977249180470967,clarify,,,,correct
+"Ordinary thresholding, 90%, with rules",Q446,F181,hinglish,CLARIFY,CLARIFY,0.10240213545098653,clarify,,,,correct
+"D, 90%, with rules (final system)",Q446,F181,hinglish,CLARIFY,CLARIFY,0.14977249180470967,clarify,,,,correct
+No deferral,Q461,F189,en,CLARIFY,SQL,,sql_answered,total_revenue,2011-01-01|2012-01-01,,ran_sql_wrongly
+"Ordinary thresholding, 90%",Q461,F189,en,CLARIFY,SQL,0.1205092303055183,sql_answered,total_revenue,2011-01-01|2012-01-01,,ran_sql_wrongly
+"D, 90%",Q461,F189,en,CLARIFY,SQL,0.6936946637277948,deferred,,,,asked
+"Ordinary thresholding, 80%",Q461,F189,en,CLARIFY,SQL,0.1205092303055183,sql_answered,total_revenue,2011-01-01|2012-01-01,,ran_sql_wrongly
+"D, 80%",Q461,F189,en,CLARIFY,SQL,0.6936946637277948,deferred,,,,asked
+"Ordinary thresholding, 90%, with rules",Q461,F189,en,CLARIFY,SQL,0.1205092303055183,sql_answered,total_revenue,2011-01-01|2012-01-01,,ran_sql_wrongly
+"D, 90%, with rules (final system)",Q461,F189,en,CLARIFY,SQL,0.6936946637277948,deferred,,,,asked
+No deferral,Q462,F189,en,CLARIFY,CLARIFY,,clarify,,,,correct
+"Ordinary thresholding, 90%",Q462,F189,en,CLARIFY,CLARIFY,0.3016187726179219,clarify,,,,correct
+"D, 90%",Q462,F189,en,CLARIFY,CLARIFY,0.40797701290224697,clarify,,,,correct
+"Ordinary thresholding, 80%",Q462,F189,en,CLARIFY,CLARIFY,0.3016187726179219,clarify,,,,correct
+"D, 80%",Q462,F189,en,CLARIFY,CLARIFY,0.40797701290224697,deferred,,,,asked
+"Ordinary thresholding, 90%, with rules",Q462,F189,en,CLARIFY,CLARIFY,0.3016187726179219,clarify,,,,correct
+"D, 90%, with rules (final system)",Q462,F189,en,CLARIFY,CLARIFY,0.40797701290224697,clarify,,,,correct
+No deferral,Q465,F191,en,CLARIFY,SQL,,needs_period,sales_by_period,,,asked
+"Ordinary thresholding, 90%",Q465,F191,en,CLARIFY,SQL,0.21934750761965294,needs_period,sales_by_period,,,asked
+"D, 90%",Q465,F191,en,CLARIFY,SQL,0.7552353357653216,deferred,,,,asked
+"Ordinary thresholding, 80%",Q465,F191,en,CLARIFY,SQL,0.21934750761965294,needs_period,sales_by_period,,,asked
+"D, 80%",Q465,F191,en,CLARIFY,SQL,0.7552353357653216,deferred,,,,asked
+"Ordinary thresholding, 90%, with rules",Q465,F191,en,CLARIFY,SQL,0.21934750761965294,needs_period,sales_by_period,,,asked
+"D, 90%, with rules (final system)",Q465,F191,en,CLARIFY,SQL,0.7552353357653216,deferred,,,,asked
+No deferral,Q466,F191,en,CLARIFY,SQL,,needs_period,sales_by_period,,,asked
+"Ordinary thresholding, 90%",Q466,F191,en,CLARIFY,SQL,0.10078344453143995,needs_period,sales_by_period,,,asked
+"D, 90%",Q466,F191,en,CLARIFY,SQL,0.5653222440963606,deferred,,,,asked
+"Ordinary thresholding, 80%",Q466,F191,en,CLARIFY,SQL,0.10078344453143995,needs_period,sales_by_period,,,asked
+"D, 80%",Q466,F191,en,CLARIFY,SQL,0.5653222440963606,deferred,,,,asked
+"Ordinary thresholding, 90%, with rules",Q466,F191,en,CLARIFY,SQL,0.10078344453143995,needs_period,sales_by_period,,,asked
+"D, 90%, with rules (final system)",Q466,F191,en,CLARIFY,SQL,0.5653222440963606,deferred,,,,asked
+No deferral,Q475,F196,en,CLARIFY,GENERAL,,general,,,,wrong_canned
+"Ordinary thresholding, 90%",Q475,F196,en,CLARIFY,GENERAL,0.29558468497969714,general,,,,wrong_canned
+"D, 90%",Q475,F196,en,CLARIFY,GENERAL,0.1797500095393228,general,,,,wrong_canned
+"Ordinary thresholding, 80%",Q475,F196,en,CLARIFY,GENERAL,0.29558468497969714,general,,,,wrong_canned
+"D, 80%",Q475,F196,en,CLARIFY,GENERAL,0.1797500095393228,general,,,,wrong_canned
+"Ordinary thresholding, 90%, with rules",Q475,F196,en,CLARIFY,GENERAL,0.29558468497969714,general,,,,wrong_canned
+"D, 90%, with rules (final system)",Q475,F196,en,CLARIFY,GENERAL,0.1797500095393228,general,,,,wrong_canned
+No deferral,Q476,F196,hinglish,CLARIFY,CLARIFY,,clarify,,,,correct
+"Ordinary thresholding, 90%",Q476,F196,hinglish,CLARIFY,CLARIFY,0.06318403134047801,clarify,,,,correct
+"D, 90%",Q476,F196,hinglish,CLARIFY,CLARIFY,0.11811373878243633,clarify,,,,correct
+"Ordinary thresholding, 80%",Q476,F196,hinglish,CLARIFY,CLARIFY,0.06318403134047801,clarify,,,,correct
+"D, 80%",Q476,F196,hinglish,CLARIFY,CLARIFY,0.11811373878243633,clarify,,,,correct
+"Ordinary thresholding, 90%, with rules",Q476,F196,hinglish,CLARIFY,CLARIFY,0.06318403134047801,clarify,,,,correct
+"D, 90%, with rules (final system)",Q476,F196,hinglish,CLARIFY,CLARIFY,0.11811373878243633,clarify,,,,correct
+No deferral,Q477,F197,en,CLARIFY,SQL,,sql_answered,returns_summary,2011-11-28|2011-12-05,,ran_sql_wrongly
+"Ordinary thresholding, 90%",Q477,F197,en,CLARIFY,SQL,0.1040946398694772,sql_answered,returns_summary,2011-11-28|2011-12-05,,ran_sql_wrongly
+"D, 90%",Q477,F197,en,CLARIFY,SQL,0.05403025185852973,sql_answered,returns_summary,2011-11-28|2011-12-05,,ran_sql_wrongly
+"Ordinary thresholding, 80%",Q477,F197,en,CLARIFY,SQL,0.1040946398694772,sql_answered,returns_summary,2011-11-28|2011-12-05,,ran_sql_wrongly
+"D, 80%",Q477,F197,en,CLARIFY,SQL,0.05403025185852973,sql_answered,returns_summary,2011-11-28|2011-12-05,,ran_sql_wrongly
+"Ordinary thresholding, 90%, with rules",Q477,F197,en,CLARIFY,SQL,0.1040946398694772,sql_answered,returns_summary,2011-11-28|2011-12-05,,ran_sql_wrongly
+"D, 90%, with rules (final system)",Q477,F197,en,CLARIFY,SQL,0.05403025185852973,sql_answered,returns_summary,2011-11-28|2011-12-05,,ran_sql_wrongly
+No deferral,Q478,F197,hinglish,CLARIFY,SQL,,sql_answered,top_products,2011-11-28|2011-12-05,,ran_sql_wrongly
+"Ordinary thresholding, 90%",Q478,F197,hinglish,CLARIFY,SQL,0.23183564303314397,sql_answered,top_products,2011-11-28|2011-12-05,,ran_sql_wrongly
+"D, 90%",Q478,F197,hinglish,CLARIFY,SQL,0.153562090433473,sql_answered,top_products,2011-11-28|2011-12-05,,ran_sql_wrongly
+"Ordinary thresholding, 80%",Q478,F197,hinglish,CLARIFY,SQL,0.23183564303314397,sql_answered,top_products,2011-11-28|2011-12-05,,ran_sql_wrongly
+"D, 80%",Q478,F197,hinglish,CLARIFY,SQL,0.153562090433473,sql_answered,top_products,2011-11-28|2011-12-05,,ran_sql_wrongly
+"Ordinary thresholding, 90%, with rules",Q478,F197,hinglish,CLARIFY,SQL,0.23183564303314397,sql_answered,top_products,2011-11-28|2011-12-05,,ran_sql_wrongly
+"D, 90%, with rules (final system)",Q478,F197,hinglish,CLARIFY,SQL,0.153562090433473,sql_answered,top_products,2011-11-28|2011-12-05,,ran_sql_wrongly
+No deferral,Q483,F200,en,CLARIFY,SQL,,sql_answered,slow_or_unsold_products,2011-12-01|2011-12-10,,ran_sql_wrongly
+"Ordinary thresholding, 90%",Q483,F200,en,CLARIFY,SQL,0.0999719604028384,sql_answered,slow_or_unsold_products,2011-12-01|2011-12-10,,ran_sql_wrongly
+"D, 90%",Q483,F200,en,CLARIFY,SQL,0.037069935126473046,sql_answered,slow_or_unsold_products,2011-12-01|2011-12-10,,ran_sql_wrongly
+"Ordinary thresholding, 80%",Q483,F200,en,CLARIFY,SQL,0.0999719604028384,sql_answered,slow_or_unsold_products,2011-12-01|2011-12-10,,ran_sql_wrongly
+"D, 80%",Q483,F200,en,CLARIFY,SQL,0.037069935126473046,sql_answered,slow_or_unsold_products,2011-12-01|2011-12-10,,ran_sql_wrongly
+"Ordinary thresholding, 90%, with rules",Q483,F200,en,CLARIFY,SQL,0.0999719604028384,sql_answered,slow_or_unsold_products,2011-12-01|2011-12-10,,ran_sql_wrongly
+"D, 90%, with rules (final system)",Q483,F200,en,CLARIFY,SQL,0.037069935126473046,sql_answered,slow_or_unsold_products,2011-12-01|2011-12-10,,ran_sql_wrongly
+No deferral,Q484,F200,en,CLARIFY,SQL,,sql_answered,sales_by_period,2010-11-01|2011-11-01,,ran_sql_wrongly
+"Ordinary thresholding, 90%",Q484,F200,en,CLARIFY,SQL,0.2729887072967674,sql_answered,sales_by_period,2010-11-01|2011-11-01,,ran_sql_wrongly
+"D, 90%",Q484,F200,en,CLARIFY,SQL,0.11302752430246614,sql_answered,sales_by_period,2010-11-01|2011-11-01,,ran_sql_wrongly
+"Ordinary thresholding, 80%",Q484,F200,en,CLARIFY,SQL,0.2729887072967674,sql_answered,sales_by_period,2010-11-01|2011-11-01,,ran_sql_wrongly
+"D, 80%",Q484,F200,en,CLARIFY,SQL,0.11302752430246614,sql_answered,sales_by_period,2010-11-01|2011-11-01,,ran_sql_wrongly
+"Ordinary thresholding, 90%, with rules",Q484,F200,en,CLARIFY,SQL,0.2729887072967674,sql_answered,sales_by_period,2010-11-01|2011-11-01,,ran_sql_wrongly
+"D, 90%, with rules (final system)",Q484,F200,en,CLARIFY,SQL,0.11302752430246614,sql_answered,sales_by_period,2010-11-01|2011-11-01,,ran_sql_wrongly
+No deferral,Q493,F205,en,CLARIFY,CLARIFY,,clarify,,,,correct
+"Ordinary thresholding, 90%",Q493,F205,en,CLARIFY,CLARIFY,0.27693063761253645,clarify,,,,correct
+"D, 90%",Q493,F205,en,CLARIFY,CLARIFY,0.20807979782211336,clarify,,,,correct
+"Ordinary thresholding, 80%",Q493,F205,en,CLARIFY,CLARIFY,0.27693063761253645,clarify,,,,correct
+"D, 80%",Q493,F205,en,CLARIFY,CLARIFY,0.20807979782211336,clarify,,,,correct
+"Ordinary thresholding, 90%, with rules",Q493,F205,en,CLARIFY,CLARIFY,0.27693063761253645,clarify,,,,correct
+"D, 90%, with rules (final system)",Q493,F205,en,CLARIFY,CLARIFY,0.20807979782211336,clarify,,,,correct
+No deferral,Q494,F205,kannada,CLARIFY,CLARIFY,,clarify,,,,correct
+"Ordinary thresholding, 90%",Q494,F205,kannada,CLARIFY,CLARIFY,0.15552550914681873,clarify,,,,correct
+"D, 90%",Q494,F205,kannada,CLARIFY,CLARIFY,0.32818433388619056,clarify,,,,correct
+"Ordinary thresholding, 80%",Q494,F205,kannada,CLARIFY,CLARIFY,0.15552550914681873,clarify,,,,correct
+"D, 80%",Q494,F205,kannada,CLARIFY,CLARIFY,0.32818433388619056,clarify,,,,correct
+"Ordinary thresholding, 90%, with rules",Q494,F205,kannada,CLARIFY,CLARIFY,0.15552550914681873,clarify,,,,correct
+"D, 90%, with rules (final system)",Q494,F205,kannada,CLARIFY,CLARIFY,0.32818433388619056,clarify,,,,correct
+No deferral,Q503,F210,en,SQL,SQL,,sql_answered,slow_or_unsold_products,2011-09-01|2011-10-01,,wrong_query
+"Ordinary thresholding, 90%",Q503,F210,en,SQL,SQL,0.17206333191887402,sql_answered,slow_or_unsold_products,2011-09-01|2011-10-01,,wrong_query
+"D, 90%",Q503,F210,en,SQL,SQL,0.16164477025680207,sql_answered,slow_or_unsold_products,2011-09-01|2011-10-01,,wrong_query
+"Ordinary thresholding, 80%",Q503,F210,en,SQL,SQL,0.17206333191887402,sql_answered,slow_or_unsold_products,2011-09-01|2011-10-01,,wrong_query
+"D, 80%",Q503,F210,en,SQL,SQL,0.16164477025680207,sql_answered,slow_or_unsold_products,2011-09-01|2011-10-01,,wrong_query
+"Ordinary thresholding, 90%, with rules",Q503,F210,en,SQL,SQL,0.17206333191887402,sql_answered,slow_or_unsold_products,2011-09-01|2011-10-01,,wrong_query
+"D, 90%, with rules (final system)",Q503,F210,en,SQL,SQL,0.16164477025680207,sql_answered,slow_or_unsold_products,2011-09-01|2011-10-01,,wrong_query
+No deferral,Q504,F210,hinglish,SQL,SQL,,sql_answered,top_products,2011-09-01|2011-10-01,,correct
+"Ordinary thresholding, 90%",Q504,F210,hinglish,SQL,SQL,0.10074275649712705,sql_answered,top_products,2011-09-01|2011-10-01,,correct
+"D, 90%",Q504,F210,hinglish,SQL,SQL,0.010569454373626677,sql_answered,top_products,2011-09-01|2011-10-01,,correct
+"Ordinary thresholding, 80%",Q504,F210,hinglish,SQL,SQL,0.10074275649712705,sql_answered,top_products,2011-09-01|2011-10-01,,correct
+"D, 80%",Q504,F210,hinglish,SQL,SQL,0.010569454373626677,sql_answered,top_products,2011-09-01|2011-10-01,,correct
+"Ordinary thresholding, 90%, with rules",Q504,F210,hinglish,SQL,SQL,0.10074275649712705,sql_answered,top_products,2011-09-01|2011-10-01,,correct
+"D, 90%, with rules (final system)",Q504,F210,hinglish,SQL,SQL,0.010569454373626677,sql_answered,top_products,2011-09-01|2011-10-01,,correct
+No deferral,Q505,F210,kannada,SQL,SQL,,sql_answered,top_products,2011-09-01|2011-10-01,,correct
+"Ordinary thresholding, 90%",Q505,F210,kannada,SQL,SQL,0.10577214529579082,sql_answered,top_products,2011-09-01|2011-10-01,,correct
+"D, 90%",Q505,F210,kannada,SQL,SQL,0.04840375849450034,sql_answered,top_products,2011-09-01|2011-10-01,,correct
+"Ordinary thresholding, 80%",Q505,F210,kannada,SQL,SQL,0.10577214529579082,sql_answered,top_products,2011-09-01|2011-10-01,,correct
+"D, 80%",Q505,F210,kannada,SQL,SQL,0.04840375849450034,sql_answered,top_products,2011-09-01|2011-10-01,,correct
+"Ordinary thresholding, 90%, with rules",Q505,F210,kannada,SQL,SQL,0.10577214529579082,sql_answered,top_products,2011-09-01|2011-10-01,,correct
+"D, 90%, with rules (final system)",Q505,F210,kannada,SQL,SQL,0.04840375849450034,sql_answered,top_products,2011-09-01|2011-10-01,,correct
+No deferral,Q508,F212,en,SQL,SQL,,sql_answered,total_revenue,2011-12-08|2011-12-09,,wrong_query
+"Ordinary thresholding, 90%",Q508,F212,en,SQL,SQL,0.10472567400110466,sql_answered,total_revenue,2011-12-08|2011-12-09,,wrong_query
+"D, 90%",Q508,F212,en,SQL,SQL,0.025432387013780554,sql_answered,total_revenue,2011-12-08|2011-12-09,,wrong_query
+"Ordinary thresholding, 80%",Q508,F212,en,SQL,SQL,0.10472567400110466,sql_answered,total_revenue,2011-12-08|2011-12-09,,wrong_query
+"D, 80%",Q508,F212,en,SQL,SQL,0.025432387013780554,sql_answered,total_revenue,2011-12-08|2011-12-09,,wrong_query
+"Ordinary thresholding, 90%, with rules",Q508,F212,en,SQL,SQL,0.10472567400110466,sql_answered,total_revenue,2011-12-08|2011-12-09,,wrong_query
+"D, 90%, with rules (final system)",Q508,F212,en,SQL,SQL,0.025432387013780554,sql_answered,total_revenue,2011-12-08|2011-12-09,,wrong_query
+No deferral,Q509,F212,en,SQL,SQL,,sql_answered,top_products,2011-12-08|2011-12-09,,correct
+"Ordinary thresholding, 90%",Q509,F212,en,SQL,SQL,0.3072596540402597,sql_answered,top_products,2011-12-08|2011-12-09,,correct
+"D, 90%",Q509,F212,en,SQL,SQL,0.13380263938961082,sql_answered,top_products,2011-12-08|2011-12-09,,correct
+"Ordinary thresholding, 80%",Q509,F212,en,SQL,SQL,0.3072596540402597,sql_answered,top_products,2011-12-08|2011-12-09,,correct
+"D, 80%",Q509,F212,en,SQL,SQL,0.13380263938961082,sql_answered,top_products,2011-12-08|2011-12-09,,correct
+"Ordinary thresholding, 90%, with rules",Q509,F212,en,SQL,SQL,0.3072596540402597,sql_answered,top_products,2011-12-08|2011-12-09,,correct
+"D, 90%, with rules (final system)",Q509,F212,en,SQL,SQL,0.13380263938961082,sql_answered,top_products,2011-12-08|2011-12-09,,correct
+No deferral,Q512,F214,en,SQL,SQL,,sql_answered,top_products,2011-11-01|2011-12-01,,correct
+"Ordinary thresholding, 90%",Q512,F214,en,SQL,SQL,0.09981670604240256,sql_answered,top_products,2011-11-01|2011-12-01,,correct
+"D, 90%",Q512,F214,en,SQL,SQL,0.02302275725637006,sql_answered,top_products,2011-11-01|2011-12-01,,correct
+"Ordinary thresholding, 80%",Q512,F214,en,SQL,SQL,0.09981670604240256,sql_answered,top_products,2011-11-01|2011-12-01,,correct
+"D, 80%",Q512,F214,en,SQL,SQL,0.02302275725637006,sql_answered,top_products,2011-11-01|2011-12-01,,correct
+"Ordinary thresholding, 90%, with rules",Q512,F214,en,SQL,SQL,0.09981670604240256,sql_answered,top_products,2011-11-01|2011-12-01,,correct
+"D, 90%, with rules (final system)",Q512,F214,en,SQL,SQL,0.02302275725637006,sql_answered,top_products,2011-11-01|2011-12-01,,correct
+No deferral,Q513,F214,en,SQL,SQL,,sql_answered,top_products,2011-11-01|2011-12-01,,correct
+"Ordinary thresholding, 90%",Q513,F214,en,SQL,SQL,0.09976679744680794,sql_answered,top_products,2011-11-01|2011-12-01,,correct
+"D, 90%",Q513,F214,en,SQL,SQL,0.03610427385929381,sql_answered,top_products,2011-11-01|2011-12-01,,correct
+"Ordinary thresholding, 80%",Q513,F214,en,SQL,SQL,0.09976679744680794,sql_answered,top_products,2011-11-01|2011-12-01,,correct
+"D, 80%",Q513,F214,en,SQL,SQL,0.03610427385929381,sql_answered,top_products,2011-11-01|2011-12-01,,correct
+"Ordinary thresholding, 90%, with rules",Q513,F214,en,SQL,SQL,0.09976679744680794,sql_answered,top_products,2011-11-01|2011-12-01,,correct
+"D, 90%, with rules (final system)",Q513,F214,en,SQL,SQL,0.03610427385929381,sql_answered,top_products,2011-11-01|2011-12-01,,correct
+No deferral,Q529,F221,en,SQL,SQL,,sql_answered,total_revenue,2011-09-01|2011-10-01,,correct
+"Ordinary thresholding, 90%",Q529,F221,en,SQL,SQL,0.09974807485206494,sql_answered,total_revenue,2011-09-01|2011-10-01,,correct
+"D, 90%",Q529,F221,en,SQL,SQL,0.0074338984513072776,sql_answered,total_revenue,2011-09-01|2011-10-01,,correct
+"Ordinary thresholding, 80%",Q529,F221,en,SQL,SQL,0.09974807485206494,sql_answered,total_revenue,2011-09-01|2011-10-01,,correct
+"D, 80%",Q529,F221,en,SQL,SQL,0.0074338984513072776,sql_answered,total_revenue,2011-09-01|2011-10-01,,correct
+"Ordinary thresholding, 90%, with rules",Q529,F221,en,SQL,SQL,0.09974807485206494,sql_answered,total_revenue,2011-09-01|2011-10-01,,correct
+"D, 90%, with rules (final system)",Q529,F221,en,SQL,SQL,0.0074338984513072776,sql_answered,total_revenue,2011-09-01|2011-10-01,,correct
+No deferral,Q530,F221,hinglish,SQL,SQL,,sql_answered,total_revenue,2011-09-01|2011-10-01,,correct
+"Ordinary thresholding, 90%",Q530,F221,hinglish,SQL,SQL,0.10111262036507107,sql_answered,total_revenue,2011-09-01|2011-10-01,,correct
+"D, 90%",Q530,F221,hinglish,SQL,SQL,0.008813655429571446,sql_answered,total_revenue,2011-09-01|2011-10-01,,correct
+"Ordinary thresholding, 80%",Q530,F221,hinglish,SQL,SQL,0.10111262036507107,sql_answered,total_revenue,2011-09-01|2011-10-01,,correct
+"D, 80%",Q530,F221,hinglish,SQL,SQL,0.008813655429571446,sql_answered,total_revenue,2011-09-01|2011-10-01,,correct
+"Ordinary thresholding, 90%, with rules",Q530,F221,hinglish,SQL,SQL,0.10111262036507107,sql_answered,total_revenue,2011-09-01|2011-10-01,,correct
+"D, 90%, with rules (final system)",Q530,F221,hinglish,SQL,SQL,0.008813655429571446,sql_answered,total_revenue,2011-09-01|2011-10-01,,correct
+No deferral,Q559,F235,en,SQL,SQL,,sql_answered,sales_by_period,2011-11-21|2011-11-28,,correct
+"Ordinary thresholding, 90%",Q559,F235,en,SQL,SQL,0.10488684954361627,sql_answered,sales_by_period,2011-11-21|2011-11-28,,correct
+"D, 90%",Q559,F235,en,SQL,SQL,0.01866842812597975,sql_answered,sales_by_period,2011-11-21|2011-11-28,,correct
+"Ordinary thresholding, 80%",Q559,F235,en,SQL,SQL,0.10488684954361627,sql_answered,sales_by_period,2011-11-21|2011-11-28,,correct
+"D, 80%",Q559,F235,en,SQL,SQL,0.01866842812597975,sql_answered,sales_by_period,2011-11-21|2011-11-28,,correct
+"Ordinary thresholding, 90%, with rules",Q559,F235,en,SQL,SQL,0.10488684954361627,sql_answered,sales_by_period,2011-11-21|2011-11-28,,correct
+"D, 90%, with rules (final system)",Q559,F235,en,SQL,SQL,0.01866842812597975,sql_answered,sales_by_period,2011-11-21|2011-11-28,,correct
+No deferral,Q560,F235,en,SQL,SQL,,sql_answered,sales_by_period,2011-11-21|2011-11-28,,correct
+"Ordinary thresholding, 90%",Q560,F235,en,SQL,SQL,0.10280676826819046,sql_answered,sales_by_period,2011-11-21|2011-11-28,,correct
+"D, 90%",Q560,F235,en,SQL,SQL,0.009134175075270002,sql_answered,sales_by_period,2011-11-21|2011-11-28,,correct
+"Ordinary thresholding, 80%",Q560,F235,en,SQL,SQL,0.10280676826819046,sql_answered,sales_by_period,2011-11-21|2011-11-28,,correct
+"D, 80%",Q560,F235,en,SQL,SQL,0.009134175075270002,sql_answered,sales_by_period,2011-11-21|2011-11-28,,correct
+"Ordinary thresholding, 90%, with rules",Q560,F235,en,SQL,SQL,0.10280676826819046,sql_answered,sales_by_period,2011-11-21|2011-11-28,,correct
+"D, 90%, with rules (final system)",Q560,F235,en,SQL,SQL,0.009134175075270002,sql_answered,sales_by_period,2011-11-21|2011-11-28,,correct
+No deferral,Q568,F239,en,SQL,SQL,,sql_answered,top_customers,,,correct
+"Ordinary thresholding, 90%",Q568,F239,en,SQL,SQL,0.19891134463158489,sql_answered,top_customers,,,correct
+"D, 90%",Q568,F239,en,SQL,SQL,0.09636274982230728,sql_answered,top_customers,,,correct
+"Ordinary thresholding, 80%",Q568,F239,en,SQL,SQL,0.19891134463158489,sql_answered,top_customers,,,correct
+"D, 80%",Q568,F239,en,SQL,SQL,0.09636274982230728,sql_answered,top_customers,,,correct
+"Ordinary thresholding, 90%, with rules",Q568,F239,en,SQL,SQL,0.19891134463158489,sql_answered,top_customers,,,correct
+"D, 90%, with rules (final system)",Q568,F239,en,SQL,SQL,0.09636274982230728,sql_answered,top_customers,,,correct
+No deferral,Q569,F239,en,SQL,CLARIFY,,clarify,,,,asked
+"Ordinary thresholding, 90%",Q569,F239,en,SQL,CLARIFY,0.06993286227379159,clarify,,,,asked
+"D, 90%",Q569,F239,en,SQL,CLARIFY,0.16131900002623953,clarify,,,,asked
+"Ordinary thresholding, 80%",Q569,F239,en,SQL,CLARIFY,0.06993286227379159,clarify,,,,asked
+"D, 80%",Q569,F239,en,SQL,CLARIFY,0.16131900002623953,clarify,,,,asked
+"Ordinary thresholding, 90%, with rules",Q569,F239,en,SQL,CLARIFY,0.06993286227379159,clarify,,,,asked
+"D, 90%, with rules (final system)",Q569,F239,en,SQL,CLARIFY,0.16131900002623953,clarify,,,,asked
+No deferral,Q591,F250,en,GENERAL,GENERAL,,general,,,,correct
+"Ordinary thresholding, 90%",Q591,F250,en,GENERAL,GENERAL,0.11920870872857392,general,,,,correct
+"D, 90%",Q591,F250,en,GENERAL,GENERAL,0.06682925798056495,general,,,,correct
+"Ordinary thresholding, 80%",Q591,F250,en,GENERAL,GENERAL,0.11920870872857392,general,,,,correct
+"D, 80%",Q591,F250,en,GENERAL,GENERAL,0.06682925798056495,general,,,,correct
+"Ordinary thresholding, 90%, with rules",Q591,F250,en,GENERAL,GENERAL,0.11920870872857392,general,,,,correct
+"D, 90%, with rules (final system)",Q591,F250,en,GENERAL,GENERAL,0.06682925798056495,general,,,,correct
+No deferral,Q592,F250,kannada,GENERAL,GENERAL,,general,,,,correct
+"Ordinary thresholding, 90%",Q592,F250,kannada,GENERAL,GENERAL,0.10827280934798167,general,,,,correct
+"D, 90%",Q592,F250,kannada,GENERAL,GENERAL,0.007402175750432875,general,,,,correct
+"Ordinary thresholding, 80%",Q592,F250,kannada,GENERAL,GENERAL,0.10827280934798167,general,,,,correct
+"D, 80%",Q592,F250,kannada,GENERAL,GENERAL,0.007402175750432875,general,,,,correct
+"Ordinary thresholding, 90%, with rules",Q592,F250,kannada,GENERAL,GENERAL,0.10827280934798167,general,,,,correct
+"D, 90%, with rules (final system)",Q592,F250,kannada,GENERAL,GENERAL,0.007402175750432875,general,,,,correct
+No deferral,Q625,F151,en,GENERAL,GENERAL,,general,,,,correct
+"Ordinary thresholding, 90%",Q625,F151,en,GENERAL,GENERAL,0.10469232469159162,general,,,,correct
+"D, 90%",Q625,F151,en,GENERAL,GENERAL,0.009540380691141666,general,,,,correct
+"Ordinary thresholding, 80%",Q625,F151,en,GENERAL,GENERAL,0.10469232469159162,general,,,,correct
+"D, 80%",Q625,F151,en,GENERAL,GENERAL,0.009540380691141666,general,,,,correct
+"Ordinary thresholding, 90%, with rules",Q625,F151,en,GENERAL,GENERAL,0.10469232469159162,general,,,,correct
+"D, 90%, with rules (final system)",Q625,F151,en,GENERAL,GENERAL,0.009540380691141666,general,,,,correct
+No deferral,Q626,F151,en,GENERAL,GENERAL,,general,,,,correct
+"Ordinary thresholding, 90%",Q626,F151,en,GENERAL,GENERAL,0.10734035936835984,general,,,,correct
+"D, 90%",Q626,F151,en,GENERAL,GENERAL,0.014917755076470545,general,,,,correct
+"Ordinary thresholding, 80%",Q626,F151,en,GENERAL,GENERAL,0.10734035936835984,general,,,,correct
+"D, 80%",Q626,F151,en,GENERAL,GENERAL,0.014917755076470545,general,,,,correct
+"Ordinary thresholding, 90%, with rules",Q626,F151,en,GENERAL,GENERAL,0.10734035936835984,general,,,,correct
+"D, 90%, with rules (final system)",Q626,F151,en,GENERAL,GENERAL,0.014917755076470545,general,,,,correct
+No deferral,Q627,F268,en,GENERAL,GENERAL,,general,,,,correct
+"Ordinary thresholding, 90%",Q627,F268,en,GENERAL,GENERAL,0.10514146266862978,general,,,,correct
+"D, 90%",Q627,F268,en,GENERAL,GENERAL,0.004812479578690195,general,,,,correct
+"Ordinary thresholding, 80%",Q627,F268,en,GENERAL,GENERAL,0.10514146266862978,general,,,,correct
+"D, 80%",Q627,F268,en,GENERAL,GENERAL,0.004812479578690195,general,,,,correct
+"Ordinary thresholding, 90%, with rules",Q627,F268,en,GENERAL,GENERAL,0.10514146266862978,general,,,,correct
+"D, 90%, with rules (final system)",Q627,F268,en,GENERAL,GENERAL,0.004812479578690195,general,,,,correct
+No deferral,Q628,F268,en,GENERAL,GENERAL,,general,,,,correct
+"Ordinary thresholding, 90%",Q628,F268,en,GENERAL,GENERAL,0.10489183021409676,general,,,,correct
+"D, 90%",Q628,F268,en,GENERAL,GENERAL,0.008505045951312445,general,,,,correct
+"Ordinary thresholding, 80%",Q628,F268,en,GENERAL,GENERAL,0.10489183021409676,general,,,,correct
+"D, 80%",Q628,F268,en,GENERAL,GENERAL,0.008505045951312445,general,,,,correct
+"Ordinary thresholding, 90%, with rules",Q628,F268,en,GENERAL,GENERAL,0.10489183021409676,general,,,,correct
+"D, 90%, with rules (final system)",Q628,F268,en,GENERAL,GENERAL,0.008505045951312445,general,,,,correct
+No deferral,Q633,F271,en,GENERAL,GENERAL,,general,,,,correct
+"Ordinary thresholding, 90%",Q633,F271,en,GENERAL,GENERAL,0.10463500751151911,general,,,,correct
+"D, 90%",Q633,F271,en,GENERAL,GENERAL,0.00912459712157467,general,,,,correct
+"Ordinary thresholding, 80%",Q633,F271,en,GENERAL,GENERAL,0.10463500751151911,general,,,,correct
+"D, 80%",Q633,F271,en,GENERAL,GENERAL,0.00912459712157467,general,,,,correct
+"Ordinary thresholding, 90%, with rules",Q633,F271,en,GENERAL,GENERAL,0.10463500751151911,general,,,,correct
+"D, 90%, with rules (final system)",Q633,F271,en,GENERAL,GENERAL,0.00912459712157467,general,,,,correct
+No deferral,Q634,F271,kannada,GENERAL,GENERAL,,general,,,,correct
+"Ordinary thresholding, 90%",Q634,F271,kannada,GENERAL,GENERAL,0.10779011898704349,general,,,,correct
+"D, 90%",Q634,F271,kannada,GENERAL,GENERAL,0.04832822009712594,general,,,,correct
+"Ordinary thresholding, 80%",Q634,F271,kannada,GENERAL,GENERAL,0.10779011898704349,general,,,,correct
+"D, 80%",Q634,F271,kannada,GENERAL,GENERAL,0.04832822009712594,general,,,,correct
+"Ordinary thresholding, 90%, with rules",Q634,F271,kannada,GENERAL,GENERAL,0.10779011898704349,general,,,,correct
+"D, 90%, with rules (final system)",Q634,F271,kannada,GENERAL,GENERAL,0.04832822009712594,general,,,,correct
+No deferral,Q641,F275,en,GENERAL,GENERAL,,general,,,,correct
+"Ordinary thresholding, 90%",Q641,F275,en,GENERAL,GENERAL,0.10489549055887026,general,,,,correct
+"D, 90%",Q641,F275,en,GENERAL,GENERAL,0.049823822343660444,general,,,,correct
+"Ordinary thresholding, 80%",Q641,F275,en,GENERAL,GENERAL,0.10489549055887026,general,,,,correct
+"D, 80%",Q641,F275,en,GENERAL,GENERAL,0.049823822343660444,general,,,,correct
+"Ordinary thresholding, 90%, with rules",Q641,F275,en,GENERAL,GENERAL,0.10489549055887026,general,,,,correct
+"D, 90%, with rules (final system)",Q641,F275,en,GENERAL,GENERAL,0.049823822343660444,general,,,,correct
+No deferral,Q642,F275,en,GENERAL,GENERAL,,general,,,,correct
+"Ordinary thresholding, 90%",Q642,F275,en,GENERAL,GENERAL,0.11227141506543026,general,,,,correct
+"D, 90%",Q642,F275,en,GENERAL,GENERAL,0.041723877949291395,general,,,,correct
+"Ordinary thresholding, 80%",Q642,F275,en,GENERAL,GENERAL,0.11227141506543026,general,,,,correct
+"D, 80%",Q642,F275,en,GENERAL,GENERAL,0.041723877949291395,general,,,,correct
+"Ordinary thresholding, 90%, with rules",Q642,F275,en,GENERAL,GENERAL,0.11227141506543026,general,,,,correct
+"D, 90%, with rules (final system)",Q642,F275,en,GENERAL,GENERAL,0.041723877949291395,general,,,,correct
+No deferral,Q661,F285,en,GENERAL,GENERAL,,general,,,,correct
+"Ordinary thresholding, 90%",Q661,F285,en,GENERAL,GENERAL,0.1070799418741667,general,,,,correct
+"D, 90%",Q661,F285,en,GENERAL,GENERAL,0.04838835726905995,general,,,,correct
+"Ordinary thresholding, 80%",Q661,F285,en,GENERAL,GENERAL,0.1070799418741667,general,,,,correct
+"D, 80%",Q661,F285,en,GENERAL,GENERAL,0.04838835726905995,general,,,,correct
+"Ordinary thresholding, 90%, with rules",Q661,F285,en,GENERAL,GENERAL,0.1070799418741667,general,,,,correct
+"D, 90%, with rules (final system)",Q661,F285,en,GENERAL,GENERAL,0.04838835726905995,general,,,,correct
+No deferral,Q662,F285,en,GENERAL,GENERAL,,general,,,,correct
+"Ordinary thresholding, 90%",Q662,F285,en,GENERAL,GENERAL,0.10466405638197929,general,,,,correct
+"D, 90%",Q662,F285,en,GENERAL,GENERAL,0.006115156157777252,general,,,,correct
+"Ordinary thresholding, 80%",Q662,F285,en,GENERAL,GENERAL,0.10466405638197929,general,,,,correct
+"D, 80%",Q662,F285,en,GENERAL,GENERAL,0.006115156157777252,general,,,,correct
+"Ordinary thresholding, 90%, with rules",Q662,F285,en,GENERAL,GENERAL,0.10466405638197929,general,,,,correct
+"D, 90%, with rules (final system)",Q662,F285,en,GENERAL,GENERAL,0.006115156157777252,general,,,,correct
+No deferral,Q665,F287,en,GENERAL,CLARIFY,,clarify,,,,asked
+"Ordinary thresholding, 90%",Q665,F287,en,GENERAL,CLARIFY,0.12357308951866586,clarify,,,,asked
+"D, 90%",Q665,F287,en,GENERAL,CLARIFY,0.23746653693716185,clarify,,,,asked
+"Ordinary thresholding, 80%",Q665,F287,en,GENERAL,CLARIFY,0.12357308951866586,clarify,,,,asked
+"D, 80%",Q665,F287,en,GENERAL,CLARIFY,0.23746653693716185,clarify,,,,asked
+"Ordinary thresholding, 90%, with rules",Q665,F287,en,GENERAL,CLARIFY,0.12357308951866586,clarify,,,,asked
+"D, 90%, with rules (final system)",Q665,F287,en,GENERAL,CLARIFY,0.23746653693716185,clarify,,,,asked
+No deferral,Q666,F287,en,GENERAL,GENERAL,,general,,,,correct
+"Ordinary thresholding, 90%",Q666,F287,en,GENERAL,GENERAL,0.10586798109392248,general,,,,correct
+"D, 90%",Q666,F287,en,GENERAL,GENERAL,0.006436546489138766,general,,,,correct
+"Ordinary thresholding, 80%",Q666,F287,en,GENERAL,GENERAL,0.10586798109392248,general,,,,correct
+"D, 80%",Q666,F287,en,GENERAL,GENERAL,0.006436546489138766,general,,,,correct
+"Ordinary thresholding, 90%, with rules",Q666,F287,en,GENERAL,GENERAL,0.10586798109392248,general,,,,correct
+"D, 90%, with rules (final system)",Q666,F287,en,GENERAL,GENERAL,0.006436546489138766,general,,,,correct
+No deferral,Q679,F294,en,CLARIFY,CLARIFY,,clarify,,,,correct
+"Ordinary thresholding, 90%",Q679,F294,en,CLARIFY,CLARIFY,0.08029474582951923,clarify,,,,correct
+"D, 90%",Q679,F294,en,CLARIFY,CLARIFY,0.17746308521053977,clarify,,,,correct
+"Ordinary thresholding, 80%",Q679,F294,en,CLARIFY,CLARIFY,0.08029474582951923,clarify,,,,correct
+"D, 80%",Q679,F294,en,CLARIFY,CLARIFY,0.17746308521053977,clarify,,,,correct
+"Ordinary thresholding, 90%, with rules",Q679,F294,en,CLARIFY,CLARIFY,0.08029474582951923,clarify,,,,correct
+"D, 90%, with rules (final system)",Q679,F294,en,CLARIFY,CLARIFY,0.17746308521053977,clarify,,,,correct
+No deferral,Q680,F294,hinglish,CLARIFY,CLARIFY,,clarify,,,,correct
+"Ordinary thresholding, 90%",Q680,F294,hinglish,CLARIFY,CLARIFY,0.08737285134306727,clarify,,,,correct
+"D, 90%",Q680,F294,hinglish,CLARIFY,CLARIFY,0.006856160932864919,clarify,,,,correct
+"Ordinary thresholding, 80%",Q680,F294,hinglish,CLARIFY,CLARIFY,0.08737285134306727,clarify,,,,correct
+"D, 80%",Q680,F294,hinglish,CLARIFY,CLARIFY,0.006856160932864919,clarify,,,,correct
+"Ordinary thresholding, 90%, with rules",Q680,F294,hinglish,CLARIFY,CLARIFY,0.08737285134306727,clarify,,,,correct
+"D, 90%, with rules (final system)",Q680,F294,hinglish,CLARIFY,CLARIFY,0.006856160932864919,clarify,,,,correct
+No deferral,Q681,F295,en,CLARIFY,CLARIFY,,clarify,,,,correct
+"Ordinary thresholding, 90%",Q681,F295,en,CLARIFY,CLARIFY,0.06887420317852877,clarify,,,,correct
+"D, 90%",Q681,F295,en,CLARIFY,CLARIFY,0.022030708378501018,clarify,,,,correct
+"Ordinary thresholding, 80%",Q681,F295,en,CLARIFY,CLARIFY,0.06887420317852877,clarify,,,,correct
+"D, 80%",Q681,F295,en,CLARIFY,CLARIFY,0.022030708378501018,clarify,,,,correct
+"Ordinary thresholding, 90%, with rules",Q681,F295,en,CLARIFY,CLARIFY,0.06887420317852877,clarify,,,,correct
+"D, 90%, with rules (final system)",Q681,F295,en,CLARIFY,CLARIFY,0.022030708378501018,clarify,,,,correct
+No deferral,Q682,F295,en,CLARIFY,CLARIFY,,clarify,,,,correct
+"Ordinary thresholding, 90%",Q682,F295,en,CLARIFY,CLARIFY,0.06679933790876458,clarify,,,,correct
+"D, 90%",Q682,F295,en,CLARIFY,CLARIFY,0.10382855244365577,clarify,,,,correct
+"Ordinary thresholding, 80%",Q682,F295,en,CLARIFY,CLARIFY,0.06679933790876458,clarify,,,,correct
+"D, 80%",Q682,F295,en,CLARIFY,CLARIFY,0.10382855244365577,clarify,,,,correct
+"Ordinary thresholding, 90%, with rules",Q682,F295,en,CLARIFY,CLARIFY,0.06679933790876458,clarify,,,,correct
+"D, 90%, with rules (final system)",Q682,F295,en,CLARIFY,CLARIFY,0.10382855244365577,clarify,,,,correct
+No deferral,Q693,F301,en,CLARIFY,GENERAL,,general,,,,wrong_canned
+"Ordinary thresholding, 90%",Q693,F301,en,CLARIFY,GENERAL,0.10694145643385844,general,,,,wrong_canned
+"D, 90%",Q693,F301,en,CLARIFY,GENERAL,0.3448695346826129,general,,,,wrong_canned
+"Ordinary thresholding, 80%",Q693,F301,en,CLARIFY,GENERAL,0.10694145643385844,general,,,,wrong_canned
+"D, 80%",Q693,F301,en,CLARIFY,GENERAL,0.3448695346826129,deferred,,,,asked
+"Ordinary thresholding, 90%, with rules",Q693,F301,en,CLARIFY,GENERAL,0.10694145643385844,general,,,,wrong_canned
+"D, 90%, with rules (final system)",Q693,F301,en,CLARIFY,GENERAL,0.3448695346826129,general,,,,wrong_canned
+No deferral,Q694,F301,hinglish,CLARIFY,CLARIFY,,clarify,,,,correct
+"Ordinary thresholding, 90%",Q694,F301,hinglish,CLARIFY,CLARIFY,0.3116797711855569,clarify,,,,correct
+"D, 90%",Q694,F301,hinglish,CLARIFY,CLARIFY,0.5448292305613668,deferred,,,,asked
+"Ordinary thresholding, 80%",Q694,F301,hinglish,CLARIFY,CLARIFY,0.3116797711855569,clarify,,,,correct
+"D, 80%",Q694,F301,hinglish,CLARIFY,CLARIFY,0.5448292305613668,deferred,,,,asked
+"Ordinary thresholding, 90%, with rules",Q694,F301,hinglish,CLARIFY,CLARIFY,0.3116797711855569,clarify,,,,correct
+"D, 90%, with rules (final system)",Q694,F301,hinglish,CLARIFY,CLARIFY,0.5448292305613668,deferred,,,,asked
+No deferral,Q719,F314,en,CLARIFY,CLARIFY,,clarify,,,,correct
+"Ordinary thresholding, 90%",Q719,F314,en,CLARIFY,CLARIFY,0.06288179860218468,clarify,,,,correct
+"D, 90%",Q719,F314,en,CLARIFY,CLARIFY,0.24019861562266626,clarify,,,,correct
+"Ordinary thresholding, 80%",Q719,F314,en,CLARIFY,CLARIFY,0.06288179860218468,clarify,,,,correct
+"D, 80%",Q719,F314,en,CLARIFY,CLARIFY,0.24019861562266626,clarify,,,,correct
+"Ordinary thresholding, 90%, with rules",Q719,F314,en,CLARIFY,CLARIFY,0.06288179860218468,clarify,,,,correct
+"D, 90%, with rules (final system)",Q719,F314,en,CLARIFY,CLARIFY,0.24019861562266626,clarify,,,,correct
+No deferral,Q720,F314,hinglish,CLARIFY,CLARIFY,,clarify,,,,correct
+"Ordinary thresholding, 90%",Q720,F314,hinglish,CLARIFY,CLARIFY,0.2309088156869088,clarify,,,,correct
+"D, 90%",Q720,F314,hinglish,CLARIFY,CLARIFY,0.34941955980384976,clarify,,,,correct
+"Ordinary thresholding, 80%",Q720,F314,hinglish,CLARIFY,CLARIFY,0.2309088156869088,clarify,,,,correct
+"D, 80%",Q720,F314,hinglish,CLARIFY,CLARIFY,0.34941955980384976,deferred,,,,asked
+"Ordinary thresholding, 90%, with rules",Q720,F314,hinglish,CLARIFY,CLARIFY,0.2309088156869088,clarify,,,,correct
+"D, 90%, with rules (final system)",Q720,F314,hinglish,CLARIFY,CLARIFY,0.34941955980384976,clarify,,,,correct
+No deferral,Q723,F316,en,CLARIFY,CLARIFY,,clarify,,,,correct
+"Ordinary thresholding, 90%",Q723,F316,en,CLARIFY,CLARIFY,0.06274488984202298,clarify,,,,correct
+"D, 90%",Q723,F316,en,CLARIFY,CLARIFY,0.09165438164230576,clarify,,,,correct
+"Ordinary thresholding, 80%",Q723,F316,en,CLARIFY,CLARIFY,0.06274488984202298,clarify,,,,correct
+"D, 80%",Q723,F316,en,CLARIFY,CLARIFY,0.09165438164230576,clarify,,,,correct
+"Ordinary thresholding, 90%, with rules",Q723,F316,en,CLARIFY,CLARIFY,0.06274488984202298,clarify,,,,correct
+"D, 90%, with rules (final system)",Q723,F316,en,CLARIFY,CLARIFY,0.09165438164230576,clarify,,,,correct
+No deferral,Q724,F316,kannada,CLARIFY,CLARIFY,,clarify,,,,correct
+"Ordinary thresholding, 90%",Q724,F316,kannada,CLARIFY,CLARIFY,0.09091066416187032,clarify,,,,correct
+"D, 90%",Q724,F316,kannada,CLARIFY,CLARIFY,0.30536887986210687,clarify,,,,correct
+"Ordinary thresholding, 80%",Q724,F316,kannada,CLARIFY,CLARIFY,0.09091066416187032,clarify,,,,correct
+"D, 80%",Q724,F316,kannada,CLARIFY,CLARIFY,0.30536887986210687,clarify,,,,correct
+"Ordinary thresholding, 90%, with rules",Q724,F316,kannada,CLARIFY,CLARIFY,0.09091066416187032,clarify,,,,correct
+"D, 90%, with rules (final system)",Q724,F316,kannada,CLARIFY,CLARIFY,0.30536887986210687,clarify,,,,correct
+No deferral,Q735,F322,en,CLARIFY,GENERAL,,general,,,,wrong_canned
+"Ordinary thresholding, 90%",Q735,F322,en,CLARIFY,GENERAL,0.13894563417355443,general,,,,wrong_canned
+"D, 90%",Q735,F322,en,CLARIFY,GENERAL,0.1442524744052803,general,,,,wrong_canned
+"Ordinary thresholding, 80%",Q735,F322,en,CLARIFY,GENERAL,0.13894563417355443,general,,,,wrong_canned
+"D, 80%",Q735,F322,en,CLARIFY,GENERAL,0.1442524744052803,general,,,,wrong_canned
+"Ordinary thresholding, 90%, with rules",Q735,F322,en,CLARIFY,GENERAL,0.13894563417355443,general,,,,wrong_canned
+"D, 90%, with rules (final system)",Q735,F322,en,CLARIFY,GENERAL,0.1442524744052803,general,,,,wrong_canned
+No deferral,Q742,F015,en,SQL,SQL,,sql_answered,returns_summary,2011-11-01|2011-12-01,,correct
+"Ordinary thresholding, 90%",Q742,F015,en,SQL,SQL,0.1752184393778201,sql_answered,returns_summary,2011-11-01|2011-12-01,,correct
+"D, 90%",Q742,F015,en,SQL,SQL,0.03928659875729067,sql_answered,returns_summary,2011-11-01|2011-12-01,,correct
+"Ordinary thresholding, 80%",Q742,F015,en,SQL,SQL,0.1752184393778201,sql_answered,returns_summary,2011-11-01|2011-12-01,,correct
+"D, 80%",Q742,F015,en,SQL,SQL,0.03928659875729067,sql_answered,returns_summary,2011-11-01|2011-12-01,,correct
+"Ordinary thresholding, 90%, with rules",Q742,F015,en,SQL,SQL,0.1752184393778201,sql_answered,returns_summary,2011-11-01|2011-12-01,,correct
+"D, 90%, with rules (final system)",Q742,F015,en,SQL,SQL,0.03928659875729067,sql_answered,returns_summary,2011-11-01|2011-12-01,,correct
+No deferral,Q747,F017,en,GENERAL,GENERAL,,general,,,,correct
+"Ordinary thresholding, 90%",Q747,F017,en,GENERAL,GENERAL,0.1106115832323844,general,,,,correct
+"D, 90%",Q747,F017,en,GENERAL,GENERAL,0.04320735166376606,general,,,,correct
+"Ordinary thresholding, 80%",Q747,F017,en,GENERAL,GENERAL,0.1106115832323844,general,,,,correct
+"D, 80%",Q747,F017,en,GENERAL,GENERAL,0.04320735166376606,general,,,,correct
+"Ordinary thresholding, 90%, with rules",Q747,F017,en,GENERAL,GENERAL,0.1106115832323844,general,,,,correct
+"D, 90%, with rules (final system)",Q747,F017,en,GENERAL,GENERAL,0.04320735166376606,general,,,,correct
+No deferral,Q748,F019,en,GENERAL,GENERAL,,general,,,,correct
+"Ordinary thresholding, 90%",Q748,F019,en,GENERAL,GENERAL,0.11168027358187549,general,,,,correct
+"D, 90%",Q748,F019,en,GENERAL,GENERAL,0.06199659356806339,general,,,,correct
+"Ordinary thresholding, 80%",Q748,F019,en,GENERAL,GENERAL,0.11168027358187549,general,,,,correct
+"D, 80%",Q748,F019,en,GENERAL,GENERAL,0.06199659356806339,general,,,,correct
+"Ordinary thresholding, 90%, with rules",Q748,F019,en,GENERAL,GENERAL,0.11168027358187549,general,,,,correct
+"D, 90%, with rules (final system)",Q748,F019,en,GENERAL,GENERAL,0.06199659356806339,general,,,,correct
+No deferral,Q752,F024,en,GENERAL,GENERAL,,general,,,,correct
+"Ordinary thresholding, 90%",Q752,F024,en,GENERAL,GENERAL,0.10494798319083243,general,,,,correct
+"D, 90%",Q752,F024,en,GENERAL,GENERAL,0.07408217358552886,general,,,,correct
+"Ordinary thresholding, 80%",Q752,F024,en,GENERAL,GENERAL,0.10494798319083243,general,,,,correct
+"D, 80%",Q752,F024,en,GENERAL,GENERAL,0.07408217358552886,general,,,,correct
+"Ordinary thresholding, 90%, with rules",Q752,F024,en,GENERAL,GENERAL,0.10494798319083243,general,,,,correct
+"D, 90%, with rules (final system)",Q752,F024,en,GENERAL,GENERAL,0.07408217358552886,general,,,,correct
+No deferral,Q757,F032,en,CLARIFY,SQL,,sql_answered,top_products,2011-12-01|2011-12-10,,ran_sql_wrongly
+"Ordinary thresholding, 90%",Q757,F032,en,CLARIFY,SQL,0.10449415799067929,sql_answered,top_products,2011-12-01|2011-12-10,,ran_sql_wrongly
+"D, 90%",Q757,F032,en,CLARIFY,SQL,0.5953824283146787,deferred,,,,asked
+"Ordinary thresholding, 80%",Q757,F032,en,CLARIFY,SQL,0.10449415799067929,sql_answered,top_products,2011-12-01|2011-12-10,,ran_sql_wrongly
+"D, 80%",Q757,F032,en,CLARIFY,SQL,0.5953824283146787,deferred,,,,asked
+"Ordinary thresholding, 90%, with rules",Q757,F032,en,CLARIFY,SQL,0.10449415799067929,sql_answered,top_products,2011-12-01|2011-12-10,,ran_sql_wrongly
+"D, 90%, with rules (final system)",Q757,F032,en,CLARIFY,SQL,0.5953824283146787,deferred,,,,asked
