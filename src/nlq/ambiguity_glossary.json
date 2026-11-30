@@ -1,0 +1,78 @@
+{
+  "_comment": "Rule-based detector. 'patterns' show the word is used; 'resolved_by' means the question already says which meaning; 'not_if' skips the term. Terms are asked in this order. {prev_month}, {last30} and {last90} are filled with real dates from the data.",
+  "missing": [
+    {"id": "change", "patterns": ["^\\s*(?:please\\s+)?(?:delete|erase|drop|remove|update|insert|modify|change|clear|truncate)\\b", "\\b(?:delete|erase)\\s+(?:all|my|the|every)\\b"],
+     "message": "I can only read your sales data. I cannot change, add or delete anything."},
+    {"id": "stock", "patterns": ["\\bstock\\s+(?:left|level|levels|remaining|count)\\b", "\\bin\\s+stock\\b", "\\b(?:running\\s+(?:out|low)|low\\s+stock|out\\s+of\\s+stock)\\b", "\\b(?:how\\s+much|kitna)\\s+stock\\b", "\\b(?:reorder|restock|inventory)\\b", "\\bstock\\s+bacha\\b"],
+     "message": "This data has sales and returns only. It has no stock levels, so I cannot say what is left or running low."},
+    {"id": "profit", "patterns": ["\\b(?:profit|profits|margin|margins|munafa|laabha|laabh)\\b", "\\b(?:cost|purchase|buying)\\s+price\\b"],
+     "message": "This data has selling prices but no cost prices, so profit and margin cannot be calculated."},
+    {"id": "supplier", "patterns": ["\\b(?:supplier|suppliers|vendor|vendors)\\b", "\\bpurchase\\s+orders?\\b"],
+     "message": "This data has no supplier or purchase information."},
+    {"id": "forecast", "patterns": ["\\b(?:forecast|forecasts|predict|prediction)\\b", "\\bnext\\s+(?:week|month|year|quarter)\\b"],
+     "message": "I report past sales only. I do not forecast future demand."}
+  ],
+  "terms": [
+    {"id": "best_customer",
+     "patterns": ["\\b(?:best|top|biggest|loyal|most\\s+valuable|important)\\b.*\\b(?:customers?|buyers?|grahak)\\b", "\\bsabse\\s+(?:achha|accha|bada)\\s+(?:customer|grahak)"],
+     "resolved_by": ["\\b(?:spend|spends|spending|spent|money|revenue|amount|value|orders?|invoices?|bills?|visits?|often|frequent|frequently|times|units|quantity)\\b"],
+     "question": "What makes a customer the 'best' for you?",
+     "options": [
+       {"id": "spend", "label": "Spent the most money", "constraint": "'Best customer' means the highest total revenue.", "offline_add": "by money spent"},
+       {"id": "orders", "label": "Placed the most orders", "constraint": "'Best customer' means the most different invoices (COUNT(DISTINCT invoice))."},
+       {"id": "visits", "label": "Came back on the most days", "constraint": "'Best customer' means purchases on the most different dates (repeat visits)."}
+     ]},
+    {"id": "best",
+     "patterns": ["\\b(?:best|top|most\\s+popular|popular|highest\\s+selling)\\b", "\\bsabse\\s+(?:zyada|jyada|jaada)\\b.*\\bbik"],
+     "resolved_by": ["\\b(?:units?|quantity|pieces|revenue|money|amount|value|earn\\w*|orders?|invoices?|bills?|kamai)\\b", "[£₹$]"],
+     "not_if": ["\\b(?:customers?|buyers?|grahak)\\b"],
+     "question": "What should 'best' be measured by?",
+     "options": [
+       {"id": "units", "label": "Units sold", "constraint": "'Best' or 'top' means the most units sold (SUM of quantity).", "offline_add": "by units sold"},
+       {"id": "revenue", "label": "Money earned", "constraint": "'Best' or 'top' means the most revenue.", "offline_add": "by revenue"},
+       {"id": "orders", "label": "Number of orders", "constraint": "'Best' or 'top' means the most different invoices containing the product."}
+     ]},
+    {"id": "sales",
+     "patterns": ["\\b(?:sales|sale|selling|bikri|vyapara|vyapaara)\\b"],
+     "resolved_by": ["\\b(?:revenue|money|amount|value|earn\\w*|units?|quantity|pieces|kamai|rupees?|pounds?)\\b", "\\bhow\\s+many\\b", "[£₹$]"],
+     "not_if": ["\\b(?:best|top|popular|highest\\s+selling)\\b", "\\bsabse\\s+(?:zyada|jyada|jaada|kam)\\b", "\\b(?:not|slow|fast)[\\s-]+(?:selling|moving|sellers?)\\b", "\\b(?:customers?|returns?|returned)\\b"],
+     "question": "By 'sales', do you mean money or units?",
+     "options": [
+       {"id": "revenue", "label": "Money earned", "constraint": "'Sales' means revenue (money).", "offline_add": "by revenue"},
+       {"id": "units", "label": "Units sold", "constraint": "'Sales' means units sold (SUM of quantity).", "offline_add": "in units"}
+     ]},
+    {"id": "last_month",
+     "patterns": ["\\blast\\s+month\\b", "\\bpich+le\\s+mahine\\b", "\\bkaleda\\s+tingal\\w*"],
+     "resolved_by": ["\\b30\\s+days\\b", "\\bcalendar\\s+month\\b"],
+     "question": "Which 'last month' do you mean?",
+     "options": [
+       {"id": "calendar", "label": "The previous calendar month ({prev_month})", "constraint": "'Last month' means the previous calendar month, {prev_month}."},
+       {"id": "30days", "label": "The last 30 days of data ({last30})", "constraint": "'Last month' means the last 30 days of data, {last30}.", "offline_replace": "last 30 days"}
+     ]},
+    {"id": "recently",
+     "patterns": ["\\brecent(?:ly)?\\b", "\\blately\\b", "\\bhaal\\s+hi\\b"],
+     "resolved_by": ["\\b\\d+\\s+(?:days?|weeks?|months?)\\b"],
+     "question": "How far back should 'recently' go?",
+     "options": [
+       {"id": "30days", "label": "The last 30 days ({last30})", "constraint": "'Recently' means the last 30 days of data, {last30}.", "offline_replace": "in the last 30 days"},
+       {"id": "90days", "label": "The last 90 days ({last90})", "constraint": "'Recently' means the last 90 days of data, {last90}.", "offline_replace": "in the last 90 days"}
+     ]},
+    {"id": "slow_moving",
+     "patterns": ["\\bslow[\\s-]?(?:moving|sellers?|selling)\\b", "\\bnot\\s+selling\\b", "\\bdheere\\s+bik"],
+     "resolved_by": ["\\b(?:no\\s+sales|not\\s+sold|zero|fewer\\s+than|less\\s+than|under\\s+\\d+|bottom\\s+\\d+)\\b"],
+     "question": "What counts as 'slow-moving'?",
+     "options": [
+       {"id": "none", "label": "No sales at all in the last 90 days", "constraint": "'Slow-moving' means products with no sales in the last 90 days of data, {last90}.", "offline_add": "in the last 90 days"},
+       {"id": "under10", "label": "Fewer than 10 units in the last 90 days", "constraint": "'Slow-moving' means products with fewer than 10 units sold in {last90}, including products with none."},
+       {"id": "bottom10", "label": "The 10 lowest sellers in the last 90 days", "constraint": "'Slow-moving' means the 10 products with the fewest units among those sold in {last90}."}
+     ]},
+    {"id": "fast_moving",
+     "patterns": ["\\bfast[\\s-]?(?:moving|sellers?|selling)\\b"],
+     "resolved_by": ["\\b(?:top\\s+\\d+|more\\s+than\\s+\\d+|over\\s+\\d+)\\b"],
+     "question": "What counts as 'fast-moving'?",
+     "options": [
+       {"id": "units", "label": "Top 10 by units in the last 90 days", "constraint": "'Fast-moving' means the 10 products with the most units sold in {last90}.", "offline_add": "top 10 by units sold in the last 90 days"},
+       {"id": "days", "label": "Sold on the most days in the last 90 days", "constraint": "'Fast-moving' means the 10 products sold on the most different dates in {last90}."}
+     ]}
+  ]
+}

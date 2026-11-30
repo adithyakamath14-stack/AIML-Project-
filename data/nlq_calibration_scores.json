@@ -1,0 +1,1707 @@
+{
+ "gemini-3.5-flash-lite|3|How many units did we sell in March 2011?": [
+  {
+   "answerable": true,
+   "reason": "We can compute the units sold in March 2011 from the sales table using quantity and invoice_date.",
+   "tables": [
+    "sales"
+   ],
+   "columns": [
+    "sales.quantity",
+    "sales.invoice_date"
+   ],
+   "ambiguous_terms": []
+  },
+  {
+   "answerable": true,
+   "reason": "The question asks for the total units sold in a specific month, which can be found in the sales table.",
+   "tables": [
+    "sales"
+   ],
+   "columns": [
+    "sales.quantity",
+    "sales.invoice_date"
+   ],
+   "ambiguous_terms": []
+  },
+  {
+   "answerable": true,
+   "reason": "We can find the total units sold in March 2011 by summing the quantity column from the sales table for that month.",
+   "tables": [
+    "sales"
+   ],
+   "columns": [
+    "sales.quantity",
+    "sales.invoice_date"
+   ],
+   "ambiguous_terms": []
+  }
+ ],
+ "gemini-3.5-flash-lite|3|What was the revenue in the second week of June 2011?": [
+  {
+   "answerable": true,
+   "reason": "The database has sales_revenue table with revenue and invoice_date columns.",
+   "tables": [
+    "sales_revenue"
+   ],
+   "columns": [
+    "sales_revenue.revenue",
+    "sales_revenue.invoice_date"
+   ],
+   "ambiguous_terms": []
+  },
+  {
+   "answerable": true,
+   "reason": "The sales_revenue table contains revenue and invoice_date required to calculate weekly revenue.",
+   "tables": [
+    "sales_revenue"
+   ],
+   "columns": [
+    "sales_revenue.revenue",
+    "sales_revenue.invoice_date"
+   ],
+   "ambiguous_terms": []
+  },
+  {
+   "answerable": true,
+   "reason": "The sales_revenue table contains the necessary revenue and date columns to calculate the weekly revenue.",
+   "tables": [
+    "sales_revenue"
+   ],
+   "columns": [
+    "sales_revenue.revenue",
+    "sales_revenue.invoice_date"
+   ],
+   "ambiguous_terms": []
+  }
+ ],
+ "gemini-3.5-flash-lite|3|Which country bought the most units in 2010?": [
+  {
+   "answerable": true,
+   "reason": "We can find the country that bought the most units in 2010 by grouping sales by country and summing the quantity.",
+   "tables": [
+    "sales"
+   ],
+   "columns": [
+    "sales.country",
+    "sales.quantity",
+    "sales.invoice_date"
+   ],
+   "ambiguous_terms": [
+    {
+     "term": "bought",
+     "meanings": [
+      "units bought",
+      "money spent"
+     ]
+    }
+   ]
+  },
+  {
+   "answerable": true,
+   "reason": "The question asks for the country with the most units sold in 2010, which can be found using the sales table.",
+   "tables": [
+    "sales"
+   ],
+   "columns": [
+    "sales.country",
+    "sales.quantity",
+    "sales.invoice_date"
+   ],
+   "ambiguous_terms": []
+  },
+  {
+   "answerable": true,
+   "reason": "The question requires finding the country with the highest total quantity sold in the year 2010.",
+   "tables": [
+    "sales"
+   ],
+   "columns": [
+    "sales.country",
+    "sales.quantity",
+    "sales.invoice_date"
+   ],
+   "ambiguous_terms": []
+  }
+ ],
+ "gemini-3.5-flash-lite|3|How many invoices were raised in August 2011?": [
+  {
+   "answerable": true,
+   "reason": "The question asks for the number of invoices raised in a specific month, which can be answered using the sales table.",
+   "tables": [
+    "sales"
+   ],
+   "columns": [
+    "sales.invoice",
+    "sales.invoice_date"
+   ],
+   "ambiguous_terms": []
+  },
+  {
+   "answerable": true,
+   "reason": "The question asks for the number of invoices raised in August 2011, which can be answered using the sales table.",
+   "tables": [
+    "sales"
+   ],
+   "columns": [
+    "sales.invoice",
+    "sales.invoice_date"
+   ],
+   "ambiguous_terms": []
+  },
+  {
+   "answerable": true,
+   "reason": "The question asks for the number of invoices raised in August 2011, which can be answered using the sales table.",
+   "tables": [
+    "sales"
+   ],
+   "columns": [
+    "sales.invoice",
+    "sales.invoice_date"
+   ],
+   "ambiguous_terms": []
+  }
+ ],
+ "gemini-3.5-flash-lite|3|List the 3 products with the highest revenue in Germany.": [
+  {
+   "answerable": true,
+   "reason": "The question can be answered using the products and sales_revenue tables by filtering for Germany and grouping by product.",
+   "tables": [
+    "products",
+    "sales_revenue"
+   ],
+   "columns": [
+    "products.stock_code",
+    "products.description",
+    "sales_revenue.stock_code",
+    "sales_revenue.revenue",
+    "sales_revenue.country"
+   ],
+   "ambiguous_terms": []
+  },
+  {
+   "answerable": true,
+   "reason": "The question asks for top 3 products by revenue in Germany, which can be answered using products and sales_revenue tables.",
+   "tables": [
+    "products",
+    "sales_revenue"
+   ],
+   "columns": [
+    "products.stock_code",
+    "products.description",
+    "sales_revenue.stock_code",
+    "sales_revenue.country",
+    "sales_revenue.revenue"
+   ],
+   "ambiguous_terms": []
+  },
+  {
+   "answerable": true,
+   "reason": "The question asks for the top 3 products by revenue in Germany, which can be answered using the products and sales_revenue tables.",
+   "tables": [
+    "products",
+    "sales_revenue"
+   ],
+   "columns": [
+    "products.stock_code",
+    "products.description",
+    "sales_revenue.stock_code",
+    "sales_revenue.revenue",
+    "sales_revenue.country"
+   ],
+   "ambiguous_terms": [
+    {
+     "term": "highest revenue",
+     "meanings": [
+      "highest total money generated",
+      "highest total unit quantity sold"
+     ]
+    }
+   ]
+  }
+ ],
+ "gemini-3.5-flash-lite|3|What is the average unit price of items sold in May 2011?": [
+  {
+   "answerable": true,
+   "reason": "The question asks for the average unit price of items sold in a specific month, which can be computed from sales_revenue.",
+   "tables": [
+    "sales_revenue"
+   ],
+   "columns": [
+    "sales_revenue.unit_price",
+    "sales_revenue.invoice_date"
+   ],
+   "ambiguous_terms": []
+  },
+  {
+   "answerable": true,
+   "reason": "The question asks for the average unit price of items sold in a specific month, which can be answered using the unit price and date from the sales table.",
+   "tables": [
+    "sales"
+   ],
+   "columns": [
+    "sales.unit_price",
+    "sales.invoice_date"
+   ],
+   "ambiguous_terms": []
+  },
+  {
+   "answerable": true,
+   "reason": "The average unit price of items sold in May 2011 can be computed from the sales table using unit_price and invoice_date.",
+   "tables": [
+    "sales"
+   ],
+   "columns": [
+    "sales.unit_price",
+    "sales.invoice_date"
+   ],
+   "ambiguous_terms": []
+  }
+ ],
+ "gemini-3.5-flash-lite|3|How many different customers bought something in September 2011?": [
+  {
+   "answerable": true,
+   "reason": "We can find the number of unique customers who bought items in September 2011 by querying the sales table.",
+   "tables": [
+    "sales"
+   ],
+   "columns": [
+    "sales.customer_id",
+    "sales.invoice_date"
+   ],
+   "ambiguous_terms": []
+  },
+  {
+   "answerable": true,
+   "reason": "The question asks for the number of distinct customers who purchased items in September 2011, which can be answered using the sales table.",
+   "tables": [
+    "sales"
+   ],
+   "columns": [
+    "sales.customer_id",
+    "sales.invoice_date"
+   ],
+   "ambiguous_terms": []
+  },
+  {
+   "answerable": true,
+   "reason": "We can count the distinct customers who made purchases in September 2011 using the sales table.",
+   "tables": [
+    "sales"
+   ],
+   "columns": [
+    "sales.customer_id",
+    "sales.invoice_date"
+   ],
+   "ambiguous_terms": []
+  }
+ ],
+ "gemini-3.5-flash-lite|3|Show revenue for each month of 2010.": [
+  {
+   "answerable": true,
+   "reason": "The database contains sales revenue and invoice dates to calculate monthly revenue for 2010.",
+   "tables": [
+    "sales_revenue"
+   ],
+   "columns": [
+    "sales_revenue.revenue",
+    "sales_revenue.invoice_date"
+   ],
+   "ambiguous_terms": []
+  },
+  {
+   "answerable": true,
+   "reason": "The database contains sales revenue and invoice dates to calculate monthly revenue for 2010.",
+   "tables": [
+    "sales_revenue"
+   ],
+   "columns": [
+    "sales_revenue.revenue",
+    "sales_revenue.invoice_date"
+   ],
+   "ambiguous_terms": []
+  },
+  {
+   "answerable": true,
+   "reason": "Monthly revenue for the year 2010 can be calculated using sales_revenue table by filtering the invoice_date for the year 2010.",
+   "tables": [
+    "sales_revenue"
+   ],
+   "columns": [
+    "sales_revenue.invoice_date",
+    "sales_revenue.revenue"
+   ],
+   "ambiguous_terms": []
+  }
+ ],
+ "gemini-3.5-flash-lite|3|How much money did France bring in during 2011?": [
+  {
+   "answerable": true,
+   "reason": "The question asks for total money from France in 2011, which can be queried from sales_revenue using revenue, country, and invoice_date.",
+   "tables": [
+    "sales_revenue"
+   ],
+   "columns": [
+    "sales_revenue.revenue",
+    "sales_revenue.country",
+    "sales_revenue.invoice_date"
+   ],
+   "ambiguous_terms": []
+  },
+  {
+   "answerable": true,
+   "reason": "The question asks for total money from France in 2011, which can be queried from sales_revenue using country and revenue.",
+   "tables": [
+    "sales_revenue"
+   ],
+   "columns": [
+    "sales_revenue.revenue",
+    "sales_revenue.country",
+    "sales_revenue.invoice_date"
+   ],
+   "ambiguous_terms": []
+  },
+  {
+   "answerable": true,
+   "reason": "The sales_revenue table contains country and revenue information for calculating yearly earnings.",
+   "tables": [
+    "sales_revenue"
+   ],
+   "columns": [
+    "sales_revenue.country",
+    "sales_revenue.revenue",
+    "sales_revenue.invoice_date"
+   ],
+   "ambiguous_terms": []
+  }
+ ],
+ "gemini-3.5-flash-lite|3|How many return invoices were there in October 2010?": [
+  {
+   "answerable": true,
+   "reason": "The question asks for the count of return invoices in October 2010, which can be answered using the returns table.",
+   "tables": [
+    "returns"
+   ],
+   "columns": [
+    "returns.invoice",
+    "returns.invoice_date"
+   ],
+   "ambiguous_terms": []
+  },
+  {
+   "answerable": true,
+   "reason": "The question asks for the number of return invoices in a specific month, which can be answered using the returns table.",
+   "tables": [
+    "returns"
+   ],
+   "columns": [
+    "returns.invoice",
+    "returns.invoice_date"
+   ],
+   "ambiguous_terms": []
+  },
+  {
+   "answerable": true,
+   "reason": "The returns table contains invoice dates and invoice numbers needed to count return invoices in October 2010.",
+   "tables": [
+    "returns"
+   ],
+   "columns": [
+    "returns.invoice",
+    "returns.invoice_date"
+   ],
+   "ambiguous_terms": []
+  }
+ ],
+ "gemini-3.5-flash-lite|3|What quantity of REGENCY CAKESTAND 3 TIER was sold in July 2011?": [
+  {
+   "answerable": true,
+   "reason": "The question asks for the total quantity of a specific product sold in a given month, which can be answered using the sales and products tables.",
+   "tables": [
+    "sales",
+    "products"
+   ],
+   "columns": [
+    "sales.quantity",
+    "sales.invoice_date",
+    "sales.stock_code",
+    "products.stock_code",
+    "products.description"
+   ],
+   "ambiguous_terms": []
+  },
+  {
+   "answerable": true,
+   "reason": "We can find the quantity sold of REGENCY CAKESTAND 3 TIER in July 2011 by querying products and sales tables.",
+   "tables": [
+    "products",
+    "sales"
+   ],
+   "columns": [
+    "products.description",
+    "products.stock_code",
+    "sales.stock_code",
+    "sales.quantity",
+    "sales.invoice_date"
+   ],
+   "ambiguous_terms": []
+  },
+  {
+   "answerable": true,
+   "reason": "The database contains sales quantities and product descriptions needed to compute the total quantity sold for a specific product in a given month.",
+   "tables": [
+    "products",
+    "sales"
+   ],
+   "columns": [
+    "products.description",
+    "products.stock_code",
+    "sales.stock_code",
+    "sales.quantity",
+    "sales.invoice_date"
+   ],
+   "ambiguous_terms": []
+  }
+ ],
+ "gemini-3.5-flash-lite|3|Which customer placed the highest number of orders in 2010?": [
+  {
+   "answerable": true,
+   "reason": "The question asks for the customer with the highest number of orders in 2010, which can be answered using customer_id and invoice from the sales table.",
+   "tables": [
+    "sales"
+   ],
+   "columns": [
+    "sales.customer_id",
+    "sales.invoice",
+    "sales.invoice_date"
+   ],
+   "ambiguous_terms": []
+  },
+  {
+   "answerable": true,
+   "reason": "We can find the customer with the highest number of orders in 2010 by counting distinct invoices per customer in the sales table.",
+   "tables": [
+    "sales"
+   ],
+   "columns": [
+    "sales.customer_id",
+    "sales.invoice",
+    "sales.invoice_date"
+   ],
+   "ambiguous_terms": []
+  },
+  {
+   "answerable": true,
+   "reason": "The question can be answered by counting distinct invoices per customer from the sales table for the year 2010.",
+   "tables": [
+    "sales"
+   ],
+   "columns": [
+    "sales.customer_id",
+    "sales.invoice",
+    "sales.invoice_date"
+   ],
+   "ambiguous_terms": []
+  }
+ ],
+ "gemini-3.5-flash-lite|3|On which date did we earn the most revenue in November 2011?": [
+  {
+   "answerable": true,
+   "reason": "The question asks for the date with the highest revenue in November 2011, which can be answered using the sales_revenue table.",
+   "tables": [
+    "sales_revenue"
+   ],
+   "columns": [
+    "sales_revenue.invoice_date",
+    "sales_revenue.revenue"
+   ],
+   "ambiguous_terms": []
+  },
+  {
+   "answerable": true,
+   "reason": "The question asks for the date with the highest revenue in November 2011, which can be answered using the sales_revenue table.",
+   "tables": [
+    "sales_revenue"
+   ],
+   "columns": [
+    "sales_revenue.invoice_date",
+    "sales_revenue.revenue"
+   ],
+   "ambiguous_terms": []
+  },
+  {
+   "answerable": true,
+   "reason": "The question asks for the date with the highest revenue in November 2011, which can be answered using the sales_revenue table.",
+   "tables": [
+    "sales_revenue"
+   ],
+   "columns": [
+    "sales_revenue.invoice_date",
+    "sales_revenue.revenue"
+   ],
+   "ambiguous_terms": []
+  }
+ ],
+ "gemini-3.5-flash-lite|3|How many units were returned from Spain?": [
+  {
+   "answerable": true,
+   "reason": "The question asks for returned units from a specific country, which can be found in the returns table.",
+   "tables": [
+    "returns"
+   ],
+   "columns": [
+    "returns.quantity",
+    "returns.country"
+   ],
+   "ambiguous_terms": []
+  },
+  {
+   "answerable": true,
+   "reason": "The question asks for the number of units returned from Spain, which is available in the returns table.",
+   "tables": [
+    "returns"
+   ],
+   "columns": [
+    "returns.quantity",
+    "returns.country"
+   ],
+   "ambiguous_terms": []
+  },
+  {
+   "answerable": true,
+   "reason": "The question asks for the number of units returned from Spain, which can be found in the returns table using quantity and country.",
+   "tables": [
+    "returns"
+   ],
+   "columns": [
+    "returns.quantity",
+    "returns.country"
+   ],
+   "ambiguous_terms": []
+  }
+ ],
+ "gemini-3.5-flash-lite|3|What is the highest price at which JUMBO BAG RED RETROSPOT was sold?": [
+  {
+   "answerable": true,
+   "reason": "The question can be answered by finding the maximum unit price from sales and products for the specified product name.",
+   "tables": [
+    "products",
+    "sales"
+   ],
+   "columns": [
+    "products.description",
+    "products.stock_code",
+    "sales.stock_code",
+    "sales.unit_price"
+   ],
+   "ambiguous_terms": []
+  },
+  {
+   "answerable": true,
+   "reason": "The question can be answered by finding the maximum unit price from the sales and products tables for the specified item.",
+   "tables": [
+    "sales",
+    "products"
+   ],
+   "columns": [
+    "sales.unit_price",
+    "sales.stock_code",
+    "products.stock_code",
+    "products.description"
+   ],
+   "ambiguous_terms": []
+  },
+  {
+   "answerable": true,
+   "reason": "The question asks for the maximum unit price of a specific product which can be queried from products and sales_revenue tables.",
+   "tables": [
+    "products",
+    "sales_revenue"
+   ],
+   "columns": [
+    "products.description",
+    "products.stock_code",
+    "sales_revenue.stock_code",
+    "sales_revenue.unit_price"
+   ],
+   "ambiguous_terms": []
+  }
+ ],
+ "gemini-3.5-flash-lite|3|List the countries that bought anything in December 2009.": [
+  {
+   "answerable": true,
+   "reason": "The sales table contains the country and invoice date needed to list countries that made purchases in December 2009.",
+   "tables": [
+    "sales"
+   ],
+   "columns": [
+    "sales.country",
+    "sales.invoice_date"
+   ],
+   "ambiguous_terms": []
+  },
+  {
+   "answerable": true,
+   "reason": "The question asks for countries that made purchases in December 2009, which can be found in the sales table.",
+   "tables": [
+    "sales"
+   ],
+   "columns": [
+    "sales.country",
+    "sales.invoice_date"
+   ],
+   "ambiguous_terms": []
+  },
+  {
+   "answerable": true,
+   "reason": "The sales table contains country and invoice_date to find countries that bought items in December 2009.",
+   "tables": [
+    "sales"
+   ],
+   "columns": [
+    "sales.country",
+    "sales.invoice_date"
+   ],
+   "ambiguous_terms": []
+  }
+ ],
+ "gemini-3.5-flash-lite|3|How many distinct products were sold on 5 December 2011?": [
+  {
+   "answerable": true,
+   "reason": "The question asks for the count of distinct products sold on a specific date, which can be found in the sales table.",
+   "tables": [
+    "sales"
+   ],
+   "columns": [
+    "sales.stock_code",
+    "sales.invoice_date"
+   ],
+   "ambiguous_terms": []
+  },
+  {
+   "answerable": true,
+   "reason": "The question asks for the count of distinct products sold on a specific date, which can be answered using the sales table.",
+   "tables": [
+    "sales"
+   ],
+   "columns": [
+    "sales.stock_code",
+    "sales.invoice_date"
+   ],
+   "ambiguous_terms": []
+  },
+  {
+   "answerable": true,
+   "reason": "The question asks for the count of distinct products sold on a specific date, which can be queried from the sales table using invoice_date and stock_code.",
+   "tables": [
+    "sales"
+   ],
+   "columns": [
+    "sales.stock_code",
+    "sales.invoice_date"
+   ],
+   "ambiguous_terms": []
+  }
+ ],
+ "gemini-3.5-flash-lite|3|What was the total value of returns in January 2011?": [
+  {
+   "answerable": true,
+   "reason": "The database contains a returns table with quantity, unit_price, and invoice_date to calculate the total value of returns.",
+   "tables": [
+    "returns"
+   ],
+   "columns": [
+    "returns.quantity",
+    "returns.unit_price",
+    "returns.invoice_date"
+   ],
+   "ambiguous_terms": []
+  },
+  {
+   "answerable": true,
+   "reason": "The database contains a returns table with quantity, unit_price, and invoice_date to calculate the total value of returns for January 2011.",
+   "tables": [
+    "returns"
+   ],
+   "columns": [
+    "returns.quantity",
+    "returns.unit_price",
+    "returns.invoice_date"
+   ],
+   "ambiguous_terms": [
+    {
+     "term": "value",
+     "meanings": [
+      "total money amount",
+      "total units returned"
+     ]
+    }
+   ]
+  },
+  {
+   "answerable": true,
+   "reason": "The database contains a returns table with quantity, unit_price, and invoice_date to calculate the total value of returns for January 2011.",
+   "tables": [
+    "returns"
+   ],
+   "columns": [
+    "returns.quantity",
+    "returns.unit_price",
+    "returns.invoice_date"
+   ],
+   "ambiguous_terms": []
+  }
+ ],
+ "gemini-3.5-flash-lite|3|Which 5 customers spent the most money in the United Kingdom in 2011?": [
+  {
+   "answerable": true,
+   "reason": "We need customer spending data for the year 2011 in the United Kingdom, which is present in sales_revenue.",
+   "tables": [
+    "sales_revenue"
+   ],
+   "columns": [
+    "sales_revenue.customer_id",
+    "sales_revenue.revenue",
+    "sales_revenue.country",
+    "sales_revenue.invoice_date"
+   ],
+   "ambiguous_terms": []
+  },
+  {
+   "answerable": true,
+   "reason": "We can find the top 5 customers by revenue in the United Kingdom for 2011 using the sales_revenue table.",
+   "tables": [
+    "sales_revenue"
+   ],
+   "columns": [
+    "sales_revenue.customer_id",
+    "sales_revenue.revenue",
+    "sales_revenue.country",
+    "sales_revenue.invoice_date"
+   ],
+   "ambiguous_terms": []
+  },
+  {
+   "answerable": true,
+   "reason": "The question asks for top 5 customers by revenue in the United Kingdom for the year 2011.",
+   "tables": [
+    "sales_revenue"
+   ],
+   "columns": [
+    "sales_revenue.customer_id",
+    "sales_revenue.revenue",
+    "sales_revenue.country",
+    "sales_revenue.invoice_date"
+   ],
+   "ambiguous_terms": [
+    {
+     "term": "spent",
+     "meanings": [
+      "total revenue generated from purchases",
+      "total quantity of items bought"
+     ]
+    }
+   ]
+  }
+ ],
+ "gemini-3.5-flash-lite|3|How many units of products containing the word MUG were sold in April 2011?": [
+  {
+   "answerable": true,
+   "reason": "The question asks for the total units of products with MUG in their description sold in April 2011.",
+   "tables": [
+    "products",
+    "sales"
+   ],
+   "columns": [
+    "products.stock_code",
+    "products.description",
+    "sales.stock_code",
+    "sales.quantity",
+    "sales.invoice_date"
+   ],
+   "ambiguous_terms": []
+  },
+  {
+   "answerable": true,
+   "reason": "The question asks for the total units of products with MUG in their description sold in April 2011.",
+   "tables": [
+    "sales",
+    "products"
+   ],
+   "columns": [
+    "sales.quantity",
+    "sales.invoice_date",
+    "sales.stock_code",
+    "products.stock_code",
+    "products.description"
+   ],
+   "ambiguous_terms": []
+  },
+  {
+   "answerable": true,
+   "reason": "The question asks for the total units of MUG products sold in April 2011, which can be answered using sales and products tables.",
+   "tables": [
+    "sales",
+    "products"
+   ],
+   "columns": [
+    "sales.quantity",
+    "sales.invoice_date",
+    "sales.stock_code",
+    "products.stock_code",
+    "products.description"
+   ],
+   "ambiguous_terms": []
+  }
+ ],
+ "gemini-3.5-flash-lite|3|Which 10 products were returned in the largest quantity in 2011?": [
+  {
+   "answerable": true,
+   "reason": "The question asks for the top 10 products by returned quantity in the year 2011, which can be found using the returns and products tables.",
+   "tables": [
+    "returns",
+    "products"
+   ],
+   "columns": [
+    "returns.stock_code",
+    "returns.quantity",
+    "returns.invoice_date",
+    "products.stock_code",
+    "products.description"
+   ],
+   "ambiguous_terms": []
+  },
+  {
+   "answerable": true,
+   "reason": "The question asks for the top 10 products by returned quantity in 2011, which can be answered using the returns and products tables.",
+   "tables": [
+    "returns",
+    "products"
+   ],
+   "columns": [
+    "returns.stock_code",
+    "returns.quantity",
+    "returns.invoice_date",
+    "products.description"
+   ],
+   "ambiguous_terms": []
+  },
+  {
+   "answerable": true,
+   "reason": "The question asks for the top 10 products by returned quantity in the year 2011, which can be answered using the returns and products tables.",
+   "tables": [
+    "returns",
+    "products"
+   ],
+   "columns": [
+    "returns.stock_code",
+    "returns.quantity",
+    "returns.invoice_date",
+    "products.description"
+   ],
+   "ambiguous_terms": []
+  }
+ ],
+ "gemini-3.5-flash-lite|3|What is the average revenue per invoice in February 2011?": [
+  {
+   "answerable": true,
+   "reason": "The database has sales revenue and invoice data to calculate the average revenue per invoice for a specific month.",
+   "tables": [
+    "sales_revenue"
+   ],
+   "columns": [
+    "sales_revenue.invoice",
+    "sales_revenue.invoice_date",
+    "sales_revenue.revenue"
+   ],
+   "ambiguous_terms": []
+  },
+  {
+   "answerable": true,
+   "reason": "The database has sales_revenue with invoice and revenue columns, and invoice_date for filtering February 2011.",
+   "tables": [
+    "sales_revenue"
+   ],
+   "columns": [
+    "sales_revenue.invoice",
+    "sales_revenue.revenue",
+    "sales_revenue.invoice_date"
+   ],
+   "ambiguous_terms": []
+  },
+  {
+   "answerable": true,
+   "reason": "The database contains sales revenue and invoice dates, allowing calculation of average revenue per invoice for a specific month.",
+   "tables": [
+    "sales_revenue"
+   ],
+   "columns": [
+    "sales_revenue.invoice",
+    "sales_revenue.invoice_date",
+    "sales_revenue.revenue"
+   ],
+   "ambiguous_terms": []
+  }
+ ],
+ "gemini-3.5-flash-lite|3|Which product was returned most often by number of return invoices?": [
+  {
+   "answerable": true,
+   "reason": "The question asks for the product returned on the most distinct return invoices, which requires information from the returns and products tables.",
+   "tables": [
+    "returns",
+    "products"
+   ],
+   "columns": [
+    "returns.invoice",
+    "returns.stock_code",
+    "products.stock_code",
+    "products.description"
+   ],
+   "ambiguous_terms": []
+  },
+  {
+   "answerable": true,
+   "reason": "The question asks for the product returned on the highest number of unique return invoices, which can be answered using the returns and products tables.",
+   "tables": [
+    "returns",
+    "products"
+   ],
+   "columns": [
+    "returns.stock_code",
+    "returns.invoice",
+    "products.description"
+   ],
+   "ambiguous_terms": []
+  },
+  {
+   "answerable": true,
+   "reason": "The question asks for the product returned on the highest number of unique return invoices, which can be found in the returns and products tables.",
+   "tables": [
+    "returns",
+    "products"
+   ],
+   "columns": [
+    "returns.invoice",
+    "returns.stock_code",
+    "products.description"
+   ],
+   "ambiguous_terms": []
+  }
+ ],
+ "gemini-3.5-flash-lite|3|How much revenue came from sales where the customer is unknown in 2011?": [
+  {
+   "answerable": true,
+   "reason": "The question asks for the total revenue from sales in 2011 where the customer identifier is empty or unknown.",
+   "tables": [
+    "sales_revenue"
+   ],
+   "columns": [
+    "sales_revenue.revenue",
+    "sales_revenue.invoice_date",
+    "sales_revenue.customer_id"
+   ],
+   "ambiguous_terms": []
+  },
+  {
+   "answerable": true,
+   "reason": "The question asks for the total revenue from sales in 2011 where the customer identifier is unknown.",
+   "tables": [
+    "sales_revenue"
+   ],
+   "columns": [
+    "sales_revenue.revenue",
+    "sales_revenue.invoice_date",
+    "sales_revenue.customer_id"
+   ],
+   "ambiguous_terms": []
+  },
+  {
+   "answerable": true,
+   "reason": "The question asks for the total revenue from sales with an unknown customer in the year 2011.",
+   "tables": [
+    "sales_revenue"
+   ],
+   "columns": [
+    "sales_revenue.revenue",
+    "sales_revenue.customer_id",
+    "sales_revenue.invoice_date"
+   ],
+   "ambiguous_terms": []
+  }
+ ],
+ "gemini-3.5-flash-lite|3|Show the number of units sold per country in October 2011.": [
+  {
+   "answerable": true,
+   "reason": "The question asks for the total quantity of units sold per country in a specific month, which can be calculated using the sales table.",
+   "tables": [
+    "sales"
+   ],
+   "columns": [
+    "sales.country",
+    "sales.quantity",
+    "sales.invoice_date"
+   ],
+   "ambiguous_terms": []
+  },
+  {
+   "answerable": true,
+   "reason": "The question asks for the total units sold per country in October 2011, which can be answered using the quantity and country columns in the sales table.",
+   "tables": [
+    "sales"
+   ],
+   "columns": [
+    "sales.country",
+    "sales.quantity",
+    "sales.invoice_date"
+   ],
+   "ambiguous_terms": [
+    {
+     "term": "sold",
+     "meanings": [
+      "units sold (quantity)",
+      "sales revenue (money)"
+     ]
+    }
+   ]
+  },
+  {
+   "answerable": true,
+   "reason": "The question asks for the total units sold per country in a specific month, which can be queried from the sales table using quantity and country with a date filter.",
+   "tables": [
+    "sales"
+   ],
+   "columns": [
+    "sales.country",
+    "sales.quantity",
+    "sales.invoice_date"
+   ],
+   "ambiguous_terms": [
+    {
+     "term": "sold",
+     "meanings": [
+      "units sold",
+      "revenue from sales"
+     ]
+    }
+   ]
+  }
+ ],
+ "gemini-3.5-flash-lite|3|When was PARTY BUNTING last sold?": [
+  {
+   "answerable": true,
+   "reason": "We can find the last sale date of PARTY BUNTING by querying sales_revenue and products.",
+   "tables": [
+    "sales_revenue",
+    "products"
+   ],
+   "columns": [
+    "sales_revenue.invoice_date",
+    "sales_revenue.stock_code",
+    "products.stock_code",
+    "products.description"
+   ],
+   "ambiguous_terms": []
+  },
+  {
+   "answerable": true,
+   "reason": "The question asks for the last sold date of a specific product name, which can be answered using the sales and products tables.",
+   "tables": [
+    "products",
+    "sales"
+   ],
+   "columns": [
+    "products.description",
+    "products.stock_code",
+    "sales.stock_code",
+    "sales.invoice_date"
+   ],
+   "ambiguous_terms": []
+  },
+  {
+   "answerable": true,
+   "reason": "The question asks for the last date PARTY Bunting was sold, which requires products and sales tables.",
+   "tables": [
+    "products",
+    "sales"
+   ],
+   "columns": [
+    "products.description",
+    "products.stock_code",
+    "sales.stock_code",
+    "sales.invoice_date"
+   ],
+   "ambiguous_terms": []
+  }
+ ],
+ "gemini-3.5-flash-lite|3|How many returns did customer 12346 make, in units?": [
+  {
+   "answerable": true,
+   "reason": "The question asks for the total quantity of units returned by a specific customer, which is directly available in the returns table.",
+   "tables": [
+    "returns"
+   ],
+   "columns": [
+    "returns.customer_id",
+    "returns.quantity"
+   ],
+   "ambiguous_terms": []
+  },
+  {
+   "answerable": true,
+   "reason": "The question asks for the total units of returns made by a specific customer, which can be answered using the quantity and customer_id columns in the returns table.",
+   "tables": [
+    "returns"
+   ],
+   "columns": [
+    "returns.customer_id",
+    "returns.quantity"
+   ],
+   "ambiguous_terms": []
+  },
+  {
+   "answerable": true,
+   "reason": "The question asks for the total returned units for a specific customer, which can be found in the returns table.",
+   "tables": [
+    "returns"
+   ],
+   "columns": [
+    "returns.customer_id",
+    "returns.quantity"
+   ],
+   "ambiguous_terms": []
+  }
+ ],
+ "gemini-3.5-flash-lite|3|Which month of 2011 had the fewest units sold?": [
+  {
+   "answerable": true,
+   "reason": "The question asks for the month in 2011 with the fewest units sold, which can be answered using the sales table quantity and invoice_date.",
+   "tables": [
+    "sales"
+   ],
+   "columns": [
+    "sales.quantity",
+    "sales.invoice_date"
+   ],
+   "ambiguous_terms": []
+  },
+  {
+   "answerable": true,
+   "reason": "The question can be answered using the sales table to group by month in 2011 and sum the quantity of units sold.",
+   "tables": [
+    "sales"
+   ],
+   "columns": [
+    "sales.quantity",
+    "sales.invoice_date"
+   ],
+   "ambiguous_terms": []
+  },
+  {
+   "answerable": true,
+   "reason": "The question can be answered using the quantity and invoice_date columns in the sales table.",
+   "tables": [
+    "sales"
+   ],
+   "columns": [
+    "sales.quantity",
+    "sales.invoice_date"
+   ],
+   "ambiguous_terms": []
+  }
+ ],
+ "gemini-3.5-flash-lite|3|November 2011 mein kitne piece bike?": [
+  {
+   "answerable": true,
+   "reason": "The question asks for total pieces sold in November 2011, which can be answered using the sales table quantity column.",
+   "tables": [
+    "sales"
+   ],
+   "columns": [
+    "sales.quantity",
+    "sales.invoice_date"
+   ],
+   "ambiguous_terms": []
+  },
+  {
+   "answerable": true,
+   "reason": "The question asks for the total units of products sold in November 2011.",
+   "tables": [
+    "sales"
+   ],
+   "columns": [
+    "sales.quantity",
+    "sales.invoice_date"
+   ],
+   "ambiguous_terms": []
+  },
+  {
+   "answerable": true,
+   "reason": "The question asks for total units sold in November 2011, which can be answered using the sales table quantity column and invoice_date column.",
+   "tables": [
+    "sales"
+   ],
+   "columns": [
+    "sales.quantity",
+    "sales.invoice_date"
+   ],
+   "ambiguous_terms": []
+  }
+ ],
+ "gemini-3.5-flash-lite|3|2010 mein sabse zyada revenue kis desh se aaya?": [
+  {
+   "answerable": true,
+   "reason": "The question asks for the country with the highest revenue in the year 2010, which can be answered using the sales_revenue table.",
+   "tables": [
+    "sales_revenue"
+   ],
+   "columns": [
+    "sales_revenue.country",
+    "sales_revenue.revenue",
+    "sales_revenue.invoice_date"
+   ],
+   "ambiguous_terms": []
+  },
+  {
+   "answerable": true,
+   "reason": "We can find the country with the highest revenue in 2010 by querying the sales_revenue table.",
+   "tables": [
+    "sales_revenue"
+   ],
+   "columns": [
+    "sales_revenue.country",
+    "sales_revenue.revenue",
+    "sales_revenue.invoice_date"
+   ],
+   "ambiguous_terms": []
+  },
+  {
+   "answerable": true,
+   "reason": "The question asks for the country that generated the highest revenue in the year 2010, which can be answered using the sales_revenue table.",
+   "tables": [
+    "sales_revenue"
+   ],
+   "columns": [
+    "sales_revenue.country",
+    "sales_revenue.revenue",
+    "sales_revenue.invoice_date"
+   ],
+   "ambiguous_terms": []
+  }
+ ],
+ "gemini-3.5-flash-lite|3|August 2011 mein kitne bill bane?": [
+  {
+   "answerable": true,
+   "reason": "The question asks for the total number of bills (invoices) in August 2011, which requires counting distinct invoices from the sales table filtered by invoice_date.",
+   "tables": [
+    "sales"
+   ],
+   "columns": [
+    "sales.invoice",
+    "sales.invoice_date"
+   ],
+   "ambiguous_terms": []
+  },
+  {
+   "answerable": true,
+   "reason": "The question asks for the total number of bills (invoices) created in August 2011, which can be answered using the sales table.",
+   "tables": [
+    "sales"
+   ],
+   "columns": [
+    "sales.invoice",
+    "sales.invoice_date"
+   ],
+   "ambiguous_terms": []
+  },
+  {
+   "answerable": true,
+   "reason": "The question asks for the number of bills (invoices) in August 2011, which can be queried from the sales table using invoice_date.",
+   "tables": [
+    "sales"
+   ],
+   "columns": [
+    "sales.invoice",
+    "sales.invoice_date"
+   ],
+   "ambiguous_terms": []
+  }
+ ],
+ "gemini-3.5-flash-lite|3|Germany se kitna maal wapas aaya 2011 mein?": [
+  {
+   "answerable": true,
+   "reason": "The question asks for the total quantity of items returned from Germany in the year 2011.",
+   "tables": [
+    "returns"
+   ],
+   "columns": [
+    "returns.quantity",
+    "returns.invoice_date",
+    "returns.country"
+   ],
+   "ambiguous_terms": []
+  },
+  {
+   "answerable": true,
+   "reason": "The question asks for the total quantity of items returned from Germany in the year 2011.",
+   "tables": [
+    "returns"
+   ],
+   "columns": [
+    "returns.quantity",
+    "returns.country",
+    "returns.invoice_date"
+   ],
+   "ambiguous_terms": []
+  },
+  {
+   "answerable": true,
+   "reason": "The question asks for the total quantity of items returned from Germany in the year 2011, which can be queried from the returns table.",
+   "tables": [
+    "returns"
+   ],
+   "columns": [
+    "returns.quantity",
+    "returns.country",
+    "returns.invoice_date"
+   ],
+   "ambiguous_terms": []
+  }
+ ],
+ "gemini-3.5-flash-lite|3|Kis customer ne 2011 mein sabse zyada paise kharch kiye?": [
+  {
+   "answerable": true,
+   "reason": "The question asks which customer spent the most money in 2011, which can be answered using customer_id and revenue from the sales_revenue table.",
+   "tables": [
+    "sales_revenue"
+   ],
+   "columns": [
+    "sales_revenue.customer_id",
+    "sales_revenue.invoice_date",
+    "sales_revenue.revenue"
+   ],
+   "ambiguous_terms": []
+  },
+  {
+   "answerable": true,
+   "reason": "We can find the customer who spent the most money in 2011 by querying the sales_revenue table.",
+   "tables": [
+    "sales_revenue"
+   ],
+   "columns": [
+    "sales_revenue.customer_id",
+    "sales_revenue.invoice_date",
+    "sales_revenue.revenue"
+   ],
+   "ambiguous_terms": []
+  },
+  {
+   "answerable": true,
+   "reason": "The question asks for the customer who spent the most money in the year 2011, which can be answered using the sales_revenue table.",
+   "tables": [
+    "sales_revenue"
+   ],
+   "columns": [
+    "sales_revenue.customer_id",
+    "sales_revenue.invoice_date",
+    "sales_revenue.revenue"
+   ],
+   "ambiguous_terms": []
+  }
+ ],
+ "gemini-3.5-flash-lite|3|March 2011 mein har din ki kamai dikhao.": [
+  {
+   "answerable": true,
+   "reason": "The question asks for daily revenue for March 2011, which can be queried from the sales_revenue table using invoice_date and revenue.",
+   "tables": [
+    "sales_revenue"
+   ],
+   "columns": [
+    "sales_revenue.invoice_date",
+    "sales_revenue.revenue"
+   ],
+   "ambiguous_terms": []
+  },
+  {
+   "answerable": true,
+   "reason": "The question asks for daily revenue for March 2011, which can be queried from the sales_revenue table using invoice_date and revenue.",
+   "tables": [
+    "sales_revenue"
+   ],
+   "columns": [
+    "sales_revenue.invoice_date",
+    "sales_revenue.revenue"
+   ],
+   "ambiguous_terms": []
+  },
+  {
+   "answerable": true,
+   "reason": "The question asks for daily revenue for March 2011, which can be queried from the sales_revenue table using invoice_date and revenue.",
+   "tables": [
+    "sales_revenue"
+   ],
+   "columns": [
+    "sales_revenue.invoice_date",
+    "sales_revenue.revenue"
+   ],
+   "ambiguous_terms": []
+  }
+ ],
+ "gemini-3.5-flash-lite|3|SMALL POPCORN HOLDER ke kitne units bike September 2011 mein?": [
+  {
+   "answerable": true,
+   "reason": "The question asks for the total units of a specific product sold in September 2011.",
+   "tables": [
+    "products",
+    "sales"
+   ],
+   "columns": [
+    "products.description",
+    "products.stock_code",
+    "sales.stock_code",
+    "sales.quantity",
+    "sales.invoice_date"
+   ],
+   "ambiguous_terms": []
+  },
+  {
+   "answerable": true,
+   "reason": "The question asks for the total units of a specific product sold in September 2011, which can be answered using the sales and products tables.",
+   "tables": [
+    "sales",
+    "products"
+   ],
+   "columns": [
+    "products.description",
+    "sales.stock_code",
+    "sales.quantity",
+    "sales.invoice_date"
+   ],
+   "ambiguous_terms": []
+  },
+  {
+   "answerable": true,
+   "reason": "The question asks for the total units of a specific product sold in September 2011.",
+   "tables": [
+    "products",
+    "sales"
+   ],
+   "columns": [
+    "products.description",
+    "products.stock_code",
+    "sales.stock_code",
+    "sales.quantity",
+    "sales.invoice_date"
+   ],
+   "ambiguous_terms": []
+  }
+ ],
+ "gemini-3.5-flash-lite|3|October 2011 mein kitne alag customers aaye?": [
+  {
+   "answerable": true,
+   "reason": "The question asks for the number of distinct customers in October 2011, which can be answered using customer_id and invoice_date from the sales table.",
+   "tables": [
+    "sales"
+   ],
+   "columns": [
+    "sales.customer_id",
+    "sales.invoice_date"
+   ],
+   "ambiguous_terms": []
+  },
+  {
+   "answerable": true,
+   "reason": "The question asks for the number of distinct customers who purchased in October 2011, which can be answered using the sales_revenue table.",
+   "tables": [
+    "sales_revenue"
+   ],
+   "columns": [
+    "sales_revenue.customer_id",
+    "sales_revenue.invoice_date"
+   ],
+   "ambiguous_terms": []
+  },
+  {
+   "answerable": true,
+   "reason": "The question asks for the count of distinct customers in October 2011, which is available in the sales table.",
+   "tables": [
+    "sales"
+   ],
+   "columns": [
+    "sales.customer_id",
+    "sales.invoice_date"
+   ],
+   "ambiguous_terms": []
+  }
+ ],
+ "gemini-3.5-flash-lite|3|2011 May tingalalli eshtu units maratavagide?": [
+  {
+   "answerable": true,
+   "reason": "The question asks for the total units sold in May 2011, which can be retrieved from the sales table.",
+   "tables": [
+    "sales"
+   ],
+   "columns": [
+    "sales.quantity",
+    "sales.invoice_date"
+   ],
+   "ambiguous_terms": []
+  },
+  {
+   "answerable": true,
+   "reason": "The question asks for the total units sold in May 2011, which can be calculated using the sales table.",
+   "tables": [
+    "sales"
+   ],
+   "columns": [
+    "sales.quantity",
+    "sales.invoice_date"
+   ],
+   "ambiguous_terms": []
+  },
+  {
+   "answerable": true,
+   "reason": "The question asks for the total units sold in May 2011, which can be found by querying the sales table for the specified month.",
+   "tables": [
+    "sales"
+   ],
+   "columns": [
+    "sales.quantity",
+    "sales.invoice_date"
+   ],
+   "ambiguous_terms": []
+  }
+ ],
+ "gemini-3.5-flash-lite|3|2010 ralli yava deshadinda hechu hana bantu?": [
+  {
+   "answerable": true,
+   "reason": "The question asks which country generated the most revenue in 2010.",
+   "tables": [
+    "sales_revenue"
+   ],
+   "columns": [
+    "sales_revenue.country",
+    "sales_revenue.revenue",
+    "sales_revenue.invoice_date"
+   ],
+   "ambiguous_terms": []
+  },
+  {
+   "answerable": true,
+   "reason": "The question asks which country generated the most money in 2010.",
+   "tables": [
+    "sales_revenue"
+   ],
+   "columns": [
+    "sales_revenue.country",
+    "sales_revenue.revenue",
+    "sales_revenue.invoice_date"
+   ],
+   "ambiguous_terms": [
+    {
+     "term": "hana",
+     "meanings": [
+      "revenue",
+      "quantity"
+     ]
+    }
+   ]
+  },
+  {
+   "answerable": true,
+   "reason": "The question asks which country generated the most revenue in the year 2010.",
+   "tables": [
+    "sales_revenue"
+   ],
+   "columns": [
+    "sales_revenue.country",
+    "sales_revenue.revenue",
+    "sales_revenue.invoice_date"
+   ],
+   "ambiguous_terms": [
+    {
+     "term": "hana",
+     "meanings": [
+      "revenue",
+      "units sold"
+     ]
+    }
+   ]
+  }
+ ],
+ "gemini-3.5-flash-lite|3|2011 June nalli eshtu bill aagide?": [
+  {
+   "answerable": true,
+   "reason": "The question asks for the total number of bills in June 2011, which requires counting distinct invoices from the sales table.",
+   "tables": [
+    "sales"
+   ],
+   "columns": [
+    "sales.invoice",
+    "sales.invoice_date"
+   ],
+   "ambiguous_terms": []
+  },
+  {
+   "answerable": true,
+   "reason": "The question asks for the total number of bills in June 2011, which can be found by counting distinct invoices in the sales table.",
+   "tables": [
+    "sales"
+   ],
+   "columns": [
+    "sales.invoice",
+    "sales.invoice_date"
+   ],
+   "ambiguous_terms": []
+  },
+  {
+   "answerable": true,
+   "reason": "The question asks for the total number of bills in June 2011, which can be answered using the sales table.",
+   "tables": [
+    "sales"
+   ],
+   "columns": [
+    "sales.invoice",
+    "sales.invoice_date"
+   ],
+   "ambiguous_terms": []
+  }
+ ],
+ "gemini-3.5-flash-lite|3|2011 July nalli eshtu maalu vaapas bantu?": [
+  {
+   "answerable": true,
+   "reason": "The question asks for the total quantity of items returned in July 2011, which can be answered using the returns table.",
+   "tables": [
+    "returns"
+   ],
+   "columns": [
+    "returns.quantity",
+    "returns.invoice_date"
+   ],
+   "ambiguous_terms": []
+  },
+  {
+   "answerable": true,
+   "reason": "The question asks for the total quantity of items returned in July 2011.",
+   "tables": [
+    "returns"
+   ],
+   "columns": [
+    "returns.quantity",
+    "returns.invoice_date"
+   ],
+   "ambiguous_terms": []
+  },
+  {
+   "answerable": true,
+   "reason": "The question asks for the total quantity of items returned in July 2011, which can be answered using the returns table.",
+   "tables": [
+    "returns"
+   ],
+   "columns": [
+    "returns.quantity",
+    "returns.invoice_date"
+   ],
+   "ambiguous_terms": []
+  }
+ ]
+}

@@ -122,7 +122,7 @@ function focusField(form: HTMLFormElement, index: number) {
   form.querySelectorAll("input")[index]?.focus();
 }
 
-export function AdminSetupPage() {
+export function AdminSetupPage({ onSignIn }: { onSignIn: (user: User) => void }) {
   const [allowed, setAllowed] = useState(false);
   const [email, setEmail] = useState("");
   const [password, setPassword] = useState("");
@@ -149,8 +149,7 @@ export function AdminSetupPage() {
     setBusy(true);
     setError("");
     try {
-      await api<User>("/api/setup/admin", { json: { email, password } });
-      window.location.assign("/admin");
+      onSignIn(await api<User>("/api/setup/admin", { json: { email, password } }));
     } catch (failure) {
       setError(errorText(failure));
       setBusy(false);
@@ -189,7 +188,7 @@ export function AdminSetupPage() {
   );
 }
 
-export function AuthPage({ mode, portal: startPortal }: { mode: "login" | "signup"; portal: Portal }) {
+export function AuthPage({ mode, portal: startPortal, onSignIn }: { mode: "login" | "signup"; portal: Portal; onSignIn: (user: User) => void }) {
   const isSignup = mode === "signup";
   const [portal, setPortal] = useState<Portal>(startPortal);
   const [email, setEmail] = useState("");
@@ -235,7 +234,7 @@ export function AuthPage({ mode, portal: startPortal }: { mode: "login" | "signu
       const user = await api<User>(isSignup ? "/api/auth/signup" : "/api/auth/login", {
         json: isSignup ? { email, password, shop_name: shopName } : { email, password, portal },
       });
-      window.location.assign(user.role === "admin" ? "/admin" : "/app");
+      onSignIn(user);
     } catch (failure) {
       setError(errorText(failure));
       setBusy(false);

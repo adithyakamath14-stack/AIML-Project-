@@ -22,3 +22,8 @@ ipykernel==7.4.0
 fastapi==0.165.0
 uvicorn==0.54.0
 python-multipart==0.0.34
+
+# "Ask Your Shop" LLM mode (src/nlq/)
+google-genai==3.6.1
+python-dotenv==1.2.4
+pydantic==2.14.3

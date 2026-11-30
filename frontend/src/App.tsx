@@ -3,7 +3,6 @@ import { MotionConfig } from "motion/react";
 import { AdminApp } from "@/components/app/AdminApp";
 import { AdminSetupPage, AuthPage } from "@/components/app/AuthPage";
 import { OwnerApp } from "@/components/app/OwnerApp";
-import { DoodleFooter } from "@/components/ui/doodle-footer";
 import { LandingSections } from "@/components/ui/landing-sections";
 import { StockQLHero } from "@/components/ui/stockql-hero";
 import { LOGINS } from "@/config/site";
@@ -19,45 +18,61 @@ const TITLES: Record<string, string> = {
   "/app": "Your shop",
   "/admin": "Admin dashboard",
 };
+const currentPath = () => window.location.pathname.replace(/\/$/, "") || "/";
 
+/**
+ * A login lasts only while the dashboard stays open. Loading any login or dashboard page (a reload, a typed address,
+ * coming back later) ends the old session first and shows a login page. After logging in, the dashboard is shown
+ * without loading the page again.
+ */
 function Website() {
-  const path = window.location.pathname.replace(/\/$/, "") || "/";
-  const needsUser = path in PROTECTED || AUTH_PAGES.includes(path);
+  const [path, setPath] = useState(currentPath);
+  const [loadedAt] = useState(currentPath);
   const [user, setUser] = useState<User | null>(null);
-  const [checked, setChecked] = useState(!needsUser);
+  const [ready, setReady] = useState(() => !(loadedAt in PROTECTED || AUTH_PAGES.includes(loadedAt)));
 
   useEffect(() => {
     document.title = TITLES[path] ? `${TITLES[path]} | StockQL` : "StockQL | Ask your shop's sales data";
   }, [path]);
 
   useEffect(() => {
-    if (!needsUser) return;
-    api<User>("/api/auth/me")
-      .then(setUser)
-      .catch(() => setUser(null))
-      .finally(() => setChecked(true));
-  }, [needsUser]);
+    if (!(loadedAt in PROTECTED || AUTH_PAGES.includes(loadedAt))) return;
+    api("/api/auth/logout", { method: "POST" })
+      .catch(() => undefined)
+      .finally(() => {
+        if (loadedAt in PROTECTED) window.location.replace(PROTECTED[loadedAt]);
+        else setReady(true);
+      });
+  }, [loadedAt]);
 
+  // the Back button can bring back a saved copy of a page without loading it; load it properly so the login appears
   useEffect(() => {
-    if (!checked || !needsUser) return;
-    const home = user?.role === "admin" ? "/admin" : "/app";
-    if (!user && path in PROTECTED) window.location.replace(PROTECTED[path]);
-    else if (user && path !== home) window.location.replace(home);
-  }, [checked, needsUser, path, user]);
+    const restored = (event: PageTransitionEvent) => {
+      if (event.persisted) window.location.reload();
+    };
+    window.addEventListener("pageshow", restored);
+    return () => window.removeEventListener("pageshow", restored);
+  }, []);
 
-  if (!checked) return <p role="status" className="grid min-h-dvh place-items-center text-sm">Loading...</p>;
-  if (path === LOGINS.owner.href && !user) return <AuthPage mode="login" portal="owner" />;
-  if (path === LOGINS.admin.href && !user) return <AuthPage mode="login" portal="admin" />;
-  if (path === "/signup" && !user) return <AuthPage mode="signup" portal="owner" />;
-  if (path === "/setup" && !user) return <AdminSetupPage />;
-  if (path === "/app" && user?.role === "owner") return <OwnerApp user={user} />;
-  if (path === "/admin" && user?.role === "admin") return <AdminApp user={user} />;
-  if (needsUser) return <p role="status" className="grid min-h-dvh place-items-center text-sm">Loading...</p>;
+  const signIn = (next: User) => {
+    const home = next.role === "admin" ? "/admin" : "/app";
+    window.history.replaceState(null, "", home);
+    setUser(next);
+    setPath(home);
+    window.scrollTo(0, 0);
+  };
+
+  if (user?.role === "owner") return <OwnerApp user={user} />;
+  if (user?.role === "admin") return <AdminApp user={user} />;
+  if (!ready) return <p role="status" className="grid min-h-dvh place-items-center text-sm">Loading...</p>;
+  if (path === LOGINS.owner.href) return <AuthPage mode="login" portal="owner" onSignIn={signIn} />;
+  if (path === LOGINS.admin.href) return <AuthPage mode="login" portal="admin" onSignIn={signIn} />;
+  if (path === "/signup") return <AuthPage mode="signup" portal="owner" onSignIn={signIn} />;
+  if (path === "/setup") return <AdminSetupPage onSignIn={signIn} />;
   return (
     <>
       <StockQLHero />
       <LandingSections />
-      <DoodleFooter />
     </>
   );
 }

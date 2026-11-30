@@ -23,6 +23,7 @@ ROOT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..")
 SESSION_DAYS = 7
 MAX_FAILED_LOGINS, LOCK_MINUTES = 5, 15
 MIN_PASSWORD = 8
+NEW_OWNER_DAYS = 7                     # "new this week" on the admin page
 EMAIL = re.compile(r"^[^@\s]+@[^@\s]+\.[^@\s]+$")
 
 SCHEMA = """
@@ -72,7 +73,31 @@ CREATE TABLE IF NOT EXISTS events (
     created_at TEXT NOT NULL
 );
 CREATE INDEX IF NOT EXISTS idx_events_user ON events(user_id, id);
+CREATE INDEX IF NOT EXISTS idx_events_time ON events(created_at);
+
+-- The admin's activity database. Both are views, so they always match the records above, including older ones.
+-- Neither shows password hashes or login tokens.
+CREATE VIEW IF NOT EXISTS owner_activity AS
+    SELECT e.id AS record_id, e.created_at AS time_utc, u.id AS owner_id, u.shop_name, u.email, e.kind AS activity, e.summary AS details,
+           CASE WHEN e.kind = 'question' THEN e.summary ELSE json_extract(e.detail_json, '$.question') END AS question,
+           COALESCE(json_extract(e.detail_json, '$.headline'), json_extract(e.detail_json, '$.message')) AS answer,
+           json_extract(e.detail_json, '$.sql[0].sql') AS sql_query
+    FROM events e JOIN users u ON u.id = e.user_id WHERE u.role = 'owner';
+CREATE VIEW IF NOT EXISTS owner_summary AS
+    SELECT u.id AS owner_id, u.shop_name, u.email, u.created_at AS joined_utc, u.last_login AS last_login_utc,
+           COALESCE(SUM(e.kind = 'login'), 0) AS logins, COALESCE(SUM(e.kind = 'login_failed'), 0) AS failed_logins,
+           COALESCE(SUM(e.kind = 'upload'), 0) AS uploads, COALESCE(SUM(e.kind = 'question'), 0) AS questions,
+           COALESCE(SUM(e.kind = 'query_run'), 0) AS queries_run, COALESCE(SUM(e.kind = 'error'), 0) AS errors,
+           MAX(e.created_at) AS last_activity_utc, d.file_name AS dataset_file, d.uploaded_at AS dataset_uploaded_utc
+    FROM users u LEFT JOIN events e ON e.user_id = u.id LEFT JOIN datasets d ON d.user_id = u.id
+    WHERE u.role = 'owner' GROUP BY u.id;
 """
+
+# what the admin may browse: view name, columns the search box looks in, the column dates filter on, and the order
+DATABASE_TABLES = {
+    "activity": ("owner_activity", ("shop_name", "email", "activity", "details", "question", "answer"), "time_utc", "record_id DESC"),
+    "owners": ("owner_summary", ("shop_name", "email", "dataset_file"), "joined_utc", "owner_id DESC"),
+}
 
 
 def app_dir() -> str:
@@ -155,6 +180,11 @@ class Store:
     def user(self, user_id: int) -> Optional[Dict[str, Any]]:
         rows = self._run("SELECT id, email, shop_name, role, created_at, last_login FROM users WHERE id = ?", (user_id,))
         return dict(rows[0]) if rows else None
+
+    def user_id_for_email(self, email: str) -> Optional[int]:
+        """Used only to record a failed login against the right account."""
+        rows = self._run("SELECT id FROM users WHERE email = ?", (email.strip(),))
+        return rows[0]["id"] if rows else None
 
     def verify_login(self, email: str, password: str) -> Optional[Dict[str, Any]]:
         rows = self._run("SELECT * FROM users WHERE email = ?", (email.strip(),))
@@ -277,12 +307,48 @@ class Store:
             out.append(owner)
         return out
 
+    def database(self, table: str, owner_id: Optional[int] = None, search: str = "", since: Optional[datetime] = None,
+                 until: Optional[datetime] = None, limit: int = 50, offset: int = 0) -> Dict[str, Any]:
+        """One page of the admin's activity database. `since` is included, `until` is not. Only the two views above can be read."""
+        view, searched, dated, order = DATABASE_TABLES[table]
+        where, params = [], []
+        if owner_id is not None:
+            where.append("owner_id = ?")
+            params.append(owner_id)
+        if search.strip():
+            text = search.strip().replace("\\", "\\\\").replace("%", "\\%").replace("_", "\\_")
+            where.append("(" + " OR ".join(f"{column} LIKE ? ESCAPE '\\'" for column in searched) + ")")
+            params += [f"%{text}%"] * len(searched)
+        for moment, sign in ((since, ">="), (until, "<")):
+            if moment:
+                where.append(f"{dated} {sign} ?")
+                params.append(_utc_text(moment))
+        clause = ("WHERE " + " AND ".join(where)) if where else ""
+        connection = connect()
+        try:
+            total = connection.execute(f"SELECT COUNT(*) FROM {view} {clause}", params).fetchone()[0]
+            cursor = connection.execute(f"SELECT * FROM {view} {clause} ORDER BY {order} LIMIT ? OFFSET ?", params + [limit, offset])
+            columns = [item[0] for item in cursor.description]
+            rows = [list(row) for row in cursor.fetchall()]
+        finally:
+            connection.close()
+        return {"table": table, "columns": columns, "rows": rows, "total": total, "offset": offset, "page_size": limit}
+
     def counts(self) -> Dict[str, int]:
-        one = lambda sql: self._run(sql)[0][0]
+        one = lambda sql, params=(): self._run(sql, params)[0][0]
+        week_ago = (datetime.now(timezone.utc) - timedelta(days=NEW_OWNER_DAYS)).isoformat(timespec="seconds")
         return {"owners": one("SELECT COUNT(*) FROM users WHERE role = 'owner'"), "datasets": one("SELECT COUNT(*) FROM datasets"),
+                "new_owners": one("SELECT COUNT(*) FROM users WHERE role = 'owner' AND created_at >= ?", (week_ago,)),
                 "questions": one("SELECT COUNT(*) FROM events WHERE kind = 'question'"), "queries_run": one("SELECT COUNT(*) FROM events WHERE kind = 'query_run'"),
                 "refused": one("SELECT COUNT(*) FROM events WHERE kind = 'question' AND json_extract(detail_json, '$.kind') = 'refuse'"),
                 "errors": one("SELECT COUNT(*) FROM events WHERE kind = 'error'")}
+
+
+def _utc_text(moment: datetime) -> str:
+    """Written the same way as the stored times, so comparing the text compares the moments. A time without a zone is read as UTC."""
+    if moment.tzinfo is None:
+        moment = moment.replace(tzinfo=timezone.utc)
+    return moment.astimezone(timezone.utc).isoformat(timespec="seconds")
 
 
 def _remove(path: str) -> None:

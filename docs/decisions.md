@@ -937,3 +937,88 @@ The website wording, forms and accessibility changed. The frozen models, test da
 | Footer | Removed the unfinished "soon" items | A submitted project should not advertise missing links |
 | Landing animations | Kept, including the looping animations | The team's brief asked to keep the design and animations |
 | Private data | `data/app/` is excluded by `.gitignore` and the README warns against sharing it | It holds accounts and uploaded shop data |
+
+## Upgrade Phase 2: database description for "Ask Your Shop" (`src/nlq/schema_catalog.py`)
+
+| Decision | Choice | Reason |
+|---|---|---|
+| Scope of the upgrade | Added as a second mode beside the frozen StockQL pipeline | The frozen system and its one test result must stay unchanged |
+| Forecasting and stock features (file's Phase 1) | Skipped, following the recommendation the team accepted | Forecasting is parked and the data has no stock levels |
+| New database | None. The existing research and owner databases are reused | They already hold the same tables and are rebuilt on upload |
+| What the LLM is told | Table and column descriptions, date range, currency, 5 product names and up to 3 countries | The upgrade file forbids sending data rows |
+| Customer and invoice values | Never sent | They can identify people |
+| Pending | LLM provider assumed to be Gemini until the team says otherwise | Its library is already installed |
+| Pending | Professor approval for adding an LLM has not been confirmed | The current README states that no LLM writes SQL |
+
+## Upgrade Phase 3: Text-to-SQL core (`src/nlq/`)
+
+| Decision | Choice | Reason |
+|---|---|---|
+| Provider and model | Gemini, `gemini-3.5-flash-lite`, set in `src/nlq/config.py` | Listed as free on Google's pricing page and available to the team's key |
+| Free-tier data use | To be disclosed: Google may use free-tier requests to improve its products | Questions and example names leave the computer |
+| SQL guard | A new guard in `src/nlq/sql_guard.py`; the frozen validator is not changed | LLM SQL uses text values, strftime and subqueries that the frozen validator refuses |
+| Guard shapes allowed | One read-only SELECT, including WITH, subqueries and UNION; recursion refused | The database authorizer still limits every read to the allowed tables |
+| Answer sentence | Built on this computer from the result rows | Result rows are never sent to the LLM |
+| Dates | The real data range is returned beside the LLM's description | The model described 2011 as ending on 31 December although the data ends on 9 December |
+| Dependencies | `google-genai`, `python-dotenv`, `pydantic` added to `requirements.txt` | All three were already installed |
+
+## Upgrade Phase 4: clarification and abstention (`src/nlq/`)
+
+| Decision | Choice | Reason |
+|---|---|---|
+| Self-consistency runs | 3 instead of the file's 5 (team agreed) | The free tier limit was reached after about 16 calls |
+| Sampled linking | Tables and columns in one call per run | Saves requests; plain mode keeps the two-step linking |
+| Comparing runs | `sales_revenue.X` counts as `sales.X` (except revenue) and `stock_code` is ignored | Equivalent columns and join keys would look like disagreement |
+| Voting | A glossary match always asks; otherwise self-consistency and self-report must both flag (`any1` available) | The upgrade file contradicted itself, and this is the rule proposed to the team |
+| Conformal guarantee | Reported as approximate; the paper's majority-vote bound is not claimed | Few questions, only four possible scores, and two detectors are not calibrated |
+| Before calibration | q_hat defaults to 2/3 and answers are marked "not calibrated" | The team has not labelled the calibration questions yet |
+| Surrogate check | Settles a doubt only if every competing column (at most 2) is judged not needed | Anything unclear should go to the shop owner |
+| Calibration answers | 40 AI-drafted questions with empty answers; people choose the columns | Answers chosen by an AI would make calibration meaningless |
+| Offline mode | The frozen StockQL system answers instead of about 10 new templates | It already runs locally with seven safe query types |
+| Rule-based refusals | Stock, profit, supplier, forecast, data changes and outside years are refused before any AI call | They cannot be answered and this saves requests |
+
+## Upgrade Phase 5: benchmark (`src/nlq/`)
+
+| Decision | Choice | Reason |
+|---|---|---|
+| Questions | 68 new ones (30 clear, 24 ambiguous, 14 unanswerable; 11 Hinglish), separate from calibration and the old question set | The old test set was already used once |
+| Authorship | AI-drafted; each must be verified by a team member before real results | The same author wrote the glossary, so a person has to check the questions |
+| Intended meaning | Picked at random with seed 20261201 | It should not favour the reading the system assumes |
+| Correct answer | Same row count and every correct column present with the same values; extra columns allowed | Listing a name with its figure still answers "which product" |
+| Simulated owner | Picks the matching option; otherwise explains the intended meaning in words | Model-made options cannot be matched automatically; reported as generous |
+| Weak questions | Four whose meanings gave identical results were replaced before any AI run on the benchmark | They could not tell the modes apart |
+| Guard against early quoting | The real run is refused until all questions are verified and the threshold is calibrated; `--provisional` marks the report | Unchecked numbers must not reach the report |
+| Extra comparisons | "Any 1 detector" voting and the earlier StockQL system | Requested comparison, and a baseline the team already knows |
+
+## Upgrade: calibration labelling check — 2026-12-01
+
+| Decision | Choice | Reason |
+|---|---|---|
+| Service errors in calibration | Wait and retry when the AI service is busy; stop at once on a bad key | A temporary 503 error crashed a run |
+| Label review | The AI assistant pointed out 14 of 30 labels that seemed to break the written rules; the team decides again with `--redo` | Wrong labels would push q_hat to 1. Disclose that an AI flagged which labels to recheck |
+
+## Upgrade: benchmark checking with limited time — 2026-12-01
+
+| Decision | Choice | Reason |
+|---|---|---|
+| Quick approval pass | Not counted as verification; the fact is recorded in `data/nlq_review_note.txt` and copied into the report | The last 33 questions were approved in about a minute |
+| Replacement | Automatic rule checks (`audit_benchmark.py`) plus an optional careful check of 10 random questions | The team does not have time to check all 68 |
+| Honesty | The report states how many questions a person carefully checked, including zero | It must not claim more checking than happened |
+
+## Admin activity, shop datasets and login on every reload (`src/api.py`, `src/app_store.py`, `frontend/src/`)
+
+| Decision | Choice | Reason |
+|---|---|---|
+| Admin view | Adds recently added shops, a "new in 7 days" count, joining dates, a dataset list, sales, returns and product pages, and activity filters | The team asked to see owners' activity, datasets and when owners were added |
+| New activity records | Logouts and failed logins for existing accounts; passwords are never recorded | Needed to see account activity |
+| Reload or return | Loading any login or dashboard page ends the session and shows a login page; the cookie also ends with the browser | The team asked for the login page to appear again |
+| Side effect | Only one login is active per browser, and opening a login page in another tab ends it | All tabs share one cookie |
+
+## Admin activity database (`src/app_store.py`, `src/api.py`, `AdminDatabase.tsx`)
+
+| Decision | Choice | Reason |
+|---|---|---|
+| Storage | Two database views, `owner_activity` and `owner_summary`, in `data/app/app.db` | They read the existing records, so older activity appears and nothing is stored twice |
+| Hidden columns | Password hashes and login tokens are not in either view | The admin does not need them |
+| Admin screen | Filter by shop, local date and words; 50 records per page; CSV download | The team asked for a database the admin can view |
+| CSV safety | Text starting with a formula character gets a leading apostrophe | Shop names are typed by users and open in spreadsheets |

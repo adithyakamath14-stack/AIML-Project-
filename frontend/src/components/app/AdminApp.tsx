@@ -1,16 +1,18 @@
 import { useCallback, useEffect, useState } from "react";
 import { ChevronDown, RefreshCw } from "lucide-react";
 import { motion } from "motion/react";
-import { api, errorText, shortDate, type AdminEvent, type AdminOwner, type DatasetStats, type SqlRun, type User } from "@/lib/api";
+import { api, errorText, shortDate, type AdminEvent, type AdminOwner, type SqlRun, type User } from "@/lib/api";
 import { cn } from "@/lib/utils";
+import { DataBrowser, NewOwners, ShopDatasets } from "./AdminData";
+import { AdminDatabase } from "./AdminDatabase";
 import { ComparePanel } from "./ComparePanel";
 import { AppBanner, AppHeader, Card, DataTable, ErrorNote, riseIn, SqlDetails } from "./shared";
 
-type Counts = { owners: number; datasets: number; questions: number; queries_run: number; refused: number; errors: number };
-type OwnerData = { owner: User; file_name: string; stats: DatasetStats; columns: string[]; rows: (string | number | null)[][] };
+type Counts = { owners: number; new_owners: number; datasets: number; questions: number; queries_run: number; refused: number; errors: number };
 
 const TILES: [keyof Counts, string][] = [
   ["owners", "Owners"],
+  ["new_owners", "New in 7 days"],
   ["datasets", "Files uploaded"],
   ["questions", "Questions"],
   ["queries_run", "Queries run"],
@@ -20,6 +22,8 @@ const TILES: [keyof Counts, string][] = [
 const KIND_LABEL: Record<string, string> = {
   signup: "Sign-up",
   login: "Login",
+  logout: "Logout",
+  login_failed: "Failed login",
   upload: "Upload",
   question: "Question",
   query_run: "Query run",
@@ -27,6 +31,13 @@ const KIND_LABEL: Record<string, string> = {
   admin_view: "Admin view",
   compare: "Comparison",
 };
+const GROUPS = [
+  { key: "", label: "Everything" },
+  { key: "accounts", label: "Sign-ups and logins" },
+  { key: "uploads", label: "Uploads" },
+  { key: "questions", label: "Questions" },
+  { key: "errors", label: "Errors" },
+];
 
 function EventDetail({ event }: { event: AdminEvent }) {
   const d = event.detail;
@@ -57,17 +68,19 @@ export function AdminApp({ user }: { user: User }) {
   const [owners, setOwners] = useState<AdminOwner[]>([]);
   const [events, setEvents] = useState<AdminEvent[]>([]);
   const [selected, setSelected] = useState<number | null>(null);
-  const [data, setData] = useState<OwnerData | null>(null);
+  const [viewing, setViewing] = useState<number | null>(null);
+  const [group, setGroup] = useState("");
+  const [refreshes, setRefreshes] = useState(0);
   const [error, setError] = useState("");
   const [busy, setBusy] = useState(false);
 
-  const refresh = useCallback(async (ownerId: number | null) => {
+  const refresh = useCallback(async (ownerId: number | null, kind: string) => {
     setBusy(true);
     setError("");
     try {
       const [overview, activity] = await Promise.all([
         api<{ counts: Counts; owners: AdminOwner[] }>("/api/admin/overview"),
-        api<{ events: AdminEvent[] }>(`/api/admin/activity?limit=150${ownerId ? `&user_id=${ownerId}` : ""}`),
+        api<{ events: AdminEvent[] }>(`/api/admin/activity?limit=150${ownerId ? `&user_id=${ownerId}` : ""}${kind ? `&group=${kind}` : ""}`),
       ]);
       setCounts(overview.counts);
       setOwners(overview.owners);
@@ -80,18 +93,8 @@ export function AdminApp({ user }: { user: User }) {
   }, []);
 
   useEffect(() => {
-    refresh(selected);
-  }, [refresh, selected]);
-
-  const viewData = async (ownerId: number) => {
-    setError("");
-    try {
-      setData(await api<OwnerData>(`/api/admin/owners/${ownerId}/data`));
-    } catch (failure) {
-      setData(null);
-      setError(errorText(failure));
-    }
-  };
+    refresh(selected, group);
+  }, [refresh, selected, group]);
 
   const selectedOwner = owners.find((owner) => owner.id === selected);
 
@@ -107,7 +110,10 @@ export function AdminApp({ user }: { user: User }) {
           action={
             <button
               type="button"
-              onClick={() => refresh(selected)}
+              onClick={() => {
+                refresh(selected, group);
+                setRefreshes((count) => count + 1);
+              }}
               disabled={busy}
               aria-label="Refresh"
               className="inline-flex size-11 shrink-0 items-center justify-center gap-2 rounded-full border border-white/25 text-sm font-semibold transition-colors hover:bg-white hover:text-(color:--brand-ink) sm:w-auto sm:px-4"
@@ -120,7 +126,7 @@ export function AdminApp({ user }: { user: User }) {
         <ErrorNote text={error} />
 
         {counts && (
-          <dl className="grid grid-cols-2 gap-3 sm:grid-cols-3 lg:grid-cols-6">
+          <dl className="grid grid-cols-2 gap-3 sm:grid-cols-3 lg:grid-cols-7">
             {TILES.map(([key, label], i) => (
               <motion.div {...riseIn(i * 0.03)} key={key} className="rounded-xl border border-(color:--brand-ink)/10 bg-white p-4 transition-colors hover:border-(color:--brand-accent)">
                 <dt className="text-sm text-(color:--brand-ink)/65">{label}</dt>
@@ -130,7 +136,9 @@ export function AdminApp({ user }: { user: User }) {
           </dl>
         )}
 
-        <ComparePanel onCompared={() => refresh(selected)} />
+        <NewOwners owners={owners} />
+
+        <ComparePanel onCompared={() => refresh(selected, group)} />
 
         <Card title="Inventory owners">
           {owners.length === 0 ? (
@@ -140,7 +148,7 @@ export function AdminApp({ user }: { user: User }) {
               <table className="w-full text-left text-sm">
                 <thead className="bg-(color:--brand-bg)">
                   <tr>
-                    {["Shop", "Email", "Last login", "File", "Sales rows", "Questions", "Actions"].map((column) => (
+                    {["Shop", "Email", "Joined", "Last login", "File", "Sales rows", "Questions", "Actions"].map((column) => (
                       <th key={column} scope="col" className="whitespace-nowrap px-3 py-2 font-semibold">{column}</th>
                     ))}
                   </tr>
@@ -150,6 +158,7 @@ export function AdminApp({ user }: { user: User }) {
                     <tr key={owner.id} className={cn("border-t border-(color:--brand-ink)/10", selected === owner.id && "bg-(color:--brand-accent)/10")}>
                       <td className="whitespace-nowrap px-3 py-2 font-medium">{owner.shop_name}</td>
                       <td className="whitespace-nowrap px-3 py-2">{owner.email}</td>
+                      <td className="whitespace-nowrap px-3 py-2">{shortDate(owner.created_at)}</td>
                       <td className="whitespace-nowrap px-3 py-2">{shortDate(owner.last_login)}</td>
                       <td className="max-w-48 truncate px-3 py-2">{owner.file_name ?? "None"}</td>
                       <td className="px-3 py-2 tabular-nums">{owner.stats ? owner.stats.rows_sales.toLocaleString() : "-"}</td>
@@ -158,7 +167,7 @@ export function AdminApp({ user }: { user: User }) {
                         <button type="button" onClick={() => setSelected(selected === owner.id ? null : owner.id)} className="min-h-11 rounded-full px-3 font-semibold underline-offset-2 hover:underline">
                           {selected === owner.id ? "Show all" : "View history"}
                         </button>
-                        <button type="button" onClick={() => viewData(owner.id)} disabled={!owner.file_name} className="min-h-11 rounded-full px-3 font-semibold underline-offset-2 hover:underline disabled:opacity-40">
+                        <button type="button" onClick={() => setViewing(owner.id)} disabled={!owner.file_name} className="min-h-11 rounded-full px-3 font-semibold underline-offset-2 hover:underline disabled:opacity-40">
                           View data
                         </button>
                       </td>
@@ -170,30 +179,35 @@ export function AdminApp({ user }: { user: User }) {
           )}
         </Card>
 
-        {data && (
-          <Card
-            title={`${data.owner.shop_name}: latest uploaded sales`}
-            action={<button type="button" onClick={() => setData(null)} className="min-h-11 px-2 text-sm font-semibold underline underline-offset-2">Close</button>}
-          >
-            <p className="mb-3 text-sm text-(color:--brand-ink)/65">
-              {data.file_name}, {data.stats.rows_sales.toLocaleString()} sales from {data.stats.date_min} to {data.stats.date_max}. Showing the latest {data.rows.length}.
-            </p>
-            <div className="max-h-96 overflow-y-auto">
-              <DataTable columns={data.columns} rows={data.rows} />
-            </div>
-          </Card>
-        )}
+        <ShopDatasets owners={owners} onView={setViewing} />
+
+        {viewing !== null && <DataBrowser ownerId={viewing} onClose={() => setViewing(null)} />}
+
+        <AdminDatabase owners={owners} refreshKey={refreshes} />
 
         <Card title={selectedOwner ? `History: ${selectedOwner.shop_name}` : "All activity"}>
+          <div role="group" aria-label="Which activity to show" className="mb-3 flex flex-wrap gap-2">
+            {GROUPS.map((item) => (
+              <button
+                key={item.key}
+                type="button"
+                aria-pressed={group === item.key}
+                onClick={() => setGroup(item.key)}
+                className={cn("min-h-11 rounded-full border border-(color:--brand-ink)/20 px-4 text-sm font-semibold", group === item.key ? "bg-(color:--brand-ink) text-white" : "hover:bg-(color:--brand-bg)")}
+              >
+                {item.label}
+              </button>
+            ))}
+          </div>
           {events.length === 0 ? (
-            <p className="text-sm text-(color:--brand-ink)/65">Nothing has happened yet.</p>
+            <p className="text-sm text-(color:--brand-ink)/65">{group ? "Nothing of this kind has happened yet." : "Nothing has happened yet."}</p>
           ) : (
             <ul className="space-y-2">
               {events.map((event) => (
                 <li key={event.id} className="rounded-lg border border-(color:--brand-ink)/10">
                   <details className="group/event px-3 py-1 open:pb-3">
                     <summary className="flex min-h-11 cursor-pointer list-none flex-wrap items-center gap-x-3 gap-y-1 py-1 text-sm [&::-webkit-details-marker]:hidden">
-                      <span className={cn("rounded-full px-2 py-0.5 text-xs font-semibold", event.kind === "error" ? "bg-red-100 text-red-800" : "bg-(color:--brand-bg)")}>
+                      <span className={cn("rounded-full px-2 py-0.5 text-xs font-semibold", event.kind === "error" || event.kind === "login_failed" ? "bg-red-100 text-red-800" : "bg-(color:--brand-bg)")}>
                         {KIND_LABEL[event.kind] ?? event.kind}
                       </span>
                       <span className="min-w-0 grow basis-40 break-words font-medium">{event.summary}</span>

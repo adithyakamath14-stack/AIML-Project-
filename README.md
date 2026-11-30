@@ -11,9 +11,20 @@ Question -> Router (SQL / GENERAL / CLARIFY) -> Deferral model -> Query type + s
          -> Fixed SQL template -> Validator -> Read-only database -> Plain-language answer
 ```
 
-- SQL comes only from seven fixed templates. No LLM writes SQL.
+- In the website and the evaluated system, SQL comes only from seven fixed templates. No LLM writes it. (The separate terminal-only mode below is different.)
 - Three independent safety layers protect the database. All 98 safety checks pass.
-- Owners upload their own CSV and get a private database. An admin can view activity and uploaded data.
+- Owners upload their own CSV and get a private database.
+- An admin can see new shops, browse each shop's data, and search, filter and download an activity database.
+- Reloading or coming back to a dashboard asks for a new login.
+
+## "Ask Your Shop": an AI mode in progress
+
+`src/nlq/` adds a second mode in which an LLM (Gemini) writes the SQL, with follow-up questions for unclear words, a safety guard and an offline fallback. It is **terminal-only**, is not part of the results above, and **has no benchmark results yet**.
+
+- Copy `.env.example` to `.env` and add your own API key. Never commit `.env`.
+- The question, the table descriptions and a few example product and country names are sent to Google, which may use free-tier requests to improve its products. Result rows are not sent.
+- Try it: `python src/nlq/cli.py "Who was my best customer last month?"`
+- It adapts ideas from "Reliable Text-to-SQL with Adaptive Abstention" (arXiv 2501.10858) with black-box signals. It does **not** reproduce that paper.
 
 ## Setup
 

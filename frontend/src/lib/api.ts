@@ -4,7 +4,7 @@ export type DatasetStats = {
   rows_read: number;
   rows_sales: number;
   rows_returns: number;
-  rows_products: number;
+  rows_products: number; // distinct products in the file
   rows_skipped: number;
   skipped: Record<string, number>;
   date_min: string;
@@ -98,6 +98,22 @@ export type AdminOwner = {
   stats: DatasetStats | null;
   questions: number;
 };
+
+export type DataTableName = "sales" | "returns" | "products";
+export type OwnerData = {
+  owner: User;
+  file_name: string;
+  stats: DatasetStats;
+  table: DataTableName;
+  total: number;
+  offset: number;
+  page_size: number;
+  columns: string[];
+  rows: (string | number | null)[][];
+};
+
+export type DatabaseTable = "activity" | "owners";
+export type DatabasePage = { table: DatabaseTable; columns: string[]; rows: (string | number | null)[][]; total: number; offset: number; page_size: number };
 
 export class ApiError extends Error {
   status: number;

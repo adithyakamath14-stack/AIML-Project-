@@ -8,11 +8,13 @@ The web server between the React site and our Python pipeline.
 Two kinds of account
   owner   signs up, uploads a CSV, asks questions, picks a suggested query, sees only their own data
   admin   created once on the website's /setup page, which works only on this computer and only while no admin exists
-          sees every owner, the full activity log, questions, SQL, answers and a preview of uploaded data
+          sees every owner and when they joined, the full activity log, questions, SQL, answers and the uploaded data, page by page
 
-Login uses an HttpOnly cookie that page scripts cannot read. The browser never sends SQL: it sends a question, or the id of a suggestion made by the server.
+Login uses an HttpOnly cookie that page scripts cannot read, and lasts only until the page is loaded again or the browser closes. The browser never sends SQL: it sends a question, or the id of a suggestion made by the server.
 """
 
+import csv
+import io
 import os
 import re
 import secrets
@@ -21,6 +23,7 @@ import sqlite3
 import sys
 import threading
 from contextlib import asynccontextmanager
+from datetime import datetime
 from typing import Any, Dict, Literal, Optional
 
 from fastapi import Cookie, Depends, FastAPI, File, HTTPException, Request, Response, UploadFile
@@ -28,7 +31,7 @@ from pydantic import BaseModel, Field
 
 sys.path.insert(0, os.path.dirname(__file__))
 import csv_import  # noqa: E402
-from app_store import SESSION_DAYS, Store, app_dir  # noqa: E402
+from app_store import Store, app_dir  # noqa: E402
 from owner_assistant import Assistant  # noqa: E402
 from query_templates import MissingSlot  # noqa: E402
 from sql_validator import QueryTimeout, UnsafeSQL  # noqa: E402
@@ -37,8 +40,16 @@ COOKIE = "stockql_session"
 MAX_UPLOAD_BYTES = 150 * 1024 * 1024
 MAX_QUESTION = 300
 PREVIEW_ROWS = 50
+EXPORT_ROWS = 50_000
 LOCAL_ADDRESSES = {"127.0.0.1", "::1"}
 LOCAL_NAMES = {"localhost", "127.0.0.1", "::1"}
+ACTIVITY_GROUPS = {"accounts": ["signup", "login", "logout", "login_failed"], "uploads": ["upload"],
+                   "questions": ["question", "query_run"], "errors": ["error"]}
+_LINES = ("SELECT s.invoice_date, s.invoice, s.stock_code, p.description, s.quantity, s.unit_price, s.customer_id, s.country "
+          "FROM {table} s JOIN products p ON p.stock_code = s.stock_code ORDER BY s.invoice_date DESC, s.rowid DESC LIMIT ? OFFSET ?")
+DATA_PAGES = {"sales": _LINES.format(table="sales"), "returns": _LINES.format(table="returns"),
+              "products": "SELECT stock_code, description FROM products ORDER BY description, stock_code LIMIT ? OFFSET ?"}
+DATA_COUNTS = {table: f"SELECT COUNT(*) FROM {table}" for table in DATA_PAGES}
 store = Store()
 assistant = Assistant()
 ready = threading.Event()
@@ -110,7 +121,8 @@ def admin_only(user: Dict[str, Any] = Depends(current_user)) -> Dict[str, Any]:
 
 
 def _set_cookie(response: Response, token: str) -> None:
-    response.set_cookie(COOKIE, token, max_age=SESSION_DAYS * 86400, httponly=True, samesite="lax", secure=bool(os.environ.get("STOCKQL_HTTPS")), path="/")
+    # no max_age: the browser drops this cookie when it closes. The website also logs out whenever a page is loaded again.
+    response.set_cookie(COOKIE, token, httponly=True, samesite="lax", secure=bool(os.environ.get("STOCKQL_HTTPS")), path="/")
 
 
 # ------------------------------------------------------------------ accounts
@@ -161,6 +173,9 @@ def signup(body: SignupBody, response: Response):
 def login(body: LoginBody, response: Response):
     user = store.verify_login(body.email, body.password)
     if not user:
+        known = store.user_id_for_email(body.email)
+        if known:                                                                # the password is never recorded
+            store.log(known, "login_failed", "Failed login (wrong password or locked account)")
         raise HTTPException(401, "That email and password do not match. Try again. After 5 failed tries, the account locks for 15 minutes.")
     if body.portal and user["role"] != body.portal:
         right_page = "Admin login" if user["role"] == "admin" else "Shop login"
@@ -172,6 +187,9 @@ def login(body: LoginBody, response: Response):
 
 @app.post("/api/auth/logout")
 def logout(response: Response, stockql_session: Optional[str] = Cookie(default=None)):
+    user = store.session_user(stockql_session)
+    if user:
+        store.log(user["id"], "logout", "Logged out")
     store.delete_session(stockql_session)
     response.delete_cookie(COOKIE, path="/")
     return {"ok": True}
@@ -296,8 +314,33 @@ def admin_overview(_: Dict[str, Any] = Depends(admin_only)):
 
 
 @app.get("/api/admin/activity")
-def admin_activity(user_id: Optional[int] = None, limit: int = 100, _: Dict[str, Any] = Depends(admin_only)):
-    return {"events": store.events(user_id, None, max(1, limit))}
+def admin_activity(user_id: Optional[int] = None, limit: int = 100, group: Optional[Literal["accounts", "uploads", "questions", "errors"]] = None,
+                   _: Dict[str, Any] = Depends(admin_only)):
+    return {"events": store.events(user_id, ACTIVITY_GROUPS.get(group), max(1, limit))}
+
+
+def _csv_cell(value: Any) -> Any:
+    """Text typed by users must not turn into a formula when the file is opened in a spreadsheet."""
+    return "'" + value if isinstance(value, str) and value.startswith(("=", "+", "-", "@", "\t", "\r")) else value
+
+
+@app.get("/api/admin/database/{table}")
+def admin_database(table: Literal["activity", "owners"], owner_id: Optional[int] = None, search: str = "", since: Optional[datetime] = None,
+                   until: Optional[datetime] = None, offset: int = 0, _: Dict[str, Any] = Depends(admin_only)):
+    return store.database(table, owner_id, search[:100], since, until, PREVIEW_ROWS, min(max(0, offset), 2**31))
+
+
+@app.get("/api/admin/database/{table}/export")
+def admin_database_export(table: Literal["activity", "owners"], owner_id: Optional[int] = None, search: str = "", since: Optional[datetime] = None,
+                          until: Optional[datetime] = None, admin: Dict[str, Any] = Depends(admin_only)):
+    found = store.database(table, owner_id, search[:100], since, until, EXPORT_ROWS, 0)
+    out = io.StringIO()
+    writer = csv.writer(out)
+    writer.writerow(found["columns"])
+    writer.writerows([_csv_cell(value) for value in row] for row in found["rows"])
+    store.log(admin["id"], "admin_view", f"Downloaded the {table} database ({len(found['rows'])} rows)", {"table": table})
+    return Response("﻿" + out.getvalue(), media_type="text/csv; charset=utf-8",           # the BOM lets Excel read ₹ correctly
+                    headers={"Content-Disposition": f'attachment; filename="stockql_{table}.csv"'})
 
 
 @app.post("/api/admin/compare")
@@ -319,17 +362,20 @@ def admin_compare(body: AskBody, admin: Dict[str, Any] = Depends(admin_only)):
 
 
 @app.get("/api/admin/owners/{user_id}/data")
-def admin_owner_data(user_id: int, admin: Dict[str, Any] = Depends(admin_only)):
+def admin_owner_data(user_id: int, table: Literal["sales", "returns", "products"] = "sales", offset: int = 0, admin: Dict[str, Any] = Depends(admin_only)):
     target = store.user(user_id)
     dataset = store.dataset(user_id)
     if not target or target["role"] != "owner" or not dataset:
         raise HTTPException(404, "This owner has no uploaded data.")
+    offset = min(max(0, offset), 2**31)
     connection = sqlite3.connect(f"file:{os.path.abspath(dataset['path'])}?mode=ro", uri=True)
     try:
-        cursor = connection.execute("SELECT s.invoice_date, s.invoice, s.stock_code, p.description, s.quantity, s.unit_price, s.customer_id, s.country "
-                                    "FROM sales s JOIN products p ON p.stock_code = s.stock_code ORDER BY s.invoice_date DESC LIMIT ?", (PREVIEW_ROWS,))
+        total = connection.execute(DATA_COUNTS[table]).fetchone()[0]
+        cursor = connection.execute(DATA_PAGES[table], (PREVIEW_ROWS, offset))
         columns, rows = [d[0] for d in cursor.description], cursor.fetchall()
     finally:
         connection.close()
-    store.log(admin["id"], "admin_view", f"Viewed data of {target['email']}", {"owner_id": user_id})
-    return {"owner": target, "file_name": dataset["file_name"], "stats": dataset["stats"], "columns": columns, "rows": rows}
+    if offset == 0:
+        store.log(admin["id"], "admin_view", f"Viewed {table} of {target['email']}", {"owner_id": user_id, "table": table})
+    return {"owner": target, "file_name": dataset["file_name"], "stats": dataset["stats"], "table": table, "total": total, "offset": offset,
+            "page_size": PREVIEW_ROWS, "columns": columns, "rows": rows}

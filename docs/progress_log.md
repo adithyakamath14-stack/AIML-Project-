@@ -825,3 +825,55 @@ One entry per day, in the format from DAYWISE_PLAN_v2.md. Day numbers are "New D
 **Still for the team:** Fill in the team, college, guide and date placeholders, rehearse aloud, share the deck, and submit without `data/app/` or `frontend/node_modules/`.
 
 **Still undone and disclosed:** Second annotator, Cohen's kappa and native-speaker review.
+
+## Upgrade Phase 2: database description — 2026-11-30
+
+**Done:** Added `src/nlq/__init__.py`, `src/nlq/schema_catalog.py`, `tests/test_nlq_schema_catalog.py` and `.env.example`. The catalog works for the research database and for an imported owner database.
+
+**Checked:** 191 of 191 tests passed. Frozen files are unchanged. The test run rewrote `docs/safety_tests.md` with one row showing a 10 s time-limit stop (still blocked) while the machine was busy; the file was restored.
+
+**Not done yet:** No LLM is connected. Text-to-SQL, clarification, benchmark and website changes are later phases.
+
+## Upgrade Phase 3: Text-to-SQL core — 2026-11-30
+
+**Done:** Added `config.py`, `schemas.py`, `llm_client.py`, `linking.py`, `generate.py`, `sql_guard.py`, `answer.py`, `engine.py` and `cli.py` in `src/nlq/`, with `tests/test_nlq_core.py`.
+
+**Checked:** 204 of 204 tests passed with a fake LLM. Frozen files are unchanged. A search of files Git could upload did not find the API key.
+
+**Live check on the research database (a few hand-picked questions, not a benchmark):** top five products by revenue in October 2011, November 2011 revenue (£1,443,722.01) and November 2011 returned units (8,831) matched known figures; monthly sales and best customer returned answers that were not independently verified; stock, delete and system-table requests abstained. One request hit the free rate limit (HTTP 429) after about 16 calls; a call succeeded shortly afterwards.
+
+**Not done yet:** No clarification questions, calibration, offline fallback, benchmark or website panel. Ambiguous terms are only reported.
+
+## Upgrade Phase 4: clarification and abstention — 2026-11-30
+
+**Done:** Added `ambiguity_glossary.json`, `clarify.py`, `conformal.py`, `uncertainty.py`, `offline.py`, `label_calibration.py` and `calibrate.py` in `src/nlq/`; rewrote `engine.py` and `cli.py`; added `data/nlq_calibration.jsonl` (40 AI-drafted questions, answers empty) and `tests/test_nlq_clarify.py`.
+
+**Live check (six hand-picked questions, not a benchmark):** follow-up questions for "best customer", "last month" and "lanterns" worked; a stock question was refused without an AI call; "How did the lights do?" was answered without asking because only one detector flagged it. A clear question used 4 AI calls. Offline mode was checked on the research database; the "most orders" and "fewer than 10 units" choices are not available offline.
+
+**Not done yet:** Calibration (waits for the team's answers), benchmark, website panel and documents.
+
+## Upgrade Phase 5: benchmark built, not yet run — 2026-12-01
+
+**Done:** Added `make_benchmark.py`, `benchmark.py`, `cache.py`, `evaluate.py` and `review_benchmark.py` in `src/nlq/`, `data/nlq_benchmark.jsonl` and `tests/test_nlq_benchmark.py`.
+
+**Checked:** All correct queries run. Evaluation tested with a fake AI, and live on two questions that are not in the benchmark.
+
+**Not done:** No benchmark results exist. The team still has to label the 40 calibration questions, calibrate, verify the 68 benchmark questions and run `python src/nlq/evaluate.py`.
+
+## Upgrade: first calibration run — 2026-12-01
+
+**Result:** q_hat = 1.0 from 40 labelled questions (28 scored 0, 12 scored 1), `gemini-3.5-flash-lite`, 3 runs. The labels and result are kept in `data/nlq_calibration_first_run.jsonl` and `data/nlq_threshold_first_run.json`.
+
+**Review:** In the 12 questions scored 1, a column in the saved label was never chosen by the model. Several of those labels break the written labelling rules, with "invoice number" and "product name" apparently exchanged. The AI assistant saw the model's choices while checking this and told the team which questions to recheck. Any later labels were therefore changed after seeing a result, and this must be stated with the final number.
+
+## Admin features and login on reload — 2026-12-01
+
+**Done:** Added `frontend/src/components/app/AdminData.tsx`; updated `AdminApp.tsx`, `App.tsx`, `AuthPage.tsx`, `lib/api.ts`, `src/api.py`, `src/app_store.py` and `tests/test_web_app.py`.
+
+**Checked:** 41 of 41 web app tests passed, the website type-checked and built, and 20 of 20 browser checks passed on a throwaway copy of the app. The real accounts were not touched.
+
+## Admin activity database — 2026-12-01
+
+**Done:** Added the views, the endpoints `/api/admin/database/{activity|owners}` with CSV export, and `frontend/src/components/app/AdminDatabase.tsx`.
+
+**Checked:** 44 of 44 web app tests passed, the website built, and 25 of 25 browser checks passed on a throwaway copy of the app.

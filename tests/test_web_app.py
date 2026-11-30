@@ -129,6 +129,117 @@ class TestAccountsAndRoles(unittest.TestCase):
         self.assertEqual(admin.post("/api/owner/ask", json={"question": "hello"}).status_code, 403)
 
 
+class TestAdminActivityAndData(unittest.TestCase):
+    def admin(self, email):
+        Store().create_user(email, "admin-password", "Administrator", "admin")
+        client = TestClient(api.app)
+        client.post("/api/auth/login", json={"email": email, "password": "admin-password"})
+        return client
+
+    def test_new_owners_are_listed_with_their_joining_date(self):
+        admin = self.admin("joined-admin@test.com")
+        before = admin.get("/api/admin/overview").json()["counts"]["new_owners"]
+        owner("joined@test.com")
+        overview = admin.get("/api/admin/overview").json()
+        self.assertEqual(overview["counts"]["new_owners"], before + 1)
+        self.assertTrue(next(o for o in overview["owners"] if o["email"] == "joined@test.com")["created_at"])
+
+    def test_old_accounts_do_not_count_as_new(self):
+        owner("veteran@test.com")
+        admin = self.admin("old-admin@test.com")
+        before = admin.get("/api/admin/overview").json()["counts"]["new_owners"]
+        connection = sqlite3.connect(os.path.join(TEMP, "app.db"))
+        with connection:
+            connection.execute("UPDATE users SET created_at = '2020-01-01T00:00:00+00:00' WHERE email = 'veteran@test.com'")
+        connection.close()
+        self.assertEqual(admin.get("/api/admin/overview").json()["counts"]["new_owners"], before - 1)
+
+    def test_logins_logouts_and_failures_are_recorded_and_filtered(self):
+        client = owner("tracked@test.com")
+        client.post("/api/auth/logout")
+        client.post("/api/auth/login", json={"email": "tracked@test.com", "password": "very-wrong-secret"})
+        client.post("/api/auth/login", json={"email": "tracked@test.com", "password": "correct-horse"})
+        admin = self.admin("track-admin@test.com")
+        target = next(o for o in admin.get("/api/admin/overview").json()["owners"] if o["email"] == "tracked@test.com")
+        events = admin.get(f"/api/admin/activity?user_id={target['id']}&group=accounts").json()["events"]
+        self.assertEqual([e["kind"] for e in events], ["login", "login_failed", "logout", "signup"])
+        self.assertNotIn("very-wrong-secret", str(events))
+        self.assertEqual(admin.get(f"/api/admin/activity?user_id={target['id']}&group=uploads").json()["events"], [])
+        self.assertEqual(admin.get("/api/admin/activity?group=everything").status_code, 422)
+
+    def test_each_table_of_a_dataset_can_be_read_page_by_page(self):
+        client = owner("tables@test.com")
+        upload(client)
+        admin = self.admin("tables-admin@test.com")
+        target = next(o for o in admin.get("/api/admin/overview").json()["owners"] if o["email"] == "tables@test.com")
+        url = f"/api/admin/owners/{target['id']}/data"
+        pages = {table: admin.get(f"{url}?table={table}").json() for table in ("sales", "returns", "products")}
+        self.assertEqual((pages["sales"]["total"], pages["returns"]["total"], pages["products"]["total"]), (4, 1, 3))
+        self.assertEqual(len(pages["returns"]["rows"]), 1)
+        with patch.object(api, "PREVIEW_ROWS", 3):
+            second = admin.get(f"{url}?table=sales&offset=3").json()
+        self.assertEqual((len(second["rows"]), second["offset"]), (1, 3))
+        self.assertEqual(admin.get(f"{url}?table=sales&offset=-5").json()["offset"], 0)
+        self.assertEqual(admin.get(f"{url}?table=users").status_code, 422)
+        self.assertEqual(client.get(f"{url}?table=sales").status_code, 403)
+
+    def test_activity_database_holds_every_owners_actions(self):
+        set_router("SQL")
+        client = owner("database@test.com")
+        upload(client)
+        client.post("/api/owner/ask", json={"question": "total revenue in March 2024"})
+        admin = self.admin("database-admin@test.com")
+        target = next(o for o in admin.get("/api/admin/overview").json()["owners"] if o["email"] == "database@test.com")
+        page = admin.get(f"/api/admin/database/activity?owner_id={target['id']}").json()
+        records = [dict(zip(page["columns"], row)) for row in page["rows"]]
+        self.assertEqual({r["activity"] for r in records}, {"signup", "upload", "question", "query_run"})
+        asked = next(r for r in records if r["activity"] == "query_run")
+        self.assertEqual(asked["question"], "total revenue in March 2024")
+        self.assertIn("SELECT", asked["sql_query"])
+        self.assertTrue(asked["answer"])
+        self.assertFalse({"password_hash", "token_hash"} & set(page["columns"]))
+        summary = admin.get(f"/api/admin/database/owners?owner_id={target['id']}").json()
+        row = dict(zip(summary["columns"], summary["rows"][0]))
+        self.assertEqual((row["uploads"], row["questions"], row["queries_run"], row["dataset_file"]), (1, 1, 1, "shop.csv"))
+        self.assertNotIn("password_hash", summary["columns"])
+
+    def test_database_search_dates_and_pages(self):
+        owner("filters_one@test.com")
+        owner("filtersXone@test.com")
+        admin = self.admin("filter-admin@test.com")
+        search = lambda query: admin.get("/api/admin/database/owners", params=query).json()
+        self.assertEqual(search({"search": "filters_one"})["total"], 1)                      # "_" is a letter here, not a wildcard
+        self.assertEqual(search({"search": "' OR '1'='1"})["total"], 0)
+        self.assertEqual(search({"search": "filters", "since": "2000-01-01T00:00:00Z", "until": "2999-01-01T00:00:00Z"})["total"], 2)
+        self.assertEqual(search({"search": "filters", "until": "2000-01-01T00:00:00+05:30"})["total"], 0)
+        with patch.object(api, "PREVIEW_ROWS", 1):
+            second = search({"search": "filters", "offset": 1})
+        self.assertEqual((second["total"], len(second["rows"])), (2, 1))
+        self.assertEqual(admin.get("/api/admin/database/users").status_code, 422)
+        self.assertEqual(admin.get("/api/admin/database/owners?since=yesterday").status_code, 422)
+
+    def test_database_download_is_admin_only_and_safe_for_spreadsheets(self):
+        client = TestClient(api.app)
+        client.post("/api/auth/signup", json={"email": "formula@test.com", "password": "correct-horse", "shop_name": "=HYPERLINK(1)"})
+        for url in ("/api/admin/database/activity", "/api/admin/database/activity/export", "/api/admin/database/owners/export"):
+            self.assertEqual(client.get(url).status_code, 403, url)
+            self.assertEqual(TestClient(api.app).get(url).status_code, 401, url)
+        admin = self.admin("export-admin@test.com")
+        response = admin.get("/api/admin/database/owners/export?search=formula")
+        self.assertEqual(response.status_code, 200)
+        self.assertIn('filename="stockql_owners.csv"', response.headers["content-disposition"])
+        self.assertIn("'=HYPERLINK(1)", response.text)
+        self.assertNotIn("scrypt$", response.text)
+
+    def test_the_login_cookie_ends_with_the_browser(self):
+        client = TestClient(api.app)
+        response = client.post("/api/auth/signup", json={"email": "cookie@test.com", "password": "correct-horse", "shop_name": "c"})
+        header = response.headers["set-cookie"].lower()
+        self.assertIn("httponly", header)
+        self.assertNotIn("max-age", header)
+        self.assertNotIn("expires", header)
+
+
 class TestAdminSetupPage(unittest.TestCase):
     """The first admin is created on the website, only on this computer and only once."""
 

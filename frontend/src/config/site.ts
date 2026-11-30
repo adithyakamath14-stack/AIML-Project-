@@ -34,7 +34,6 @@ export const NAV_LINKS = [
   { label: "How it works", href: "#how-it-works" },
   { label: "Features", href: "#features" },
   { label: "Demo", href: "#demo" },
-  { label: "Team", href: "#team" },
 ];
 
 export const LOGINS = {
