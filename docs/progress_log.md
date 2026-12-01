@@ -877,3 +877,9 @@ One entry per day, in the format from DAYWISE_PLAN_v2.md. Day numbers are "New D
 **Done:** Added the views, the endpoints `/api/admin/database/{activity|owners}` with CSV export, and `frontend/src/components/app/AdminDatabase.tsx`.
 
 **Checked:** 44 of 44 web app tests passed, the website built, and 25 of 25 browser checks passed on a throwaway copy of the app.
+
+## Terminal menu for the activity database — 2026-12-01
+
+**Done:** Added `src/view_database.py` (15 numbered options, read-only, no passwords or tokens) and `tests/test_view_database.py`.
+
+**Checked:** 4 of 4 new tests passed, and the menu ran on the real database.
